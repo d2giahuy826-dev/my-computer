@@ -1,0 +1,4 @@
+Current Shipment:
+(F03,Apple,200,1.2)(F02,Banana,150,0.8)(F04,Mango,100,2.5)(F05,Orange,180,1.5)(F01,Grape,120,3.0)(F99,DragonFruit,50,4.5)
+Shipment after removing F02:
+(F03,Apple,200,1.2)(F04,Mango,100,2.5)(F05,Orange,180,1.5)(F01,Grape,120,3.0)(F99,DragonFruit,50,4.5)

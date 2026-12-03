@@ -1,0 +1,2 @@
+Current Fruits (Alphabetically Ordered by ID):
+(F01,Grape,120,3.0)(F02,Banana,150,0.8)(F03,Apple,200,1.2)(F04,Mango,100,2.5)(F05,Orange,180,1.5)(F99,DragonFruit,50,4.5)
