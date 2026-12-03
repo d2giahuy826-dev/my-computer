@@ -1,0 +1,9 @@
+Created At: 2026-12-04T01:32:10+07:00
+Completed At: 2026-12-04T01:32:16+07:00
+Command exited with code 0.
+
+Command output:
+Total parsed: 300 | Warnings: 0
+Count: 300
+230: What is the recommended amount of time to spend on the requirements stage? [{'key': 'A', 'text': '0%'}, {'key': 'B', 'text': '3-5%'}, {'key': 'C', 'text': '10%'}, {'key': 'D', 'text': '20%'}]
+275: ____ in Lean Startup is a framework that helps startups measure their progress and make informed decisions based on validated learning rather than traditional accounting metrics. [{'key': 'A', 'text': 'Traditional accounting'}, {'key': 'B', 'text': 'Innovation accounting'}, {'key': 'C', 'text': 'Automated accounting'}, {'key': 'D', 'text': 'Handle accounting'}]

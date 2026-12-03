@@ -1,0 +1,8 @@
+Created At: 2026-12-03T18:50:19+07:00
+Completed At: 2026-12-03T18:50:23+07:00
+Command exited with code 0.
+
+Command output:
+Total slides: 100
+Slides 1-50 with notes: 50
+Slides 51-100 mismatches: 0 []

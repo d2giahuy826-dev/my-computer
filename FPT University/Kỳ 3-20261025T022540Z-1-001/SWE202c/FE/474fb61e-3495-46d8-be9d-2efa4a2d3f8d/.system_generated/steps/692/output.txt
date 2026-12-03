@@ -1,0 +1,20 @@
+Created At: 2026-12-04T01:12:13+07:00
+Completed At: 2026-12-04T01:12:19+07:00
+Command exited with code 1.
+
+Command output:
+Mẹo Chọn Đáp Án Chung Nhất (SWE202c & SWE201c)
+  1. Năm quy tắc vàng loại trừ nhiễu (Áp dụng cho mọi câu)
+  2. Quy luật chữ cái đặc thù theo từng môn (Cực quan trọng)
+  3. Bảng bắt từ khóa "Nhìn là chọn" (Chung cho cả 2 môn)
+    3.1 Quy trình, Mô hình phát triển, Agile / Scrum / Lean / XP
+    3.2 Yêu cầu, Use Case & Sơ đồ UML
+    3.3 Thiết kế hướng đối tượng, Cohesion, Coupling & Design Patterns
+    3.4 Kiểm thử, Chất lượng mã nguồn, Quản lý cấu hình & Triển khai
+    3.5 AI, Dữ liệu & Dự án (Thường gặp ở SWE202c)
+  4. Danh sách nhanh các câu hay chọn nhầm chữ cái (Ngoại lệ SWE202c)
+Words:      1795
+Characters: 9770
+Lines:      145
+pdftoppm failed: exec: "pdftoppm": executable file not found in %PATH%
+

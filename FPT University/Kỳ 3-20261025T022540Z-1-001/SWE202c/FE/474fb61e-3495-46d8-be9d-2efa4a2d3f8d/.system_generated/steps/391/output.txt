@@ -1,0 +1,9 @@
+Created At: 2026-12-03T19:46:20+07:00
+Completed At: 2026-12-03T19:46:26+07:00
+Command exited with code 0.
+
+Command output:
+{
+  "id": "13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng",
+  "name": "SWE202c – Tổng hợp lý thuyết \u0026 Mẹo 150 câu (Slide 1–150)"
+}

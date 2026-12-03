@@ -1,0 +1,8 @@
+Created At: 2026-12-04T01:31:28+07:00
+Completed At: 2026-12-04T01:31:31+07:00
+Command exited with code 0.
+
+Command output:
+Total parsed: 300 | Warnings: 2
+  WARN Slide 230 (SWE201c - SU26 - RE Q29): opts=1, ans=['C'], missing=['C'] | q=What is the recommended amount of time to spend on the requi
+  WARN Slide 275 (SWE201c - SU26 - FE Q24): opts=0, ans=['B'], missing=['B'] | q=in Lean Startup is a framework that helps startups measure t

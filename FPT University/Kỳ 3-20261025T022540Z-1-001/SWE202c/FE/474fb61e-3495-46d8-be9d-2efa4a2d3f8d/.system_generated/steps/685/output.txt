@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+Auto-fitting table 1 (4 cols) to widths: [58 87 126 197]
+Auto-fitting table 2 (2 cols) to widths: [123 345]
+Auto-fitting table 3 (2 cols) to widths: [171 297]
+Auto-fitting table 4 (2 cols) to widths: [122 346]
+Auto-fitting table 5 (2 cols) to widths: [129 339]
+Auto-fitting table 6 (2 cols) to widths: [122 346]
+Successfully auto-fitted 6 table(s) in document 1iXUtuSBb6noD5WKcrQUXKZr5dXv3BPuvIldgAbEg0mw
+Created: Mẹo Chọn Đáp Án Chung Nhất (SWE202c & SWE201c) (ID: 1iXUtuSBb6noD5WKcrQUXKZr5dXv3BPuvIldgAbEg0mw)
+Link: https://docs.google.com/document/d/1iXUtuSBb6noD5WKcrQUXKZr5dXv3BPuvIldgAbEg0mw/edit

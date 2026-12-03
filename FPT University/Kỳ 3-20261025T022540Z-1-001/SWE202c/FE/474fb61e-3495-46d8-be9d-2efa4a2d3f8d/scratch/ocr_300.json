@@ -1,0 +1,3481 @@
+﻿[
+    {
+        "file":  "slide_002.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In class diagrams, which of the following are important when managing attributes?",
+                      "Relevance to the class\u0027s purpose",
+                      "Alphabetical order of attributes",
+                      "Appropriate data types",
+                      "Consistency with domain model",
+                      "Length of attribute names"
+                  ]
+    },
+    {
+        "file":  "slide_003.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary purpose of boundary testing in software development?",
+                      "To identify errors at the edges of input ranges",
+                      "To validate the functionality of the software",
+                      "To ensure all code paths are executed",
+                      "To confirm user interface responsiveness"
+                  ]
+    },
+    {
+        "file":  "slide_004.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Select the statements that correctly describe effective use of the Requirements Worksheet",
+                      "It aids in organizing and documenting project requirements systematically.",
+                      "It helps in tracking requirement changes over time.",
+                      "It substitutes for all technical specifications documentation.",
+                      "It eliminates the need for stakeholder consultations _",
+                      "It facilitates communication among project team members about requirements."
+                  ]
+    },
+    {
+        "file":  "slide_005.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a primary benefit of applying Agile methodologies in software development?",
+                      "Increased adaptability to changes",
+                      "Guaranteed on-time delivery",
+                      "Detailed upfront requirements",
+                      "Increased documentation"
+                  ]
+    },
+    {
+        "file":  "slide_006.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In software development, what is the primary benefit of using configuration management tools?",
+                      "Ensures consistency across different environments",
+                      "Facilitates the creation of new features",
+                      "Improves the graphical user interface",
+                      "Speeds up software compilation"
+                  ]
+    },
+    {
+        "file":  "slide_007.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is an example of multiplicity in a UML class diagram?",
+                      "One to many",
+                      "private",
+                      "Abstract",
+                      "Extends"
+                  ]
+    },
+    {
+        "file":  "slide_008.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following actions help in validating system requirements effectively?",
+                      "Reviewing requirements with stakeholders regularly",
+                      "Ensuring requirements are clear and unambiguous",
+                      "Only documenting requirements without review",
+                      "Ignoring stakeholder feedback",
+                      "Conducting requirement validation workshops"
+                  ]
+    },
+    {
+        "file":  "slide_009.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In applying analysis and design methodologies to a movie shop\u0027s system, which of the following actions are",
+                      "essential?",
+                      "Identifying user requirements",
+                      "Outsourcing all technical tasks",
+                      "Creating detailed use case diagrams",
+                      "Focusing solely on software aesthetics",
+                      "Conducting system testing and validation"
+                  ]
+    },
+    {
+        "file":  "slide_010.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "When preparing test cases based on a flow graph, what is a critical factor to consider?",
+                      "The number of independent paths in the flow graph.",
+                      "The graphical user interface design.",
+                      "The software\u0027s color scheme.",
+                      "The software\u0027s neuork configuration."
+                  ]
+    },
+    {
+        "file":  "slide_011.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify\u0027 the correct statements regarding the Observer Pattern.",
+                      "The Observer Pattern allows objects to be notified of changes in other objects.",
+                      "It is used to implement distributed event-handling systems _",
+                      "Observers must be tightly coupled with the subjects they observe.",
+                      "It is only applicable in GOI applications.",
+                      "Observers can subscribe or unsubscribe from subjects dynamically."
+                  ]
+    },
+    {
+        "file":  "slide_012.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary purpose of defining the key components of a software project plan?",
+                      "To provide a structured framework for scheduling and resource allocation.",
+                      "To eliminate all risks associated with the project",
+                      "To ensure that the project is completed under budget",
+                      "To automate all project tasks and processes _"
+                  ]
+    },
+    {
+        "file":  "slide_013.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which UML diagram would be most suitable to represent the structure of a banking application, focusing on",
+                      "the relationships beueen account holders, accounts, and transactions?",
+                      "Class Diagram",
+                      "Sequence Diagram",
+                      "Activity Diagram",
+                      "State Diagram"
+                  ]
+    },
+    {
+        "file":  "slide_014.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a primary responsibility of the project manager in a software development team?",
+                      "Coordinating tasks and activities among team members",
+                      "Developing the software code",
+                      "Testing the softy.\u0027are for bugs",
+                      "Designing the user interface"
+                  ]
+    },
+    {
+        "file":  "slide_015.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary role of the Factory Pattern in applying the open-closed principle in software design?",
+                      "To allow software entities to be open for extension but closed for modification.",
+                      "To ensure that a class has only one instance and provides a global point of access to it",
+                      "To provide a way to defer the instantiation of objects until necessary _",
+                      "To simplify\u0027 code readability by reducing the number of classes needed."
+                  ]
+    },
+    {
+        "file":  "slide_016.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How does version control contribute to software development?",
+                      "By managing changes to source code over time",
+                      "By reducing the number of developers needed",
+                      "By decreasing the need for project documentation",
+                      "By eliminating the need for planning"
+                  ]
+    },
+    {
+        "file":  "slide_017.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of a movie shop, which analysis method is most suitable for understanding customer behavior",
+                      "and preferences?",
+                      "Regression analysis",
+                      "Customer segmentation analysis",
+                      "Inventory turnover analysis",
+                      "SWOT analysis"
+                  ]
+    },
+    {
+        "file":  "slide_018.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Select the factors that influence process and people quality in software development.",
+                      "Effective communication among team members _",
+                      "Continuous training and development for staff",
+                      "Branding and marketing strategies _",
+                      "Hardware upgrades to improve performance."
+                  ]
+    },
+    {
+        "file":  "slide_019.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are applications of Generative Al in coding?",
+                      "Automating repetitive coding tasks",
+                      "Generating code from user stories",
+                      "Replacing all human programmers",
+                      "Optimizing existing code for performance",
+                      "Creating hardware components"
+                  ]
+    },
+    {
+        "file":  "slide_020.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which estimation technique is generally used to assess the size and duration of a software project by",
+                      "comparing it to previous similar projects?",
+                      "Analogous estimation.",
+                      "Bottom-up estimation.",
+                      "Parametric estimation.",
+                      "Top-down estimation."
+                  ]
+    },
+    {
+        "file":  "slide_021.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary purpose of software testing in the development process?",
+                      "To identify and fix errors in the software",
+                      "To increase the development budget",
+                      "To extend the project timeline",
+                      "To reduce code complexity"
+                  ]
+    },
+    {
+        "file":  "slide_022.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of software development, what is a critical consideration when applying implementation",
+                      "strategies to real-world scenarios?",
+                      "Ensuring scalability to handle increased load",
+                      "Focusing solely on code aesthetics",
+                      "Avoiding the use of any third-party libraries",
+                      "Minimizing initial development time at any cost"
+                  ]
+    },
+    {
+        "file":  "slide_023.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "When validating system requirements for completeness and consistency, which of the following actions",
+                      "should be taken?",
+                      "Conduct peer reviews",
+                      "Perform traceability analysis",
+                      "Only rely on initial client interviews",
+                      "Ignore stakeholder feedback",
+                      "Utilize automated tools for requirement validation"
+                  ]
+    },
+    {
+        "file":  "slide_024.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In software development, what is the primary objective of conducting a retrospective meeting in Agile",
+                      "methodologies?",
+                      "To reflect on past iterations and improve future processes",
+                      "To assign tasks for the next sprint",
+                      "To evaluate individual team member performance",
+                      "To finalize user stories for release"
+                  ]
+    },
+    {
+        "file":  "slide_025.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How can generalization be represented in a UML Class Diagram?",
+                      "Dashed Line with Arrowhead",
+                      "Solid Line with Diamond",
+                      "Solid Line with Hollow Arrowhead",
+                      "Dotted Line with Filled Arrowhead"
+                  ]
+    },
+    {
+        "file":  "slide_026.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following activities are involved in identifying and understanding the requirements outlined in a",
+                      "document?",
+                      "Analyzing stakeholder needs",
+                      "Reviewing document content",
+                      "Coding the functionalities directly",
+                      "Validating requirement consistency",
+                      "Implementing solutions immediately"
+                  ]
+    },
+    {
+        "file":  "slide_027.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which design pattern is most suitable for managing varying algorithm implementations efficiently?",
+                      "Singleton Pattern",
+                      "Strategy Pattern",
+                      "Decorator Pattern",
+                      "Observer Pattern"
+                  ]
+    },
+    {
+        "file":  "slide_028.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following activities are involved in creating a domain model that accurately represents system",
+                      "requirements?",
+                      "Identifying key entities",
+                      "Establishing relationships between entities",
+                      "Focusing exclusively on user interface elements",
+                      "Defining attributes for each entity",
+                      "Ignoring business rules"
+                  ]
+    },
+    {
+        "file":  "slide_029.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What are some key practices in software engineering that help manage large software systems?",
+                      "Select three correct answers",
+                      "Modularity",
+                      "Version control",
+                      "Ignoring design documentation",
+                      "Continuous integration",
+                      "Ad-hoc testing methods"
+                  ]
+    },
+    {
+        "file":  "slide_030.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What are some ethical considerations when deploying Al systems?",
+                      "Bias in Al algorithms.",
+                      "Privacy and data protection.",
+                      "Al\u0027s inability to perform complex calculations.",
+                      "Job displacement and economic impacts _",
+                      "The color of the Al interface."
+                  ]
+    },
+    {
+        "file":  "slide_031.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a primary difference between testing and debugging in software development?",
+                      "Testing identifies errors; debugging fixes them",
+                      "Testing fixes errors; debugging identifies them",
+                      "Testing happens after debugging",
+                      "Testing doesn\u0027t involve any code analysis"
+                  ]
+    },
+    {
+        "file":  "slide_032.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following techniques are commonly used in refactoring to improve existing code?",
+                      "Extract Method",
+                      "Rename Variable",
+                      "Increase Indentation Depth",
+                      "Remove Duplicated Code",
+                      "Obfuscate Code"
+                  ]
+    },
+    {
+        "file":  "slide_033.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Why is abstraction significant in use case analysis?",
+                      "Abstraction helps simplify complex systems by focusing on higher-level operations _",
+                      "Abstraction eliminates all complexity by removing lower-level operations _",
+                      "Abstraction introduces complexity by adding more detailed operations _",
+                      "Abstraction is used to ensure systems are isolated from external factors."
+                  ]
+    },
+    {
+        "file":  "slide_034.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which metrics are commonly used to measure software quality?",
+                      "Defect density",
+                      "Market share growth",
+                      "Code churn rate",
+                      "Employee satisfaction index",
+                      "Mean time to failure"
+                  ]
+    },
+    {
+        "file":  "slide_035.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which principle is most critical when applying acceptance testing techniques to a real-world movie shop",
+                      "scenario?",
+                      "Ensuring alignment with user expectations",
+                      "Maximizing code coverage",
+                      "Reducing test execution time",
+                      "Focusing on performance metrics"
+                  ]
+    },
+    {
+        "file":  "slide_036.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary goal of risk assessment in software projects?",
+                      "To evaluate the likelihood and impact of potential risks",
+                      "To eliminate all possible risks",
+                      "To assign blame for past project failures",
+                      "To reduce project costs"
+                  ]
+    },
+    {
+        "file":  "slide_037.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are key concepts involved in equivalence partitioning?",
+                      "Dividing input data into valid and invalid partitions",
+                      "Reducing the number of test cases without compromising coverage",
+                      "Assessing the system\u0027s performance under load",
+                      "Enhancing the user interface design",
+                      "Identifying boundary conditions for testing"
+                  ]
+    },
+    {
+        "file":  "slide_038.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following practices can be considered part of implementing and documenting a requirements",
+                      "analysis in software development?",
+                      "Conducting stakeholder interviews",
+                      "Creating use case diagrams",
+                      "Designing database schemas",
+                      "Writing detailed user stories",
+                      "Implementing unit tests"
+                  ]
+    },
+    {
+        "file":  "slide_039.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What role do extension points play in structuring a use case?",
+                      "They define the start and end conditions of a use case",
+                      "They dictate the sequence of steps in the main flow",
+                      "They specify\u0027 the error handling routines",
+                      "They allow flexibility by providing optional paths within a use case"
+                  ]
+    },
+    {
+        "file":  "slide_040.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the main characteristic of the Mediator Pattern in software design?",
+                      "Centralizes communication between components",
+                      "Decouples interface from implementation",
+                      "Provides a way to create objects without specifying the exact class",
+                      "Allows one instance of a class to be created"
+                  ]
+    },
+    {
+        "file":  "slide_041.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary purpose of system analysis and design in software development?",
+                      "Facilitating the creation of efficient and effective software systems",
+                      "Ensuring software systems are built using the latest technology",
+                      "To reduce the cost of softy.\u0027are development projects",
+                      "To increase the complexity of software systems"
+                  ]
+    },
+    {
+        "file":  "slide_042.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a key advantage of using generative Al tools in the software development process?",
+                      "They can automate repetitive coding tasks _",
+                      "They completely eliminate the need for debugging.",
+                      "They ensure 100% accuracy in code generation.",
+                      "They replace the need for human creativity in problem-solving."
+                  ]
+    },
+    {
+        "file":  "slide_043.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In a movie shop scenario, which data management concepts are applicable to handle customer and",
+                      "transaction information effectively?",
+                      "Database Normalization",
+                      "Data Integrity",
+                      "Data Security",
+                      "Data Mining",
+                      "Data Warehousing"
+                  ]
+    },
+    {
+        "file":  "slide_044.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a significant ethical consideration when integrating Al into software development?",
+                      "Ensuring data privacy and protection in Al systems",
+                      "Maximizing profit margins through Al automation",
+                      "Increasing the complexity of Al algorithms",
+                      "Developing Al systems that replace human roles completely"
+                  ]
+    },
+    {
+        "file":  "slide_045.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Select the correct elements involved in evaluating software functionality against specified requirements.",
+                      "Traceability of requirements",
+                      "Validation techniques",
+                      "Verification processes",
+                      "Ignoring performance testing",
+                      "Focusing only on Lil aesthetics"
+                  ]
+    },
+    {
+        "file":  "slide_046.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What are the key components of ethical and regulatory compliance in Al systems?",
+                      "Data privacy and protection",
+                      "Transparency in data handling and algorithm use",
+                      "Accountability in Al-driven decisions",
+                      "Maximizing Al automation without human oversight",
+                      "Focusing solely on profit maximization"
+                  ]
+    },
+    {
+        "file":  "slide_047.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "When defining design goals for software quality, which factor is crucial to ensure that the goals are relevant",
+                      "and achievable?",
+                      "Stakeholder requirements",
+                      "Market trends",
+                      "Team preferences",
+                      "Project deadlines"
+                  ]
+    },
+    {
+        "file":  "slide_048.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of managing a movie shop, what is the primary purpose of defining preconditions and",
+                      "postconditions in a use case?",
+                      "To outline alternative flows and their execution",
+                      "To enhance the readability of the use case document",
+                      "To identify\u0027 potential extension points within the use case",
+                      "To establish the initial state and expected outcomes of a use case"
+                  ]
+    },
+    {
+        "file":  "slide_049.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Why is understanding the significance of software engineering important in managing software development?",
+                      "It solely focuses on coding practices _",
+                      "It eliminates all risks in software projects.",
+                      "It guarantees the success of any software project",
+                      "It provides a framework for organizing, planning, and executing projects efficiently."
+                  ]
+    },
+    {
+        "file":  "slide_050.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify\u0027 the roles involved in the Scrum framework.",
+                      "Scrum Master",
+                      "Product Owner",
+                      "Project Coordinator",
+                      "Development Team",
+                      "Quality Assurance Manager"
+                  ]
+    },
+    {
+        "file":  "slide_051.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are common strategies used in defensive programming?",
+                      "Input validation",
+                      "Error handling",
+                      "Code obfuscation",
+                      "Execution time optimization",
+                      "use of assertions"
+                  ]
+    },
+    {
+        "file":  "slide_052.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "During requirements analysis, what is an essential activity to ensure comprehensive understanding of the",
+                      "system requirements?",
+                      "Engaging with end users to gather detailed requirements",
+                      "Immediately starting code development to test assumptions",
+                      "Focusing solely on technical specifications",
+                      "Skipping documentation to save time"
+                  ]
+    },
+    {
+        "file":  "slide_053.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify the tasks that should be performed to correct common issues in requirement specifications _",
+                      "Conducting thorough reviews and revisions",
+                      "Ensuring all requirements are testable",
+                      "Assuming all requirements are correct initially",
+                      "using clear and consistent language across requirements",
+                      "Leaving ambiguous requirements for later clarification"
+                  ]
+    },
+    {
+        "file":  "slide_054.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a key characteristic of the Observer Pattern in software design?",
+                      "It allows objects to be notified of changes in other objects _",
+                      "It ensures objects are independent of one another.",
+                      "It simplifies the creation of new objects _",
+                      "It delegates responsibilities to helper classes."
+                  ]
+    },
+    {
+        "file":  "slide_055.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following best describes the purpose of Scrum in software development?",
+                      "Scrum is a framework for managing work with an emphasis on iterative progress.",
+                      "Scrum is a programming language used in Agile development",
+                      "Scrum is a database management system for software projects.",
+                      "Scrum is a tool for automating testing in software development"
+                  ]
+    },
+    {
+        "file":  "slide_056.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the role of a \u0027control\u0027 class in software design?",
+                      "The control class manages the workflow beueen boundary and entity classes _",
+                      "The control class defines the user interface for the application.",
+                      "The control class stores data and application states _",
+                      "The control class is responsible for security and permissions."
+                  ]
+    },
+    {
+        "file":  "slide_057.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a key benefit of identifying strategies for project quality through reviews and configuration",
+                      "management?",
+                      "Enhanced collaboration among team members",
+                      "Minimized project budget",
+                      "Accelerated project deadlines",
+                      "Reduced documentation requirements"
+                  ]
+    },
+    {
+        "file":  "slide_058.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which conditions should be considered when performing loop testing?",
+                      "Entry and exit conditions of the loop",
+                      "Performance impact of the loop",
+                      "Initialization of loop variables",
+                      "user interface appearance during loop execution"
+                  ]
+    },
+    {
+        "file":  "slide_059.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which element is crucial in identifying and describing actors in a software system?",
+                      "Role specification",
+                      "Data flow diagram",
+                      "use case diagram",
+                      "Entity-relationship diagram"
+                  ]
+    },
+    {
+        "file":  "slide_060.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which principles should be followed when designing classes for a movie shop application?",
+                      "Encapsulation",
+                      "Single Responsibility Principle",
+                      "Global Variable Principle",
+                      "OpenJClosed Principle",
+                      "Non-redundant Data Principle"
+                  ]
+    },
+    {
+        "file":  "slide_061.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is a crucial step when developing testable requirements from a problem statement?",
+                      "Identifying key functionalities needed",
+                      "Ignoring edge cases in initial phases",
+                      "Focusing solely on user interface design",
+                      "Developing code before defining requirements"
+                  ]
+    },
+    {
+        "file":  "slide_062.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "When evaluating and refining Al-generated outputs, which of the following actions are recommended?",
+                      "Testing the outputs against real-world scenarios",
+                      "Iterating based on feedback from domain experts",
+                      "Assuming all generated outputs are correct",
+                      "Discarding outputs that do not meet initial expectations without analysis",
+                      "Comparing outputs with established benchmarks"
+                  ]
+    },
+    {
+        "file":  "slide_063.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which practices help in ensuring the requirements gathered are consistent and effective?",
+                      "Regular communication with stakeholders",
+                      "Cross-verification with other team members",
+                      "Documenting requirements in unstructured formats",
+                      "Incorporating feedback loops",
+                      "Avoiding changes to requirements once finalized"
+                  ]
+    },
+    {
+        "file":  "slide_064.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a primary difference between software engineering and computer science?",
+                      "A",
+                      "Software engineering focuses more on practical application in development",
+                      "Computer science emphasizes software testing only",
+                      "Software engineering is only concerned with programming languages",
+                      "Computer science deals strictly with hardware components"
+                  ]
+    },
+    {
+        "file":  "slide_065.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following strategies can be applied to enhance the implementation of real-world software",
+                      "solutions?",
+                      "Incremental development",
+                      "Modular design",
+                      "using a single-threaded architecture for all applications",
+                      "Ignoring user feedback during development",
+                      "Continuous integration and testing"
+                  ]
+    },
+    {
+        "file":  "slide_066.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following statements accurately describe the application of the Bridge Pattern in software design?",
+                      "C",
+                      "It separates an abstraction from its implementation.",
+                      "It enhances flexibility by allowing different implementations to be interchanged.",
+                      "It enforces a single instance of a class to be shared across systems.",
+                      "It primarily focuses on simplifying complex conditional structures _",
+                      "It is used to handle complex event interactions between objects _"
+                  ]
+    },
+    {
+        "file":  "slide_067.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary role of design patterns in addressing non-functional requirements?",
+                      "They provide proven solutions that enhance system qualities like petformance and scalability.",
+                      "They guarantee that all functional requirements are met",
+                      "They replace the need for thorough testing.",
+                      "They ensure complete elimination of system bugs _"
+                  ]
+    },
+    {
+        "file":  "slide_068.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify\u0027 the roles and responsibilities that contribute to successful project planning in software development",
+                      "F.",
+                      "Project Manager ensures alignment with project goals",
+                      "Business Analyst gathers and defines requirements",
+                      "Quality Assurance ensures deliverables meet standards",
+                      "Database Administrator designs user interfaces",
+                      "Sales Representative tracks project progress",
+                      "Network Engineer selects programming languages"
+                  ]
+    },
+    {
+        "file":  "slide_069.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following characteristics define a \u0027God Class\u0027 in software design?",
+                      "Centralizes the control of many aspects of a program _",
+                      "Has too many responsibilities, violating the Single Responsibility Principle.",
+                      "Uses the Factory Pattern extensively.",
+                      "Facilitates interaction between loosely coupled classes _",
+                      "Adheres strictly to the Open-Closed Principle."
+                  ]
+    },
+    {
+        "file":  "slide_070.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identity\u0027 the key differences between black box, white box, and regression testing?",
+                      "Black box testing focuses on input-output without knowing the intemal code.",
+                      "White box testing involves testing internal logic and structure of the code.",
+                      "Regression testing is only done at the end of a development cycle.",
+                      "Regression testing ensures new code changes do not adversely affect existing features _",
+                      "White box testing is also known as functional testing."
+                  ]
+    },
+    {
+        "file":  "slide_071.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are best practices for managing IT project scope and requirements?",
+                      "Clearly defining project objectives",
+                      "Engaging stakeholders throughout the project lifecycle",
+                      "Avoiding changes to initial requirements",
+                      "Regularly reviewing and updating project scope",
+                      "Minimizing stakeholder involvement"
+                  ]
+    },
+    {
+        "file":  "slide_072.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How can one differentiate between ternary and binary associations in class diagrams?",
+                      "By the number of classes involved in the association.",
+                      "By the types of methods each class has _",
+                      "By the size of the class diagram _",
+                      "By the number of attributes each class possesses."
+                  ]
+    },
+    {
+        "file":  "slide_073.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are key components of IJML diagrams in software modeling?",
+                      "Class diagrams",
+                      "Sequence diagrams",
+                      "Gantt charts",
+                      "use case diagrams",
+                      "Flowcharts"
+                  ]
+    },
+    {
+        "file":  "slide_074.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What are the components of a decision tree?",
+                      "Nodes, which represent features or decisions.",
+                      "Edges, which represent the outcome of a decision at a node.",
+                      "Leaves, which represent final decisions or predictions.",
+                      "Layers, which stack to increase the tree\u0027s height",
+                      "Clusters, which group similar nodes together."
+                  ]
+    },
+    {
+        "file":  "slide_075.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which scenarios would require applying UML modeling techniques to create diagrams?",
+                      "Designing a new software application",
+                      "Re-engineering an existing system",
+                      "Communicating complex system architecture",
+                      "Writing user manuals",
+                      "Conducting market analysis"
+                  ]
+    },
+    {
+        "file":  "slide_076.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are key components of a software development process?",
+                      "F.",
+                      "Requirements gathering",
+                      "Design and architecture",
+                      "Implementation and coding",
+                      "Testing and validation",
+                      "Setting the product price",
+                      "Marketing and sales"
+                  ]
+    },
+    {
+        "file":  "slide_077.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the difference between change management and version control in software development?",
+                      "Change management focuses on process; version control focuses on code history",
+                      "Change management involves code merging; version control involves stakeholder communication",
+                      "Change management automates testing; version control automates deployment",
+                      "Change management is for developers; version control is for users"
+                  ]
+    },
+    {
+        "file":  "slide_078.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a significant challenge posed by generative Al to society?",
+                      "Increased manual labor",
+                      "Lack of transparency in decision-making",
+                      "Reduced demand for data analysis",
+                      "Decreased internet usage"
+                  ]
+    },
+    {
+        "file":  "slide_079.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a primary reason for utilizing metrics in measuring and controlling software quality?",
+                      "To provide quantitative data on software performance.",
+                      "To replace the need for software testing entirely.",
+                      "To ensure compliance with all industry standards automatically.",
+                      "To enhance user interface design aesthetics _"
+                  ]
+    },
+    {
+        "file":  "slide_080.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In software development, what is the primary objective of conducting a retrospective meeting in Agile",
+                      "methodologies?",
+                      "To reflect on past iterations and improve future processes",
+                      "To assign tasks for the next sprint",
+                      "To evaluate individual team member performance",
+                      "To finalize user stories for release"
+                  ]
+    },
+    {
+        "file":  "slide_081.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a fundamental concept in grouping related functionalities to create comprehensive use cases?",
+                      "Ensuring maximum code reuse",
+                      "Identifying common goals",
+                      "Minimizing system complexity",
+                      "Maximizing user interface efficiency"
+                  ]
+    },
+    {
+        "file":  "slide_082.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How does Al enhance decision-making and operational efficiency in businesses?",
+                      "By analyzing large datasets to provide actionable insights",
+                      "By replacing all human roles in decision-making processes",
+                      "By ensuring that all business decisions are made without any risk",
+                      "By reducing the need for any operational protocols"
+                  ]
+    },
+    {
+        "file":  "slide_083.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the purpose of applying constraints in UML class diagrams?",
+                      "To make the diagram visually appealing",
+                      "To specify\u0027 conditions and rules for classes and relationships",
+                      "To define user interface layouts",
+                      "To determine the sequence of user interactions"
+                  ]
+    },
+    {
+        "file":  "slide_084.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "When analyzing the effectiveness of prompts used in a project, what is a key factor to consider?",
+                      "Clarity and relevance of the prompts to the intended task.",
+                      "The length of the prompt being as short as possible, regardless of content",
+                      "The use of complex vocabulary to demonstrate expertise.",
+                      "The number of prompts used in quick succession."
+                  ]
+    },
+    {
+        "file":  "slide_085.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following practices can help developers identify and fix bugs in a program?",
+                      "Select THREE correct answers",
+                      "using breakpoints to inspect code execution",
+                      "Code review by peers",
+                      "Logging outputs for error tracking",
+                      "Ignoring minor warnings",
+                      "Reducing code comments"
+                  ]
+    },
+    {
+        "file":  "slide_086.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify the key components needed to develop a comprehensive use case specification for a video shop.",
+                      "Sellect three correct answers",
+                      "Actors",
+                      "Preconditions",
+                      "Main success scenario",
+                      "Code implementation details",
+                      "Database schema"
+                  ]
+    },
+    {
+        "file":  "slide_087.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of a movie shop, which inventory control strategy would be most effective in managing seasonal",
+                      "movie rentals?",
+                      "Just-ln-Time (JIT) inventory",
+                      "Economic Order Quantity (EOQ) model",
+                      "ABC analysis",
+                      "First In, First Out (FIFO) system"
+                  ]
+    },
+    {
+        "file":  "slide_088.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How should an association class be implemented in a UML class diagram to model student-course",
+                      "relationships?",
+                      "By connecting nuo classes with an association class",
+                      "By creating a new class independent of others",
+                      "By using the inheritance relationship",
+                      "By representing it as a separate use case"
+                  ]
+    },
+    {
+        "file":  "slide_089.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are key requirements modeling techniques in software development?",
+                      "use Case Modeling",
+                      "Entity-Relationship Diagrams",
+                      "Code Refactoring",
+                      "Automated Testing",
+                      "Class Diagrams"
+                  ]
+    },
+    {
+        "file":  "slide_090.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify the key participants typically involved in a code review process _",
+                      "Select 2 correct answers",
+                      "Code author",
+                      "peer reviewers",
+                      "External clients",
+                      "Marketing team members",
+                      "Project manager"
+                  ]
+    },
+    {
+        "file":  "slide_091.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are effective prompting techniques when using generative Al tools for coding?",
+                      "Providing clear and specific instructions",
+                      "Defining the context and constraints of the task",
+                      "using ambiguous language for flexibility",
+                      "Avoiding examples to let the Al be creative",
+                      "Iteratively refining prompts based on output"
+                  ]
+    },
+    {
+        "file":  "slide_092.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a key aspect to focus on when identifrying nonfunctional requirements in system design?",
+                      "System performance metrics",
+                      "user interface design",
+                      "Team roles and responsibilities",
+                      "Stakeholder names"
+                  ]
+    },
+    {
+        "file":  "slide_093.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the best practice for assessing the risk impact on project scope during software development?",
+                      "Performing a cost-benefit analysis",
+                      "Conducting weekly status meetings",
+                      "Running a risk assessment workshop",
+                      "Utilizing a project management software tool"
+                  ]
+    },
+    {
+        "file":  "slide_094.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which statement best describes unit testing in software development?",
+                      "unit testing focuses on individual components.",
+                      "unit testing evaluates business requirements.",
+                      "unit testing is performed in a production environment",
+                      "unit testing ensures system performance under load."
+                  ]
+    },
+    {
+        "file":  "slide_095.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following components are essential when constructing a state machine diagram for a movie",
+                      "rental system ?",
+                      "States representing different phases of rental",
+                      "Transitions indicating movement between states",
+                      "Initial and final states marking the start and end",
+                      "Database schema",
+                      "user interface design"
+                  ]
+    },
+    {
+        "file":  "slide_096.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following principles are key practices in software engineering?",
+                      "Encapsulation",
+                      "Iterative development",
+                      "Requirement analysis",
+                      "Quantum computing integration",
+                      "Biological data processing"
+                  ]
+    },
+    {
+        "file":  "slide_097.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are effective techniques for analyzing key implementation strategies in software",
+                      "development?",
+                      "Code review sessions",
+                      "Pair programming",
+                      "using outdated documentation",
+                      "Ignoring team feedback",
+                      "Utilizing design patterns"
+                  ]
+    },
+    {
+        "file":  "slide_098.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of regression testing, what is the primary focus?",
+                      "To ensure that recent code changes have not adversely affected existing functionalities",
+                      "To identify\u0027 potential security vulnerabilities in the software",
+                      "To enhance the software\u0027s user interface and user experience",
+                      "To optimize the software\u0027s performance and load handling capabilities"
+                  ]
+    },
+    {
+        "file":  "slide_099.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the significance of establishing standards in software quality assurance?",
+                      "Standards ensure consistency and reliability in softy.\u0027are quality.",
+                      "Standards eliminate the need for software debugging.",
+                      "Standards guarantee the success of any softy.\u0027are project",
+                      "Standards focus on maximizing software performance speed."
+                  ]
+    },
+    {
+        "file":  "slide_100.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which testing technique is most suitable for identifying independent paths in a flow graph?",
+                      "Basis path testing",
+                      "Regression testing",
+                      "Black box testing",
+                      "White box testing"
+                  ]
+    },
+    {
+        "file":  "slide_101.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are necessary components to interpret detailed specifications of use cases?",
+                      "Understanding of system requirements",
+                      "Comprehension of flow logic",
+                      "Knowledge of programming languages",
+                      "Awareness of user interactions",
+                      "Experience with code debugging"
+                  ]
+    },
+    {
+        "file":  "slide_102.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary purpose of defining the key components of a software project plan?",
+                      "To provide a structured framework for scheduling and resource allocation.",
+                      "To eliminate all risks associated with the project",
+                      "To ensure that the project is completed under budget",
+                      "To automate all project tasks and processes _"
+                  ]
+    },
+    {
+        "file":  "slide_103.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a primary benefit of identifying and correcting common issues in requirement specifications early in",
+                      "the project?",
+                      "Reduces costly revisions during later development phases",
+                      "Increases the likelihood of project delays",
+                      "Ensures the project scope is expanded",
+                      "Focuses mainly on reducing documentation"
+                  ]
+    },
+    {
+        "file":  "slide_104.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identity\u0027 the key principles of modularity in software development?",
+                      "Encapsulation",
+                      "Global variables for all modules",
+                      "Decoupling",
+                      "Centralized error handling",
+                      "Reusable components"
+                  ]
+    },
+    {
+        "file":  "slide_105.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "When implementing the Strategy Pattern, what is the primary benefit of encapsulating varying behaviors?",
+                      "Enhances flexibility by allowing behaviors to change independently of clients",
+                      "Reduces code complexity by merging strategy logic with client logic",
+                      "Ensures security by locking strategies to specific client methods",
+                      "Increases performance by parallel processing strategies"
+                  ]
+    },
+    {
+        "file":  "slide_106.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary goal of white box testing?",
+                      "To validate the internal logic and structure of the code.",
+                      "To evaluate the user experience of the software.",
+                      "To ensure the software meets business requirements.",
+                      "To test the software\u0027s performance under load."
+                  ]
+    },
+    {
+        "file":  "slide_107.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify\u0027 the principles and practices that are core to Agile methodologies.",
+                      "Customer collaboration over contract negotiation",
+                      "Responding to change over following a plan",
+                      "Working software over comprehensive documentation",
+                      "Heavy\u0027 upfront planning",
+                      "Strict adherence to requirements"
+                  ]
+    },
+    {
+        "file":  "slide_108.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a primary function of the key classes in a rule-based chatbot application?",
+                      "To process user inputs and generate appropriate responses based on predefined rules.",
+                      "To randomly generate responses without considering user input",
+                      "To mimic human conversation style without any underlying algorithm.",
+                      "To store all user data permanently for future reference."
+                  ]
+    },
+    {
+        "file":  "slide_109.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a primary responsibility of the project manager in a software development team?",
+                      "Coordinating tasks and activities among team members",
+                      "Developing the software code",
+                      "Testing the softy.\u0027are for bugs",
+                      "Designing the user interface"
+                  ]
+    },
+    {
+        "file":  "slide_110.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of software engineering, how does the Observer Pattern ensure decoupling between Subject",
+                      "and Observer?",
+                      "By using an interface for observers to register with subjects",
+                      "By inheriting properties from both subject and observer",
+                      "By embedding observer logic directly into subjects",
+                      "By allowing direct access beueen subjects and observers"
+                  ]
+    },
+    {
+        "file":  "slide_111.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which statement best describes unit testing in software development?",
+                      "unit testing focuses on individual components.",
+                      "unit testing evaluates business requirements.",
+                      "unit testing is performed in a production environment",
+                      "unit testing ensures system performance under load."
+                  ]
+    },
+    {
+        "file":  "slide_112.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How do multiplicities in LJML diagrams affect the understanding of relationships between classes?",
+                      "They define how many instances of one class can relate to one instance of another class",
+                      "They specify the data types for class attributes",
+                      "They control the execution flow in sequence diagrams",
+                      "They determine the inheritance hierarchy in class diagrams"
+                  ]
+    },
+    {
+        "file":  "slide_113.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which techniques are essential for effective acceptance testing in a movie shop application?",
+                      "user story validation.",
+                      "Scenario-based testing.",
+                      "Static code analysis _",
+                      "Load testing.",
+                      "Stakeholder feedback sessions"
+                  ]
+    },
+    {
+        "file":  "slide_114.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is an essential focus area when conducting effective code reviews?",
+                      "Code readability and maintainability",
+                      "Maximizing code execution speed above all else",
+                      "Ensuring the code strictly follows one coding style",
+                      "Focusing only on syntax errors"
+                  ]
+    },
+    {
+        "file":  "slide_115.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following practices can be considered part of implementing and documenting a requirements",
+                      "analysis in software development?",
+                      "Conducting stakeholder interviews",
+                      "Creating use case diagrams",
+                      "Designing database schemas",
+                      "Writing detailed user stories",
+                      "Implementing unit tests"
+                  ]
+    },
+    {
+        "file":  "slide_116.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which design pattern controls access to another object by acting as a placeholder?",
+                      "Proxy Pattern",
+                      "Singleton Pattern",
+                      "Factory Pattern",
+                      "Mediator Pattern"
+                  ]
+    },
+    {
+        "file":  "slide_117.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify key factors to consider when applying analysis and design methodologies to a real-world movie shop",
+                      "scenario.",
+                      "Customer demographics",
+                      "Inventory turnover rates",
+                      "Staff lunch breaks",
+                      "Seasonal demand fluctuations",
+                      "Weekly cleaning schedules"
+                  ]
+    },
+    {
+        "file":  "slide_118.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following best describes a scenario where a system responds to input and changes state in",
+                      "software systems ?",
+                      "A",
+                      "Actor Interaction",
+                      "Functional Requirement",
+                      "use Case Scenario",
+                      "Domain Model"
+                  ]
+    },
+    {
+        "file":  "slide_119.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify\u0027 the roles and responsibilities that contribute to successful project planning in software development",
+                      "F.",
+                      "Project Manager ensures alignment with project goals",
+                      "Business Analyst gathers and defines requirements",
+                      "Quality Assurance ensures deliverables meet standards",
+                      "Database Administrator designs user interfaces",
+                      "Sales Representative tracks project progress",
+                      "Network Engineer selects programming languages"
+                  ]
+    },
+    {
+        "file":  "slide_120.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which testing method is most suitable for validating business requirements?",
+                      "Black box testing",
+                      "White box testing",
+                      "unit testing",
+                      "Integration testing"
+                  ]
+    },
+    {
+        "file":  "slide_121.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the purpose of applying constraints in UML class diagrams?",
+                      "To make the diagram visually appealing",
+                      "To specify\u0027 conditions and rules for classes and relationships",
+                      "To define user interface layouts",
+                      "To determine the sequence of user interactions"
+                  ]
+    },
+    {
+        "file":  "slide_122.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Why is understanding the significance of software engineering important in managing software development?",
+                      "It solely focuses on coding practices _",
+                      "It eliminates all risks in software projects.",
+                      "It guarantees the success of any software project",
+                      "It provides a framework for organizing, planning, and executing projects efficiently."
+                  ]
+    },
+    {
+        "file":  "slide_123.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In constructing a use-case model, which elements are important to capture functional requirements efficiently?",
+                      "Actors and their interactions",
+                      "Scenarios of system usage",
+                      "Detailed code algorithms",
+                      "System boundaries",
+                      "Hardware specifications"
+                  ]
+    },
+    {
+        "file":  "slide_124.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How does Generative Al differ from traditional Al?",
+                      "Generative Al creates new content while traditional Al focuses on pattern recognition",
+                      "Generative Al operates without data input",
+                      "Traditional Al requires more computational power than Generative Al",
+                      "Traditional Al can self-improve without human intervention"
+                  ]
+    },
+    {
+        "file":  "slide_125.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify the key components needed to develop a comprehensive use case specification for a video shop.",
+                      "Sellect three correct answers",
+                      "Actors",
+                      "Preconditions",
+                      "Main success scenario",
+                      "Code implementation details",
+                      "Database schema"
+                  ]
+    },
+    {
+        "file":  "slide_126.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following statements best explains how data analytics improves decision-making in businesses?",
+                      "A. Data analytics provides actionable insights based on patterns and trends in data, leading to informed",
+                      "decision-making.",
+                      "Data analytics eliminates the need for human intuition in business decisions.",
+                      "Data analytics solely focuses on historical data, making it irrelevant for future decision-making.",
+                      "Data analytics automates all business decision-making processes _"
+                  ]
+    },
+    {
+        "file":  "slide_127.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What are core activities involved in the software implementation phase?",
+                      "Select 2 correct answers",
+                      "Coding and integration",
+                      "Testing and debugging",
+                      "Branding and marketing",
+                      "Deployment and maintenance",
+                      "Design and prototyping"
+                  ]
+    },
+    {
+        "file":  "slide_128.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Why is abstraction significant in use case analysis?",
+                      "Abstraction helps simplify complex systems by focusing on higher-level operations _",
+                      "Abstraction eliminates all complexity by removing lower-level operations _",
+                      "Abstraction introduces complexity by adding more detailed operations _",
+                      "Abstraction is used to ensure systems are isolated from external factors."
+                  ]
+    },
+    {
+        "file":  "slide_129.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the process of black box testing, what is the primary focus when evaluating system outputs?",
+                      "Verifying outputs against expected results",
+                      "Ensuring all code is covered",
+                      "Improving software performance",
+                      "Designing complex algorithms"
+                  ]
+    },
+    {
+        "file":  "slide_130.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What should you ensure when applying problem-solving skills to real-world scenarios in software projects?",
+                      "Understand the context and constraints of the problem",
+                      "Focus solely on technical solutions",
+                      "Rely on existing templates without modification",
+                      "Prioritize speed over accuracy"
+                  ]
+    },
+    {
+        "file":  "slide_131.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How can state machine diagrams be used to improve the analysis and design process in a movie shop",
+                      "scenario?",
+                      "By simplifying the coding process",
+                      "By reducing the need for inventory checks",
+                      "By providing a clear visualization of system states and transitions",
+                      "By enhancing customer service protocols"
+                  ]
+    },
+    {
+        "file":  "slide_132.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of these Java best practices helps in writing clean, maintainable code?",
+                      "using meaningful variable names",
+                      "Avoiding the use of comments",
+                      "Maximizing the use of global variables",
+                      "Writing all code in a single method"
+                  ]
+    },
+    {
+        "file":  "slide_133.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How can ChatGPT assist in Java programming?",
+                      "By explaining programming concepts and debugging code",
+                      "By compiling and running Java applications",
+                      "By automatically generating complete Java applications",
+                      "By providing real-time collaboration between developers"
+                  ]
+    },
+    {
+        "file":  "slide_134.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are effective techniques for analyzing key implementation strategies in software",
+                      "development?",
+                      "Code review sessions",
+                      "Pair programming",
+                      "using outdated documentation",
+                      "Ignoring team feedback",
+                      "Utilizing design patterns"
+                  ]
+    },
+    {
+        "file":  "slide_135.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How can one differentiate between ternary and binary associations in class diagrams?",
+                      "By the number of classes involved in the association.",
+                      "By the types of methods each class has _",
+                      "By the size of the class diagram _",
+                      "By the number of attributes each class possesses."
+                  ]
+    },
+    {
+        "file":  "slide_136.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the significance of establishing standards in software quality assurance?",
+                      "Standards ensure consistency and reliability in softy.\u0027are quality.",
+                      "Standards eliminate the need for software debugging.",
+                      "Standards guarantee the success of any softy.\u0027are project",
+                      "Standards focus on maximizing software performance speed."
+                  ]
+    },
+    {
+        "file":  "slide_137.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which LJML diagrams would you use to represent the dynamic behavior of a software system?",
+                      "Sequence diagrams",
+                      "Activity diagrams",
+                      "Deployment diagrams",
+                      "Component diagrams",
+                      "State machine diagrams"
+                  ]
+    },
+    {
+        "file":  "slide_138.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of a movie shop application, which of the following describes the correct sequence to apply",
+                      "basis path testing techniques effectively?",
+                      "Draw flow graph, determine cyclomatic complexity, and execute test paths _",
+                      "Identify independent paths, draw flow graph, and then execute test paths.",
+                      "Execute test paths, identify\u0027 errors, and then draw flow graph.",
+                      "Determine cyclomatic complexity, execute test paths, and identify errors."
+                  ]
+    },
+    {
+        "file":  "slide_139.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify\u0027 the fundamental components of a software project plan that aid in successful project execution.",
+                      "Timeline and milestones",
+                      "Cost estimation",
+                      "Team building activities",
+                      "Risk management strategy",
+                      "Company mission statement"
+                  ]
+    },
+    {
+        "file":  "slide_140.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is one key role of change management in software development?",
+                      "Facilitating smooth transitions during software updates",
+                      "Increasing the frequency of software bugs",
+                      "Reducing the need for version control systems",
+                      "Eliminating the need for user testing"
+                  ]
+    },
+    {
+        "file":  "slide_141.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Why is it important to differentiate between ternary and binary associations in class diagrams?",
+                      "To accurately represent complex relationships",
+                      "To simplify\u0027 the class diagram",
+                      "To enhance the aesthetic appeal of the diagram",
+                      "To minimize the number of classes needed"
+                  ]
+    },
+    {
+        "file":  "slide_142.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the difference between change management and version control in software development?",
+                      "Change management focuses on process; version control focuses on code history",
+                      "Change management involves code merging; version control involves stakeholder communication",
+                      "Change management automates testing; version control automates deployment",
+                      "Change management is for developers; version control is for users"
+                  ]
+    },
+    {
+        "file":  "slide_143.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the main purpose of the Proxy Design Pattern in software design?",
+                      "To control access to another object, adding a layer of security or functionality _",
+                      "To facilitate communication between multiple classes in a system.",
+                      "To dynamically change the behavior of an object at runtime.",
+                      "To define a complex set of operations on a group of objects _"
+                  ]
+    },
+    {
+        "file":  "slide_144.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the significance of regulatory compliance in Al systems?",
+                      "Ensures that Al applications adhere to legal standards and ethical guidelines, minimizing risk.",
+                      "Allows Al systems to operate without human supervision, enhancing operational efficiency _",
+                      "Primarily focuses on the technical accuracy and performance of Al systems _",
+                      "Eliminates the need for audits and assessments of Al systems."
+                  ]
+    },
+    {
+        "file":  "slide_145.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What role do extension points play in structuring a use case?",
+                      "They define the start and end conditions of a use case",
+                      "They dictate the sequence of steps in the main flow",
+                      "They specify\u0027 the error handling routines",
+                      "They allow flexibility by providing optional paths within a use case"
+                  ]
+    },
+    {
+        "file":  "slide_146.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of the Unified Process framework, what is a key characteristic?",
+                      "Iterative development",
+                      "Strict sequential phases",
+                      "Detailed initial planning",
+                      "Minimal stakeholder interaction"
+                  ]
+    },
+    {
+        "file":  "slide_147.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of UML diagrams for banking software, which scenarios require the application of generalization",
+                      "and inheritance?",
+                      "Different types of accounts with shared features",
+                      "Transaction processing between accounts",
+                      "Various customer statuses with common privileges",
+                      "Login authentication process",
+                      "Loan types sharing interest calculation methods"
+                  ]
+    },
+    {
+        "file":  "slide_148.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How does cohesion in class design impact software development?",
+                      "High cohesion leads to classes that are easier to maintain and understand",
+                      "Low cohesion results in better modularity and flexibility.",
+                      "High cohesion means a class has many responsibilities, improving performance.",
+                      "Cohesion is unrelated to the ease of debugging a class _"
+                  ]
+    },
+    {
+        "file":  "slide_149.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following best defines design goals for software quality?",
+                      "Objectives aimed at enhancing software\u0027s reliability and performance",
+                      "Standards established for software testing procedures",
+                      "Metrics used to quantify software quality attributes",
+                      "Processes to ensure team collaboration and efficiency"
+                  ]
+    },
+    {
+        "file":  "slide_150.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In practical exercises for software development, what is an important factor to consider when applying course",
+                      "concepts?",
+                      "Alignment with real-world scenarios",
+                      "Strict adherence to theoretical examples",
+                      "Focus solely on speed of completion",
+                      "Avoidance of complex problem-solving"
+                  ]
+    },
+    {
+        "file":  "slide_151.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a primary reason for utilizing metrics in measuring and controlling software quality?",
+                      "To provide quantitative data on software performance.",
+                      "To replace the need for software testing entirely.",
+                      "To ensure compliance with all industry standards automatically.",
+                      "To enhance user interface design aesthetics _"
+                  ]
+    },
+    {
+        "file":  "slide_152.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a key requirement for project success in the context of use case development?",
+                      "Clear and detailed specifications that all stakeholders understand.",
+                      "A fast-paced development cycle to outpace competitors",
+                      "A large team to handle diverse project aspects _",
+                      "Frequent changes to adapt to new technologies _"
+                  ]
+    },
+    {
+        "file":  "slide_153.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is a crucial step to validate that system requirements are complete?",
+                      "Conducting a thorough requirements review",
+                      "Assuming stakeholder agreement",
+                      "Relying solely on automated tools",
+                      "Skipping documentation for minor requirements"
+                  ]
+    },
+    {
+        "file":  "slide_154.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What are some ethical considerations when deploying Al systems?",
+                      "Bias in Al algorithms.",
+                      "Privacy and data protection.",
+                      "Al\u0027s inability to perform complex calculations.",
+                      "Job displacement and economic impacts.",
+                      "The color of the Al interface."
+                  ]
+    },
+    {
+        "file":  "slide_155.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How does modularity help in managing the complexity of software systems?",
+                      "By breaking down systems into smaller, manageable components",
+                      "By increasing the overall size of the codebase",
+                      "By eliminating the need for design patterns",
+                      "By reducing the need for programming languages"
+                  ]
+    },
+    {
+        "file":  "slide_156.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the key component of a software project plan that outlines the timeline and milestones?",
+                      "Schedule Management Plan",
+                      "Quality Management Plan",
+                      "Risk Management Plan",
+                      "Communication Management Plan"
+                  ]
+    },
+    {
+        "file":  "slide_157.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary role of the Factory Pattern in applying the open-closed principle in software design?",
+                      "To allow software entities to be open for extension but closed for modification.",
+                      "To ensure that a class has only one instance and provides a global point of access to it",
+                      "To provide a way to defer the instantiation of objects until necessary.",
+                      "To simplify code readability by reducing the number of classes needed."
+                  ]
+    },
+    {
+        "file":  "slide_158.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify important aspects of the quality assurance process _",
+                      "Regular audits to ensure compliance with standards.",
+                      "Training programs to enhance team skills and knowledge",
+                      "Marketing strategies to improve software visibility.",
+                      "user interface design to enhance user experience."
+                  ]
+    },
+    {
+        "file":  "slide_159.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which UML diagram would be most suitable to represent the structure of a banking application, focusing on",
+                      "the relationships between account holders, accounts, and transactions?",
+                      "Class Diagram",
+                      "Sequence Diagram",
+                      "Activity Diagram",
+                      "State Diagram"
+                  ]
+    },
+    {
+        "file":  "slide_160.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are commonly recognized design pattems in software development?",
+                      "Singleton Pattern",
+                      "Factory Pattern",
+                      "Decorator Pattern",
+                      "Proprietary Pattern",
+                      "Exclusive Pattern"
+                  ]
+    },
+    {
+        "file":  "slide_161.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which testing technique is most suitable for identifying independent paths in a flow graph?",
+                      "Basis path testing",
+                      "Regression testing",
+                      "Black box testing",
+                      "White box testing"
+                  ]
+    },
+    {
+        "file":  "slide_162.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary objective of black box testing?",
+                      "To evaluate software functionality without examining internal code",
+                      "To improve code readability and maintainability",
+                      "To assess the scalability of the software architecture",
+                      "To determine the software\u0027s compliance with coding standards"
+                  ]
+    },
+    {
+        "file":  "slide_163.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary purpose of acceptance testing in a movie shop application?",
+                      "To ensure the application meets business requirements.",
+                      "To identify\u0027 syntax errors in the code.",
+                      "To test the integration of different modules _",
+                      "To assess the performance under load"
+                  ]
+    },
+    {
+        "file":  "slide_164.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the purpose of applying estimation techniques in project management0",
+                      "To establish project scope",
+                      "To predict project size and duration",
+                      "To identify project risks",
+                      "To create a detailed project plan"
+                  ]
+    },
+    {
+        "file":  "slide_165.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In software development, what is the primary objective of conducting a retrospective meeting in Agile",
+                      "methodologies?",
+                      "To reflect on past iterations and improve future processes",
+                      "To assign tasks for the next sprint",
+                      "To evaluate individual team member performance",
+                      "To finalize user stories for release"
+                  ]
+    },
+    {
+        "file":  "slide_166.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of a movie shop, which analysis method is most suitable for understanding customer behavior",
+                      "and preferences?",
+                      "Regression analysis",
+                      "Customer segmentation analysis",
+                      "Inventory turnover analysis",
+                      "SWOT analysis"
+                  ]
+    },
+    {
+        "file":  "slide_167.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following best captures the concept of a \u0027user story\u0027 in Agile development?",
+                      "A detailed technical specification of a feature",
+                      "A simple description of a feature from an end-user perspective",
+                      "A contract beueen developers and stakeholders",
+                      "A timeline for project delivery"
+                  ]
+    },
+    {
+        "file":  "slide_168.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How do standards and metrics contribute to maintaining consistent software quality in quality assurance?",
+                      "They provide benchmarks and measurements to maintain consistent software quality.",
+                      "They outline the software development lifecycle stages _",
+                      "They focus primarily on code optimization techniques.",
+                      "They dictate the programming languages and design pattern used in development."
+                  ]
+    },
+    {
+        "file":  "slide_169.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is an example of multiplicity in a IJML class diagram?",
+                      "One to many",
+                      "private",
+                      "Abstract",
+                      "Extends"
+                  ]
+    },
+    {
+        "file":  "slide_170.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which factor best indicates the impact of a risk on a software development project?",
+                      "Potential consequences on project milestones",
+                      "The number of team members affected",
+                      "Availability of risk mitigation strategies",
+                      "Compliance with industry standards"
+                  ]
+    },
+    {
+        "file":  "slide_171.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following actions are part of implementing various types of software tests effectively?",
+                      "Defining clear test objectives",
+                      "Choosing appropriate testing tools",
+                      "Avoiding documentation of test cases",
+                      "Conducting thorough test reviews",
+                      "Emphasizing only positive test results"
+                  ]
+    },
+    {
+        "file":  "slide_172.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which approach in software modeling starts with the overall system design and then progressively breaks it",
+                      "down into smaller components or modules?",
+                      "Sequential approach",
+                      "Iterative approach",
+                      "Top-down approach",
+                      "Bottom-up approach"
+                  ]
+    },
+    {
+        "file":  "slide_173.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following statements about the Strategy Pattern are true?",
+                      "It provides a way to choose algorithms at runtime.",
+                      "It encapsulates varying behaviors in classes.",
+                      "It restricts the use of inheritance.",
+                      "It keeps the algorithm implementation independent of client classes _",
+                      "It forces all classes to implement the same interface."
+                  ]
+    },
+    {
+        "file":  "slide_174.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following elements can be part of a IJML Class Diagram?",
+                      "Attributes",
+                      "Methods",
+                      "Actors",
+                      "Nodes",
+                      "Relationships"
+                  ]
+    },
+    {
+        "file":  "slide_175.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary purpose of configuration management In software development?",
+                      "To maintain consistency of a product\u0027s performance and functionality",
+                      "To enhance the user interface of the software",
+                      "To increase the speed of software development",
+                      "To automate software testing processes"
+                  ]
+    },
+    {
+        "file":  "slide_176.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are valid ways Al tools can enhance Java development workflows?",
+                      "Select 3 corect answers _",
+                      "Automating code refactoring tasks",
+                      "Generating unit tests automatically",
+                      "Completely replacing human developers",
+                      "Providing intelligent code suggestions",
+                      "Removing the need for code reviews"
+                  ]
+    },
+    {
+        "file":  "slide_177.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following conditions may cause an extension to occur in a use case?",
+                      "(Select THREE correct answers.)",
+                      "Condition-based extensions",
+                      "Event-driven extensions",
+                      "Exception-driven extensions",
+                      "Time-based extensions",
+                      "Actor-based extensions"
+                  ]
+    },
+    {
+        "file":  "slide_178.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is one of the advantages of using incremental development In software engineering?",
+                      "Allows for frequent feedback and adjustments",
+                      "Ensures complete upfront knowledge of requirements",
+                      "Guarantees minimal bugs in the final product",
+                      "Reduces the need for design documentation"
+                  ]
+    },
+    {
+        "file":  "slide_179.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "During requirements analysis, what is an essential activity to ensure comprehensive understanding of the",
+                      "system requirements?",
+                      "Engaging with end users to gather detailed requirements",
+                      "Immediately starting code development to test assumptions",
+                      "Focusing solely on technical specifications",
+                      "Skipping documentation to save time"
+                  ]
+    },
+    {
+        "file":  "slide_180.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which components are essential in constructing a comprehensive use-case model?",
+                      "Actors",
+                      "Scenarios",
+                      "System boundaries",
+                      "Database schemas"
+                  ]
+    },
+    {
+        "file":  "slide_181.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Select the principles that should be considered when designing system architectures _",
+                      "Modularity",
+                      "Scalability",
+                      "Maintainability",
+                      "Randomness",
+                      "Redundancy"
+                  ]
+    },
+    {
+        "file":  "slide_182.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following best describes the concept of \u0027abstraction\u0027 in use case analysis?",
+                      "Simplifying complex systems by focusing on essential features only",
+                      "Eliminating non-functional requirements from system design",
+                      "Ensuring all software components are reusable",
+                      "Maximizing data redundancy to improve performance"
+                  ]
+    },
+    {
+        "file":  "slide_183.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is a major activity involved in capturing system requirements in software development?",
+                      "Defining user interactions",
+                      "Implementing code",
+                      "Testing softy.\u0027are",
+                      "Deploying applications"
+                  ]
+    },
+    {
+        "file":  "slide_184.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are steps to enhance chatbot development using Amazon Q Developer?",
+                      "Utilize pre-trained models for natural language understanding.",
+                      "Integrate with cloud-based services for scalability.",
+                      "Develop Al from scratch without using any existing frameworks _",
+                      "Implement continuous learning for improved accuracy.",
+                      "Focus solely on graphical user interface design."
+                  ]
+    },
+    {
+        "file":  "slide_185.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which metrics are commonly used to measure softy.\u0027are quality?",
+                      "Defect density",
+                      "Market share growth",
+                      "Code churn rate",
+                      "Employee satisfaction index",
+                      "Mean time to failure"
+                  ]
+    },
+    {
+        "file":  "slide_186.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary benefit of using the Factory Pattern in software design?",
+                      "It promotes code reusability by allowing the creation of objects without specifying the exact class.",
+                      "It ensures a single instance of a class is created",
+                      "It simplifies the interface for object creation by using inheritance.",
+                      "It provides a way to structure code with a strict hierarchy."
+                  ]
+    },
+    {
+        "file":  "slide_187.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of software development, what is a critical consideration when applying implementation",
+                      "strategies to real-world scenarios?",
+                      "Ensuring scalability to handle increased load",
+                      "Focusing solely on code aesthetics",
+                      "Avoiding the use of any third-party libraries",
+                      "Minimizing initial development time at any cost"
+                  ]
+    },
+    {
+        "file":  "slide_188.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are critical steps in evaluating the effectiveness of test cases in a software application?",
+                      "Assess code coverage to ensure comprehensive testing.",
+                      "Review test case outcomes against expected results _",
+                      "Increase the number of test cases irrespective of relevance.",
+                      "Analyze test case execution time and resource usage.",
+                      "Focus solely on the LJI aspects of the application."
+                  ]
+    },
+    {
+        "file":  "slide_189.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Select the correct elements necessary for constructing a state machine diagram for a checkout system in a",
+                      "movie shop.",
+                      "States",
+                      "Transitions",
+                      "Initial State",
+                      "Cost analysis",
+                      "Product categories"
+                  ]
+    },
+    {
+        "file":  "slide_190.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a primary difference between testing and debugging in software development?",
+                      "Testing identifies errors; debugging fixes them",
+                      "Testing fixes errors; debugging identifies them",
+                      "Testing happens after debugging",
+                      "Testing doesn\u0027t involve any code analysis"
+                  ]
+    },
+    {
+        "file":  "slide_191.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "When validating system requirements for completeness and consistency, which of the following actions",
+                      "should be taken?",
+                      "Conduct peer reviews",
+                      "Perform traceability analysis",
+                      "Only rely on initial client interviews",
+                      "Ignore stakeholder feedback",
+                      "Utilize automated tools for requirement validation"
+                  ]
+    },
+    {
+        "file":  "slide_192.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary purpose of applying defensive programming techniques in software development?",
+                      "Enhance code reliability by handling unexpected inputs gracefully",
+                      "Increase code execution speed through optimized algorithms",
+                      "Reduce the overall size of the codebase by removing redundancies",
+                      "Ensure compatibility with future versions of the programming language"
+                  ]
+    },
+    {
+        "file":  "slide_193.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How does Amazon Q Developer assist in generating Java documentation?",
+                      "By analyzing code semantics and auto-generating documentation based on it",
+                      "By converting comments into structured documentation",
+                      "By using machine learning to predict documentation needs",
+                      "By following pre-written templates for common Java classes"
+                  ]
+    },
+    {
+        "file":  "slide_194.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What are the components of a decision tree?",
+                      "Nodes, which represent features or decisions.",
+                      "Edges, which represent the outcome of a decision at a node.",
+                      "Leaves, which represent final decisions or predictions.",
+                      "Layers, which stack to increase the tree\u0027s height",
+                      "Clusters, which group similar nodes together."
+                  ]
+    },
+    {
+        "file":  "slide_195.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of version control, which practices are recommended for maintaining code integrity?",
+                      "Frequent commits with clear messages",
+                      "Ignoring merge conflicts",
+                      "Branching for new features",
+                      "Regular code reviews",
+                      "Only updating code when absolutely necessary"
+                  ]
+    },
+    {
+        "file":  "slide_196.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which conditions should be considered when performing loop testing?",
+                      "Entry\u0027 and exit conditions of the loop",
+                      "Performance impact of the loop",
+                      "Initialization of loop variables",
+                      "user interface appearance during loop execution"
+                  ]
+    },
+    {
+        "file":  "slide_197.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Select the techniques that are essential for ensuring project success by applying requirements _",
+                      "Prioritizing requirements",
+                      "Validating requirements against objectives",
+                      "Tracking requirement changes",
+                      "Ignoring user feedback",
+                      "Focusing only on technical specifications"
+                  ]
+    },
+    {
+        "file":  "slide_198.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How do UML diagrams aid in understanding system design?",
+                      "By visually representing system components and their relationships.",
+                      "By detailing the exact code implementation.",
+                      "By ensuring systems run without errors.",
+                      "By replacing the need for technical documentation."
+                  ]
+    },
+    {
+        "file":  "slide_199.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following best describes the purpose of Scrum in software development?",
+                      "Scrum is a framework for managing work with an emphasis on iterative progress.",
+                      "Scrum is a programming language used in Agile development",
+                      "Scrum is a database management system for software projects _",
+                      "Scrum is a tool for automating testing in softnare development."
+                  ]
+    },
+    {
+        "file":  "slide_200.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In a neural neuork, what is the main role of the hidden layer?",
+                      "To process inputs and pass the transformation to the output layer.",
+                      "To initialize weights for the input layer.",
+                      "To directly compare the output with expected results _",
+                      "To store static data for future input processing."
+                  ]
+    },
+    {
+        "file":  "slide_201.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Select all factors to consider when gathering project requirements using the Requirements Worksheet.",
+                      "Stakeholder needs and expectations",
+                      "Compliance with legal and regulatory standards",
+                      "Ignoring conflicting requirements",
+                      "Feasibility of implementation",
+                      "Assuming all requirements are non-negotiable"
+                  ]
+    },
+    {
+        "file":  "slide_202.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "If you need to have a cutover strategy where the replacement machine is ready for a full setup and install, then",
+                      "you would choose which of the following cutover strategies ?",
+                      "Hot failover",
+                      "Warm standby",
+                      "Cold backup",
+                      "Warm failover"
+                  ]
+    },
+    {
+        "file":  "slide_203.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Modules A and B both rely on global data or a global variable. This is an example of what type of coupling?",
+                      "Tight common coupling",
+                      "Tight external coupling",
+                      "Tight content coupling"
+                  ]
+    },
+    {
+        "file":  "slide_204.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "The buo types of strong cohesion are:",
+                      "Coincidental, temporal",
+                      "Object, strong",
+                      "Object, functional",
+                      "Communicational, sequential"
+                  ]
+    },
+    {
+        "file":  "slide_205.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which effective elements of the waterfall model than other ones?",
+                      "Documentation is produced in each phase",
+                      "The product meets the immediate needs of customers",
+                      "The waterfall model can deliver the software product with fast speed",
+                      "All of the others"
+                  ]
+    },
+    {
+        "file":  "slide_206.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following models is best suited for a system that has a very complex set of concepts, which are",
+                      "widely used across functionality sets?",
+                      "client-server",
+                      "layered",
+                      "event-based",
+                      "blackboard",
+                      "pipe-and-filter"
+                  ]
+    },
+    {
+        "file":  "slide_207.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is NOT the benefits of the Unified Process?",
+                      "Supports quality and reuse by emphasizing on architecture",
+                      "Supports / encourages risk identification and mitigation",
+                      "Easy to understand and implement",
+                      "Flexible for handling change.",
+                      "Supports to incorporate other models in the process for e.g you can use Agile in construction phase."
+                  ]
+    },
+    {
+        "file":  "slide_208.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which is a non-functional requirement example for security?",
+                      "Allow password reset",
+                      "Encrypt sensitive data with AES-256",
+                      "Allow adding users",
+                      "Generate monthly reports"
+                  ]
+    },
+    {
+        "file":  "slide_209.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "The buo types of medium cohesion are:",
+                      "There is no such thing as medium cohesion",
+                      "Sequential, logical association",
+                      "Communicational, sequential",
+                      "Coincidental, temporal"
+                  ]
+    },
+    {
+        "file":  "slide_210.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is wrong with following user story?",
+                      "\"l want the software to be easy to use.\"",
+                      "No valid user is identified",
+                      "It is not testable",
+                      "It does not specify the user this story is written for.",
+                      "The story is not valuable.",
+                      "The story is very big."
+                  ]
+    },
+    {
+        "file":  "slide_211.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "The three types of tight coupling are:",
+                      "Control; Data Structure; Message",
+                      "Content; Common; External",
+                      "There is no such thing as tight coupling",
+                      "Data; Message; None"
+                  ]
+    },
+    {
+        "file":  "slide_212.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "You have a sort function that provides no details on which sorting algorithm is used. This is an example of",
+                      "which aspect of modularity?",
+                      "Information Hiding",
+                      "Cohesion",
+                      "Data Encapsulation",
+                      "Coupling"
+                  ]
+    },
+    {
+        "file":  "slide_213.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are necessary before proper testing?",
+                      "inputs which cause issues",
+                      "inputs, expected output, and an oracle",
+                      "inputs, expected output, an oracle, and the actual output",
+                      "inputs and expected output"
+                  ]
+    },
+    {
+        "file":  "slide_214.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the four aspects of modularity can be described as: How well a module meets a single well-defined",
+                      "goal.",
+                      "Information Hiding",
+                      "Cohesion",
+                      "Data Encapsulation",
+                      "Coupling"
+                  ]
+    },
+    {
+        "file":  "slide_215.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Lean helps increase productivity by:",
+                      "A. Adding additional resources to help decrease the burden of the workload",
+                      "B. Increasing inputs to directly increase outputs.",
+                      "C. Reducing the amount of useless activity that our resources (the team members) are currently burdened",
+                      "with.",
+                      "D. Giving staff more work to help create more output"
+                  ]
+    },
+    {
+        "file":  "slide_216.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Who prioritizes the work in Scrum?",
+                      "The Team",
+                      "Scrum Master",
+                      "Team Manager",
+                      "Product Owner"
+                  ]
+    },
+    {
+        "file":  "slide_217.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of the Lean Startup, which step involves testing assumptions through experiments to validate or",
+                      "refute them?",
+                      "Measure",
+                      "Build",
+                      "C. Learn",
+                      "Prototype"
+                  ]
+    },
+    {
+        "file":  "slide_218.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What are not the key components of user stories?",
+                      "Card",
+                      "Template",
+                      "Confirmation",
+                      "Conversation"
+                  ]
+    },
+    {
+        "file":  "slide_219.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "A team is working on a problem where the requirements are well known but they are short on time. They",
+                      "prefer to start the design phase when some of the requirements have been defined. Similarly, they want to start",
+                      "coding when the design for pan of the system is ready. What model will best fit their needs?",
+                      "Sashimi",
+                      "V-model",
+                      "Waterfall",
+                      "Spiral"
+                  ]
+    },
+    {
+        "file":  "slide_220.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is a key activity in sprint planning?",
+                      "Capacity determination.",
+                      "Backlog grooming.",
+                      "Updating the task board",
+                      "Generating new user stories."
+                  ]
+    },
+    {
+        "file":  "slide_221.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following are recognized benefits of implementing phase gates and stage gates in software",
+                      "development processes? (Select all that apply)",
+                      "Improved risk management",
+                      "Increased team motivation",
+                      "Enhanced project control",
+                      "Cost reduction"
+                  ]
+    },
+    {
+        "file":  "slide_222.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Select the false statement:",
+                      "A. Continuous Integration is a subset of the capabilities in a Continuous Delivery pipeline.",
+                      "B. Continuous Integration alerts to submitting developer of build or test failure, but cannot remove the code",
+                      "committed.",
+                      "C. New processes/reports are able to be added to the Jenkins Pipeline through plug-ins",
+                      "D. Tests which meet the code coverage criteria can still be poor tests."
+                  ]
+    },
+    {
+        "file":  "slide_223.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "The purpose of the WRSPM model is to ensure that",
+                      "specifications meet the requirements _",
+                      "requirements meet specification",
+                      "None of the others"
+                  ]
+    },
+    {
+        "file":  "slide_224.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In Lean software development, what does the principle of \"defer commitment\u0027 mean?",
+                      "A",
+                      "Decisions are made to delay the product delivery to a later date",
+                      "Decisions are made just before a deadline.",
+                      "Decisions are made after having enough information from considering the alternatives.",
+                      "Decisions are made to choose the modern alternative."
+                  ]
+    },
+    {
+        "file":  "slide_225.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which one of the following statements/situations/conversations align with an agile mindset?",
+                      "A. A manager providing a status update to a customer says: \"We are done with requirements and design so",
+                      "we are 50% done.",
+                      "B. Manager: \"The customer suggesting another change in feature X which is complete as per specification.",
+                      "They agree that it was built as we agreed upon but it Bcks some functionality and will result In user frustration.",
+                      "Should we implement the change or not?\"",
+                      "Developer: \"Yes, if it does not fulfill user needs, we should make the change.\"",
+                      "C. A software vendor says to a client: \"We must define exactly what the user needs and put that in agreement\"",
+                      "D. A manager e-mails her team: \"Meeting face to face just for a 15 minute discussion is inefficient, let us all",
+                      "just dial-in from our desk."
+                  ]
+    },
+    {
+        "file":  "slide_226.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "A startup company is developing a mobile app for food delivery. The requirements are well-defined, the",
+                      "technology stack is proven, and the team has extensive experience with similar projects. However, the market",
+                      "is highly competitive and time-to-market is critical. Which development model should they choose?",
+                      "Waterfall",
+                      "Spiral",
+                      "Incremental",
+                      "Prototype"
+                  ]
+    },
+    {
+        "file":  "slide_227.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary purpose of calculating velocity in Agile planning?",
+                      "To determine the total effort for a project",
+                      "To evaluate team member performance",
+                      "To assess the quality of the test produced",
+                      "To measure the amount of work completed by a team in a sprint"
+                  ]
+    },
+    {
+        "file":  "slide_228.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which statement best describes the incremental model in software development?",
+                      "It is a step-by-step process where each phase must be completed before the next one can begin.",
+                      "It is a methodology focused on delivering complete software components iteratively.",
+                      "It develops software incrementally, adding functional parts until the full system is completed.",
+                      "It involves creating rough versions of the software to test and improve specific functionalities _"
+                  ]
+    },
+    {
+        "file":  "slide_229.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What does the concept of \"Just enough, just in time\" refer to in Agile Planning?",
+                      "Planning every detail at the beginning of the project",
+                      "High-level planning for releases and detailed planning for daily tasks.",
+                      "Planning only when absolutely necessary.",
+                      "Planning without any structure."
+                  ]
+    },
+    {
+        "file":  "slide_230.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the recommended amount of time to spend on the requirements stage?",
+                      "3-5%"
+                  ]
+    },
+    {
+        "file":  "slide_231.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which concept in software deployment involves switching between environments to reduce downtime?",
+                      "Blue-Green Deployment",
+                      "Canary Release",
+                      "Continuous Integration",
+                      "Rolling Deployment"
+                  ]
+    },
+    {
+        "file":  "slide_232.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What does a Burndown Chart typically show during a Sprint?",
+                      "The cumulative work completed over time",
+                      "The list of new features proposed",
+                      "The remaining work versus time",
+                      "The number of unresolved bugs"
+                  ]
+    },
+    {
+        "file":  "slide_233.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What does the Lean concept of \u0027Establish Pull\u0027 refer to in software development?",
+                      "Producing work based on actual customer demand",
+                      "Creating a backlog of features from customer suggestions _",
+                      "Direct communication with customers for feedback.",
+                      "Implementing continuous deployment practices _"
+                  ]
+    },
+    {
+        "file":  "slide_234.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which is not a core property of Kanban?",
+                      "Daily stand-up",
+                      "Limit work-in-progress",
+                      "Measure \u0026 Manage Flow",
+                      "Make Process Policies Explicit",
+                      "use Models to Recognize Improvement Opportunities"
+                  ]
+    },
+    {
+        "file":  "slide_235.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following statements about cohesion is true?",
+                      "Cohesion measures how well everything within a module fits together.",
+                      "Describes the implementation of a single logical entity or function.",
+                      "Represents a desirable design attitude.",
+                      "High cohesion is the aim in software development",
+                      "All of the answers"
+                  ]
+    },
+    {
+        "file":  "slide_236.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "The difference between subsystems and modules are:",
+                      "A. Subsystems can independently comprise the business logic by itself while modules can\u0027t",
+                      "B. Subsystems can communicate with other subsystems while modules cannot communicate with other",
+                      "modules _",
+                      "C. All of the answers."
+                  ]
+    },
+    {
+        "file":  "slide_237.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Identify\u0027 strategies to reduce development cycle time without compromising quality. (Select all that apply)",
+                      "Streamlining communication processes _",
+                      "Utilizing automation tools.",
+                      "Effective task prioritization.",
+                      "Focusing on team-building activities _"
+                  ]
+    },
+    {
+        "file":  "slide_238.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which Scrum event is 15-min sync?",
+                      "Sprint Planning",
+                      "Sprint Review",
+                      "Daily Scrum",
+                      "Retrospective"
+                  ]
+    },
+    {
+        "file":  "slide_239.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the Observer Pattern, what is the primary role of the \u0027Subject\u0027 component?",
+                      "It observes changes in dependent objects",
+                      "It notifies observers when its state changes",
+                      "It implements multiple algorithms at runtime",
+                      "It adapts incompatible interfaces"
+                  ]
+    },
+    {
+        "file":  "slide_240.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Select situations listed below where you would NOT use the unified process framework",
+                      "A. Medium-sized project with some risks involved",
+                      "B. Very small, simple project where the problem and solution are well known.",
+                      "C. Situation where the organization wants to deliver part of the application early to capture the market ahead",
+                      "of competition",
+                      "D. All requirements are not known early in the project"
+                  ]
+    },
+    {
+        "file":  "slide_241.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a Sprint Burndown Chart?",
+                      "A sprint plan which is burned to celebrate successful completion of sprint",
+                      "A chart showing the trend of work remaining across time in a sprint",
+                      "A chart showing the trend of work accomplished across time in a sprint",
+                      "A graph to measure human burnout effect due to fast pace of sprint"
+                  ]
+    },
+    {
+        "file":  "slide_242.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following statements align with following Agile Principle:",
+                      "\"Deliver working software frequently , from a couple of weeks to a couple of months, with a preference for the",
+                      "shorter timescale\"",
+                      "A. We MUST release software to actual users every couple weeks.",
+                      "B. We should frequently deliver software in some environment (not necessarily to production always) to",
+                      "gather user/client feedback",
+                      "C. We should NOT release software to a production environment on a shorter timeframe. We should ONLY",
+                      "release it in lower environment (e.g., a test environment)."
+                  ]
+    },
+    {
+        "file":  "slide_243.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "The loosest type of coupling; components only communicate through parameters or message passing. This",
+                      "is an example of what type of coupling?",
+                      "Loose no coupling",
+                      "Loose data coupling",
+                      "Loose message coupling"
+                  ]
+    },
+    {
+        "file":  "slide_244.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In Scrum, how is Product Backlog Arranged?",
+                      "Into categories, Pl, P2, P3etc",
+                      "Large items at the top, small items at the bottom",
+                      "Most important items at the top, least important items at the bottom",
+                      "Items are randomly arranged"
+                  ]
+    },
+    {
+        "file":  "slide_245.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following best distinguishes a user requirement from a system specification?",
+                      "A. user requirements explain how the system will be implemented",
+                      "B. System specifications use user-friendly language",
+                      "C. user requirements focus on what the system should do, while system specifications constrain how the",
+                      "system will meet those needs",
+                      "D. System specifications use user-unfriendly language"
+                  ]
+    },
+    {
+        "file":  "slide_246.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Different pieces of code are activated at the same time. This is an example of what type of cohesion?",
+                      "Coincidental cohesion",
+                      "Procedural cohesion",
+                      "Logical association cohesion",
+                      "Temporal cohesion"
+                  ]
+    },
+    {
+        "file":  "slide_247.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which scenario is most appropriate for using Agile methods?",
+                      "A system with highly regulated documentation requirements",
+                      "A project with frequently changing customer needs",
+                      "A contract with fixed deliverables and penalties",
+                      "A military-grade embedded system"
+                  ]
+    },
+    {
+        "file":  "slide_248.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is wrong with following user story?",
+                      "\"l want the software to be easy to use.\"",
+                      "No valid user is identified",
+                      "It is not testable",
+                      "It does not specify the user this story is written for.",
+                      "The story is not valuable.",
+                      "The story is very big."
+                  ]
+    },
+    {
+        "file":  "slide_249.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Lean helps increase productivity by:",
+                      "A. Adding additional resources to help decrease the burden of the workload",
+                      "B. Increasing inputs to directly increase outputs.",
+                      "C. Reducing the amount of useless activity that our resources (the team members) are currently burdened",
+                      "with.",
+                      "D. Giving staff more work to help create more output"
+                  ]
+    },
+    {
+        "file":  "slide_250.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Analyzing the extent to which other modules must change when a module is modified is an example of which",
+                      "of the following?",
+                      "Cohesion",
+                      "Information hiding",
+                      "Coupling",
+                      "Modularity"
+                  ]
+    },
+    {
+        "file":  "slide_251.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which concept refers to the overall structure and fundamental organization of software systems?",
+                      "Implementation",
+                      "Testing",
+                      "Architecture",
+                      "Deployment"
+                  ]
+    },
+    {
+        "file":  "slide_252.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is a critical aspect to consider when planning for deployment?",
+                      "The color scheme of the user interface",
+                      "The marketing strategy for the product",
+                      "The planned steps for installation",
+                      "The number of users expected to use the software"
+                  ]
+    },
+    {
+        "file":  "slide_253.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "If an XP team cannot provide an estimate for a stoty, what should they do to gain a better understanding of the",
+                      "story?",
+                      "A. Provide their best guess based on what they know.",
+                      "B. Skip that story and exclude that story from the release.",
+                      "C. No action required; keep the story with no estimates",
+                      "D. Create a spike storyma new story under which the team will do some research or other work to gain a",
+                      "better understanding of the original story."
+                  ]
+    },
+    {
+        "file":  "slide_254.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is difference between throw-away prototyping and exploratory development?",
+                      "A. The throw-away prototyping starts with poor understand requirement while the other start with well",
+                      "understood ones",
+                      "B. The throw-away prototyping starts with well understood requirement while the other start with poor",
+                      "understand ones",
+                      "C. The throw-away prototyping get the ideas from the customer\u0027s proposal while the other get the ideas from",
+                      "the developer\u0027s prototype",
+                      "D. None of the others"
+                  ]
+    },
+    {
+        "file":  "slide_255.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is a key activity in sprint planning?",
+                      "Capacity determination.",
+                      "Backlog grooming.",
+                      "Updating the task board",
+                      "Generating new user stories."
+                  ]
+    },
+    {
+        "file":  "slide_256.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the first step in each cycle of the Spiral Model?",
+                      "Identify and resolve risks",
+                      "Develop based on objectives",
+                      "Determine objectives",
+                      "Plan for the next iteration"
+                  ]
+    },
+    {
+        "file":  "slide_257.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "It is possible for errors to remain undiscovered as long as the erroneous",
+                      "component",
+                      "test data",
+                      "test case",
+                      "output",
+                      "is never used"
+                  ]
+    },
+    {
+        "file":  "slide_258.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "How do you deliver fast (i.e reduce cycle time) without compromising the quality?",
+                      "Finish the work and leave quality for later.",
+                      "Have people work on multiple things at the same time.",
+                      "Ask people to work overtime.",
+                      "Minimize the number of items in-process."
+                  ]
+    },
+    {
+        "file":  "slide_259.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What are the main types of errors static analysis can detect? Choose correct answers _",
+                      "Unused variables",
+                      "Requirements feasibility",
+                      "Duplicated code",
+                      "Memory leaks"
+                  ]
+    },
+    {
+        "file":  "slide_260.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the main improvement of the V-Model compared to the Waterfall model?",
+                      "It skips the requirements phase",
+                      "It emphasizes parallel development and testing",
+                      "It allows unlimited scope changes",
+                      "It merges all stages into one"
+                  ]
+    },
+    {
+        "file":  "slide_261.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which method is associated with Lean Startup principles to build a minimum viable product (MVP) quickly and",
+                      "learn from feedback?",
+                      "Waterfall Model",
+                      "Kanban",
+                      "Lean Startup",
+                      "Scrum"
+                  ]
+    },
+    {
+        "file":  "slide_262.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary purpose of the Burndown chart in Scrum?",
+                      "To track the number of user stories completed.",
+                      "To visualize the remaining work in a sprint.",
+                      "To estimate the total effort required for the project",
+                      "To prioritize the backlog items."
+                  ]
+    },
+    {
+        "file":  "slide_263.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary focus of the right side of the V-model?",
+                      "Concept",
+                      "Requirements",
+                      "Design",
+                      "Project test \u0026 validation"
+                  ]
+    },
+    {
+        "file":  "slide_264.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the major difference between Product Backlog and Sprint Backlog?",
+                      "The Product Backlog is equal to the Sprint Backlog",
+                      "The Product Backlog is based on the Sprint Backlog",
+                      "The Sprint Backlog is a based on the Product Backlog",
+                      "The Sprint Backlog is owned by the Product Owner"
+                  ]
+    },
+    {
+        "file":  "slide_265.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which estimation style involves team members individually estimating stories and then discussing",
+                      "discrepancies to reach a consensus?",
+                      "Planning Poker.",
+                      "Card Sorting.",
+                      "Free Form.",
+                      "Story Board."
+                  ]
+    },
+    {
+        "file":  "slide_266.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "One of the practices of XP is \u0027Whole Team\". Which of the following statements align with its meaning?",
+                      "The whole team should be working together to meet the team\u0027s commitment",
+                      "All the skills necessary to deliver the software product should be present on the team.",
+                      "The whole team should be energized and passionate about the product they are building.",
+                      "The whole team should always sit together in a room."
+                  ]
+    },
+    {
+        "file":  "slide_267.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following statements align with the value \"Working software over comprehensive documentation\"",
+                      "of Agile manifesto?",
+                      "Don\u0027t do documentation on agile project",
+                      "Create documentation when it provides value",
+                      "Must write documentation to fulfill company policy"
+                  ]
+    },
+    {
+        "file":  "slide_268.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the primary focus during the Elaboration phase of the Unified Process?",
+                      "Business Modeling",
+                      "Requirements Gathering",
+                      "Testing",
+                      "Deployment"
+                  ]
+    },
+    {
+        "file":  "slide_269.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is an example of a non-functional requirement?",
+                      "The system must allow users to log in",
+                      "The system should respond within 2 seconds",
+                      "The system must display products",
+                      "The system should allow password reset"
+                  ]
+    },
+    {
+        "file":  "slide_270.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is an example of validation?",
+                      "software is well-received by the user",
+                      "use of the software provides the correct results as documented",
+                      "software recognizes incorrect inputs",
+                      "ensuring the system locks out an account after three failed log-in attempts"
+                  ]
+    },
+    {
+        "file":  "slide_271.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In the context of Agile projects, what is the primary advantage of using relative sizing over absolute sizing for",
+                      "estimation?",
+                      "Facilitates easier comparison beueen tasks which improves estimation accuracy.",
+                      "Provides precise numerical values for tasks.",
+                      "Reduces the variability in task completion time.",
+                      "Speeds up task completion by reducing estimation time."
+                  ]
+    },
+    {
+        "file":  "slide_272.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Choose the most accurate answer: Cohesion describes___",
+                      "how well everything within a module fits together.",
+                      "decomposability _",
+                      "how changes do not cross boundaries of modules _",
+                      "loose coupling."
+                  ]
+    },
+    {
+        "file":  "slide_273.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "The purpose of the WRSPM model is to ensure that",
+                      "specifications meet the requirements _",
+                      "requirements meet specification",
+                      "None of the others"
+                  ]
+    },
+    {
+        "file":  "slide_274.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "The buo types of strong cohesion are:",
+                      "Coincidental, temporal",
+                      "Object, strong",
+                      "Object, functional",
+                      "Communicational, sequential"
+                  ]
+    },
+    {
+        "file":  "slide_275.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "in Lean Startup is a framework that helps startups measure their progress and make informed",
+                      "decisions based on validated learning rather than traditional accounting metrics.",
+                      "Traditional accounting",
+                      "Innovation accounting",
+                      "Automated accounting",
+                      "Handle accounting"
+                  ]
+    },
+    {
+        "file":  "slide_276.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "If you need to have a cutover strategy where the replacement machine running and ready for installation",
+                      "then you would choose which of the following cutover strategies?",
+                      "Hot failover",
+                      "Warm standby",
+                      "Cold backup",
+                      "Warm failover"
+                  ]
+    },
+    {
+        "file":  "slide_277.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "An online banking system is best modeled by:",
+                      "Pipe-and-Filter Model.",
+                      "Blackboard Model.",
+                      "Client-Server Model.",
+                      "Event-based Model."
+                  ]
+    },
+    {
+        "file":  "slide_278.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which elements are described in design pattern?",
+                      "Problem description",
+                      "Solution description",
+                      "Consequences",
+                      "All of the others"
+                  ]
+    },
+    {
+        "file":  "slide_279.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "WRSPM stands for",
+                      "Wide, Requirement, Software, Planning and Model.",
+                      "World, Requirement, Specification, Program and Machine.",
+                      "None of the above"
+                  ]
+    },
+    {
+        "file":  "slide_280.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What characterizes the \u0027define\u0027 stage in the design thinking process?",
+                      "Articulating the problem you are aiming to solve.",
+                      "Selecting the most viable ideas for solutions.",
+                      "Exploring and understanding user needs and experiences _",
+                      "Testing potential solutions for their effectiveness _"
+                  ]
+    },
+    {
+        "file":  "slide_281.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following IS NOT the limitations of the watetfall model?",
+                      "It is difficult to respond to changes in the requirement",
+                      "Integration issues may remain undetected until the last phase",
+                      "Misinterpretations of requirement or design can remain undetected until the later phases",
+                      "It is not suitable for big projects"
+                  ]
+    },
+    {
+        "file":  "slide_282.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is a key reason for minimizing side effects in methods?",
+                      "To make the code run faster.",
+                      "To reduce cognitive load and errors.",
+                      "To increase the number of lines of code.",
+                      "To make the code more complex."
+                  ]
+    },
+    {
+        "file":  "slide_283.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "One challenge of adopting Agile compared to a predictive model is:",
+                      "Rigid early-phase requirements",
+                      "Higher up-front documentation",
+                      "Difficulty in stakeholder collaboration",
+                      "Delayed customer feedback"
+                  ]
+    },
+    {
+        "file":  "slide_284.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the first step in the Lean Startup cycle?",
+                      "Measure.",
+                      "Build.",
+                      "Learn.",
+                      "Validate _"
+                  ]
+    },
+    {
+        "file":  "slide_285.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the definition of software quality?",
+                      "user interface",
+                      "Reliability",
+                      "Software interface",
+                      "Hardware interface"
+                  ]
+    },
+    {
+        "file":  "slide_286.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "The three types of loose coupling are:",
+                      "Data; Message; Data Structure",
+                      "Content; Common; External",
+                      "Data; Message; None",
+                      "Control; Data Structure; Loose"
+                  ]
+    },
+    {
+        "file":  "slide_287.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which practices ensure high quality software in Agile?",
+                      "Code reviews + Cl + Automated Testing",
+                      "Manual only + Parallel deploy",
+                      "No docs + Big Bang",
+                      "Incremental + No rollback"
+                  ]
+    },
+    {
+        "file":  "slide_288.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is LEAST desirable?",
+                      "including functionality which entirely encapsulates all the necessary function for a specific task",
+                      "including functionality which modifies an object\u0027s own attributes",
+                      "including functionality which occurs around the same time",
+                      "including functionality which relys on the same input"
+                  ]
+    },
+    {
+        "file":  "slide_289.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which XP practice prescribes that \u0027the code [always be] written by programmers at one machine\"?",
+                      "Pair Programming",
+                      "Twin Programming",
+                      "peer programming",
+                      "Buddy Programming"
+                  ]
+    },
+    {
+        "file":  "slide_290.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which is statement false?",
+                      "A. In the Observ\u0027er pattern, one difficulty is that the Subject cannot pass an instance of itself to the Observer",
+                      "being updated, due to circular dependencies _",
+                      "B. Observer is an implementation of the Dependency Inversion principle.",
+                      "C. Strategy Pattern helps maintain the Open/Closed Principle."
+                  ]
+    },
+    {
+        "file":  "slide_291.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Select the steps involved in each cycle of the Spiral Model for software development. (Select all that apply)",
+                      "F.",
+                      "Define objectives and identify alternatives _",
+                      "Evaluate alternatives and identify risks.",
+                      "Develop and test the prototype.",
+                      "Implement final product without testing.",
+                      "Skip risk analysis for speed.",
+                      "Deploy the solution immediately after design."
+                  ]
+    },
+    {
+        "file":  "slide_292.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following statements align with following Agile Principle:",
+                      "\"Deliver working software frequently , from a couple of weeks to a couple of months, with a preference for the",
+                      "shorter timescale\"",
+                      "A. We MUST release software to actual users every couple weeks.",
+                      "B. We should frequently deliver software in some environment (not necessarily to production always) to",
+                      "gather user/client feedback",
+                      "C. We should NOT release software to a production environment on a shorter timeframe. We should ONLY",
+                      "release it in lower environment (e.g., a test environment)."
+                  ]
+    },
+    {
+        "file":  "slide_293.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is NOT true for the Waterfall model, V-model and Sashimi model?",
+                      "A. In these models, we assume that we know requirements really well",
+                      "B. In these models, the cost of change depends on how late we find out about the change. If problem",
+                      "requiring a change is found during the implementation phase, will be more expensive to than one found",
+                      "during the design phase.",
+                      "C. These models will be a good model to be used by a startup implement a new idea that is new to marke",
+                      "D. In these models, the team is expected know the solution really well."
+                  ]
+    },
+    {
+        "file":  "slide_294.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which effective elements of the waterfall model than other ones?",
+                      "Documentation is produced in each phase",
+                      "The product meets the immediate needs of customers",
+                      "The waterfall model can deliver the software product with fast speed",
+                      "All of the others"
+                  ]
+    },
+    {
+        "file":  "slide_295.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Please select the statement below that describes the functional requirement",
+                      "Users must be able to log in with a username and password",
+                      "The system should respond to user requests within 2 seconds _",
+                      "All user data must be encrypted",
+                      "The application should be easy to navigate for first-time users _"
+                  ]
+    },
+    {
+        "file":  "slide_296.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following is a key benefit of Agile methodology in software development projects?",
+                      "Low project visibility",
+                      "Reduced team productivity",
+                      "Ability to manage changing priorities",
+                      "Lack of business and IT alignment"
+                  ]
+    },
+    {
+        "file":  "slide_297.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "What is the danger of deferring quality controls until late stages of development?",
+                      "It reduces flexibility in delivery dates",
+                      "It increases rework and technical debt",
+                      "It saves overall project cost",
+                      "It speeds up project completion"
+                  ]
+    },
+    {
+        "file":  "slide_298.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Which of the following align with this principle:",
+                      "\" Working software is the primary measure of progress.\"",
+                      "A. If a team has delivered 5 features out of 10 features (or stories), team has made progress (they are more",
+                      "than 0% done)",
+                      "B. If a team has written the requirements and done the design for 5 out of 10 stories, then the team has made",
+                      "some progress (they are more than 0% done)",
+                      "C. On a 10 month project, the team has been working for 5 months. Thus, the project is 50% complete."
+                  ]
+    },
+    {
+        "file":  "slide_299.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "In software design, which principle refers to the degree to which elements of a module belong together?",
+                      "A",
+                      "Coupling",
+                      "Cohesion",
+                      "Modularity",
+                      "Inheritance"
+                  ]
+    },
+    {
+        "file":  "slide_300.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "The Scrum approach to documentation is:",
+                      "Do no documentation because it is a waste of time",
+                      "Do the necessary documentation to support the development and use of the product",
+                      "Do sufficient documentation to prove you have done a good job",
+                      "Do more documentation than usual, because Agile is risky"
+                  ]
+    },
+    {
+        "file":  "slide_301.png",
+        "lines":  [
+                      "MULTIPLE CHOICE",
+                      "Choose the most accurate answer: Cohesion describes___",
+                      "how well everything within a module fits together.",
+                      "decomposability _",
+                      "how changes do not cross boundaries of modules _",
+                      "loose coupling."
+                  ]
+    }
+]

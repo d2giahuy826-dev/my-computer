@@ -1,0 +1,3486 @@
+{
+  "requests": [
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 15
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 16,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 41,
+          "endIndex": 52
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 63,
+          "endIndex": 77
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 79,
+          "endIndex": 94
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 96,
+          "endIndex": 118
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 206,
+          "endIndex": 217
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 219,
+          "endIndex": 223
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 229,
+          "endIndex": 253
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 257,
+          "endIndex": 344
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 351,
+          "endIndex": 362
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_188",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 366,
+          "endIndex": 384
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_194",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_194",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_194",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_194",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 38,
+          "endIndex": 49
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_194",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 221,
+          "endIndex": 225
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_194",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 231,
+          "endIndex": 265
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_194",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 269,
+          "endIndex": 344
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_194",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 346,
+          "endIndex": 352
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_200",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_200",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 15
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_200",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 16,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_200",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 72,
+          "endIndex": 136
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_200",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 273,
+          "endIndex": 277
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_200",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 283,
+          "endIndex": 320
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_200",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 324,
+          "endIndex": 381
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_206",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_206",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_206",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_206",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 92
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_206",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 194,
+          "endIndex": 198
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_206",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 204,
+          "endIndex": 224
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_206",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 241,
+          "endIndex": 296
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_212",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_212",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_212",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_212",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 91
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_212",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 224,
+          "endIndex": 228
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_212",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 234,
+          "endIndex": 267
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_212",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 271,
+          "endIndex": 324
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_212",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 331,
+          "endIndex": 352
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_218",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_218",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 15
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_218",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 16,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_218",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 78,
+          "endIndex": 143
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_218",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 333,
+          "endIndex": 337
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_218",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 343,
+          "endIndex": 369
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_218",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 373,
+          "endIndex": 420
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_224",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_224",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 15
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_224",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 16,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_224",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 28,
+          "endIndex": 71
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_224",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 230,
+          "endIndex": 234
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_224",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 240,
+          "endIndex": 263
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_224",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 278,
+          "endIndex": 363
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_230",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_230",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_230",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_230",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 37
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_230",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 260,
+          "endIndex": 264
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_230",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 265,
+          "endIndex": 282
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_230",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 288,
+          "endIndex": 306
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_230",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 325,
+          "endIndex": 367
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_230",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 369,
+          "endIndex": 375
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_236",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_236",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_236",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_236",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 41,
+          "endIndex": 57
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_236",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 211,
+          "endIndex": 220
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_236",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 222,
+          "endIndex": 226
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_236",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 232,
+          "endIndex": 250
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_236",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 254,
+          "endIndex": 317
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_242",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_242",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_242",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_242",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 92
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_242",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 213,
+          "endIndex": 217
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_242",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 223,
+          "endIndex": 262
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_242",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 266,
+          "endIndex": 333
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_242",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 340,
+          "endIndex": 368
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_248",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_248",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_248",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_248",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 92
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_248",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 205,
+          "endIndex": 209
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_248",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 215,
+          "endIndex": 249
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_248",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 253,
+          "endIndex": 294
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_248",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 314,
+          "endIndex": 352
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_254",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_254",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 15
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_254",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 16,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_254",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 28,
+          "endIndex": 81
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_254",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 292,
+          "endIndex": 296
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_254",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 302,
+          "endIndex": 314
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_254",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 317,
+          "endIndex": 348
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_254",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 352,
+          "endIndex": 419
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_260",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_260",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_260",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_260",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 91
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_260",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 235,
+          "endIndex": 239
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_260",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 245,
+          "endIndex": 283
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_260",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 287,
+          "endIndex": 341
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_266",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_266",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 15
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_266",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 16,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_266",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 117,
+          "endIndex": 127
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_266",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 141,
+          "endIndex": 153
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_266",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 218,
+          "endIndex": 222
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_266",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 228,
+          "endIndex": 275
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_266",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 279,
+          "endIndex": 342
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_266",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 349,
+          "endIndex": 371
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_266",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 376,
+          "endIndex": 385
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_272",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_272",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 15
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_272",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 16,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_272",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 101,
+          "endIndex": 122
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_272",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 179,
+          "endIndex": 201
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_272",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 258,
+          "endIndex": 262
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_272",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 268,
+          "endIndex": 309
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_272",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 313,
+          "endIndex": 380
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_278",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_278",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_278",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_278",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 58
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_278",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 209,
+          "endIndex": 213
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_278",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 219,
+          "endIndex": 254
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_278",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 258,
+          "endIndex": 315
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_278",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 317,
+          "endIndex": 323
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_284",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_284",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_284",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_284",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 34
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_284",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 60,
+          "endIndex": 98
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_284",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 174,
+          "endIndex": 178
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_284",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 179,
+          "endIndex": 196
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_284",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 202,
+          "endIndex": 236
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_284",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 240,
+          "endIndex": 283
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_284",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 285,
+          "endIndex": 291
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_290",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_290",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_290",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_290",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 88
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_290",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 213,
+          "endIndex": 217
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_290",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 218,
+          "endIndex": 235
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_290",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 241,
+          "endIndex": 279
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_290",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 283,
+          "endIndex": 374
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_296",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_296",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 15
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_296",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 16,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_296",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 46,
+          "endIndex": 51
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_296",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 55,
+          "endIndex": 67
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_296",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 69,
+          "endIndex": 82
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_296",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 86,
+          "endIndex": 102
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_296",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 187,
+          "endIndex": 192
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_296",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 194,
+          "endIndex": 198
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_296",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 204,
+          "endIndex": 220
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_296",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 224,
+          "endIndex": 298
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_302",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_302",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 15
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_302",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 16,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_302",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 47,
+          "endIndex": 66
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_302",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 100,
+          "endIndex": 110
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_302",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 230,
+          "endIndex": 234
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_302",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 240,
+          "endIndex": 263
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_302",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 267,
+          "endIndex": 337
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_8",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_8",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_8",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_8",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 65,
+          "endIndex": 103
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_8",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 224,
+          "endIndex": 228
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_8",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 234,
+          "endIndex": 283
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_8",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 287,
+          "endIndex": 320
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_14",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_14",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 15
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_14",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 16,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_14",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 81,
+          "endIndex": 91
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_14",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 284,
+          "endIndex": 288
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_14",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 294,
+          "endIndex": 338
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_14",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 342,
+          "endIndex": 408
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_20",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_20",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_20",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_20",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 44,
+          "endIndex": 60
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_20",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 234,
+          "endIndex": 238
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_20",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 244,
+          "endIndex": 262
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_20",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 266,
+          "endIndex": 327
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_20",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 329,
+          "endIndex": 335
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_26",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_26",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_26",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_26",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_26",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 59,
+          "endIndex": 64
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_26",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 214,
+          "endIndex": 218
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_26",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 224,
+          "endIndex": 242
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_26",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 246,
+          "endIndex": 287
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_32",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_32",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_32",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_32",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 35,
+          "endIndex": 64
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_32",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 66,
+          "endIndex": 79
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_32",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 90,
+          "endIndex": 101
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_32",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 216,
+          "endIndex": 220
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_32",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 226,
+          "endIndex": 251
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_32",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 255,
+          "endIndex": 318
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_32",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 320,
+          "endIndex": 326
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_38",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_38",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_38",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_38",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 93,
+          "endIndex": 115
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_38",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 223,
+          "endIndex": 227
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_38",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 233,
+          "endIndex": 271
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_38",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 275,
+          "endIndex": 320
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_44",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_44",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 12
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_44",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 13,
+          "endIndex": 24
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_44",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 48,
+          "endIndex": 60
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_44",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 85,
+          "endIndex": 113
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_44",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 130,
+          "endIndex": 155
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_44",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 250,
+          "endIndex": 254
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_44",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 260,
+          "endIndex": 274
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_44",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 278,
+          "endIndex": 382
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_50",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_50",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_50",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_50",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 38
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_50",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 198,
+          "endIndex": 202
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_50",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 203,
+          "endIndex": 220
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_50",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 226,
+          "endIndex": 261
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_50",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 265,
+          "endIndex": 314
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 15
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 16,
+          "endIndex": 27
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 59,
+          "endIndex": 67
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 69,
+          "endIndex": 82
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 85,
+          "endIndex": 100
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 102,
+          "endIndex": 105
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 119,
+          "endIndex": 130
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 218,
+          "endIndex": 222
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 228,
+          "endIndex": 260
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 264,
+          "endIndex": 325
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_56",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 337,
+          "endIndex": 354
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_62",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "bold": false
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_62",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 0,
+          "endIndex": 9
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_62",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 10,
+          "endIndex": 21
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_62",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 22,
+          "endIndex": 77
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_62",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 230,
+          "endIndex": 234
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_62",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 240,
+          "endIndex": 274
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_62",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 278,
+          "endIndex": 329
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_62",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 336,
+          "endIndex": 357
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h6d415a6ccaf922bf_8_62",
+        "textRange": {
+          "type": "FIXED_RANGE",
+          "startIndex": 361,
+          "endIndex": 390
+        },
+        "style": {
+          "bold": true
+        },
+        "fields": "bold"
+      }
+    }
+  ]
+}

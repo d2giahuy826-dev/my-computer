@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Created 5 sheets for slides 201-250, sample size: (810, 303)

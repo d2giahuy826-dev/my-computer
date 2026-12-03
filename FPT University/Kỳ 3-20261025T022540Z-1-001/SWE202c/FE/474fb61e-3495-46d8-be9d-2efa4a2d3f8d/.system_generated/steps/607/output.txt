@@ -1,0 +1,120 @@
+Created At: 2026-12-04T00:31:56+07:00
+Completed At: 2026-12-04T00:32:00+07:00
+Command exited with code 0.
+
+Command output:
+=== doc_swe201c tab_00.md ===
+# SWE201c – Tổng hợp lý thuyết & Mẹo (100 câu | Slide 202–301)
+*Tổng hợp toàn bộ kiến thức và mẹo nhận diện đáp án cho 2 bộ đề môn **SWE201c** (100 câu hỏi từ Slide 202 đến 301).*
+## Phạm vi 2 bộ đề SWE201c
+## Cấu trúc các Tab trong tài liệu
+| **Tab 6** | Mẹo nhận biết đáp án nhanh (Đặc thù SWE201c) |
+=== doc_swe201c tab_01.md ===
+# 1. Mô hình phát triển truyền thống & Lặp
+## 1.1 Bảng tổng hợp các mô hình (Waterfall, V-Model, Sashimi, Incremental, Spiral, UP)
+## 1.2 Phase Gates / Stage Gates
+> **Mẹo nhớ nhanh:**
+=== doc_swe201c tab_02.md ===
+# 2. Agile, Scrum, XP, Lean, Lean Startup & Kanban
+## 2.1 Agile Mindset, Principles & Thách thức
+## 2.2 Scrum: Vai trò, Sự kiện, Backlog & Biểu đồ
+## 2.3 XP (Extreme Programming) & Kanban
+## 2.4 Lean & Lean Startup (MVP)
+=== doc_swe201c tab_03.md ===
+# 3. Yêu cầu phần mềm, WRSPM, User Story (3C) & Design Thinking
+## 3.1 User Requirement vs System Specification & Tỷ lệ thời gian
+## 3.2 Functional vs Non-functional Requirement (NFR)
+## 3.3 Mô hình WRSPM
+## 3.4 User Story (3 C's) & Design Thinking
+> **Mẹo nhớ nhanh:**
+=== doc_swe201c tab_04.md ===
+# 4. Kiến trúc, Cohesion & Coupling, Information Hiding & Design Patterns
+## 4.1 Kiến trúc hệ thống, Module vs Subsystem & Information Hiding
+## 4.2 Cohesion (Độ gắn kết bên trong một module)
+## 4.3 Coupling (Mức độ phụ thuộc giữa các module)
+## 4.4 Design Patterns trong SWE201c
+=== doc_swe201c tab_05.md ===
+# 5. Kiểm thử, Static Analysis, QA & Triển khai (Cutover, Blue-Green)
+## 5.1 Kiểm thử, Validation & Static Analysis
+## 5.2 Chất lượng phần mềm & QA trong Agile
+## 5.3 Triển khai (Deployment), Cutover & Blue-Green
+=== doc_swe201c tab_06.md ===
+# 6. Mẹo nhận biết đáp án nhanh (Đặc thù SWE201c)
+*Trong 100 câu SWE201c, chữ cái đáp án **rải đều cả A, B, C, D, E** (trong đó **B** và **C** xuất hiện nhiều hơn hẳn A ở đề RE). Tuyệt đối không dùng mẹo "chọn A" của SWE202c!*
+## 6.1 Nhận diện nhanh theo cụm từ khóa chuyên ngành
+## 6.2 Cảnh giác nhóm câu hỏi PHỦ ĐỊNH / NGOẠI LỆ trong SWE201c
+=== doc_swe201c tab_07.md ===
+# 7. Bảng tra nhanh 100 câu SWE201c
+## 7.1 SWE201c – SU26 – RE (Slide 202 – 251 | Q1 – Q50)
+## 7.2 SWE201c – SU26 – FE (Slide 252 – 301 | Q1 – Q50)
+=== doc_swe202c tab_00.md ===
+# SWE202c – Tổng hợp lý thuyết & Mẹo (200 câu | Slide 1–201)
+*Tổng hợp toàn bộ kiến thức và mẹo nhận diện đáp án cho 4 bộ đề môn **SWE202c** (200 câu hỏi từ Slide 1 đến 201).*
+## Phạm vi 4 bộ đề SWE202c
+## Cấu trúc các Tab trong tài liệu
+| **Tab 11** | Mẹo nhận biết đáp án nhanh (200 câu SWE202c) |
+=== doc_swe202c tab_01.md ===
+# 1. Kỹ thuật phần mềm, SDLC & Mô hình phát triển
+## 1.1 Software Engineering vs Computer Science
+## 1.2 SDLC, Incremental & Top-down
+## 1.3 Agile, Scrum & Unified Process
+> **Mẹo nhớ nhanh:** Thấy giá trị của SE (SU26-RE Q48, SP26-RE Q21) = **D**. Thấy **Top-down approach** (SP26-FE Q21) = **C**. Thấy **Incremental advantage** (SP26-FE Q27) = **A**. Thấy **Architecture principles** (SP26-FE Q30) = **A, B, C**.
+=== doc_swe202c tab_02.md ===
+# 2. Quản lý dự án, Phạm vi, Ước lượng, Rủi ro & Thay đổi
+## 2.1 Vai trò Project Manager & Các vai trò lập kế hoạch
+## 2.2 Kế hoạch dự án & Quản lý phạm vi (Scope)
+## 2.3 Kỹ thuật ước lượng & Đánh giá rủi ro
+## 2.4 Change Management vs Version Control
+> **Mẹo nhớ nhanh:** Câu **Estimation techniques** (SP26-FE Q13) là ngoại lệ **B** (*Predict project size and duration*). Câu **Risk assessment workshop** (SU26-FE Q42) là ngoại lệ **C**.
+=== doc_swe202c tab_03.md ===
+# 3. Phân tích, Mô hình hóa & Xác thực yêu cầu
+## 3.1 Thu thập, Phân tích & Áp dụng yêu cầu
+## 3.2 Đảm bảo tính nhất quán, Sửa lỗi & Xác thực yêu cầu
+## 3.3 Requirements Worksheet, User Story & Mô hình hóa
+> **Mẹo nhớ nhanh:** Thấy **User story concept** (SP26-FE Q16) = **B**. Thấy **Requirements Worksheet factors** (SP26-FE Q50) = **A, B, D**. Thấy **Techniques applying requirements** (SP26-FE Q46) = **A, B, C**.
+=== doc_swe202c tab_04.md ===
+# 4. Use case & Các loại sơ đồ UML
+## 4.1 Use case, Actor, Extension & Đặc tả
+## 4.2 Các loại sơ đồ UML & Vai trò tổng quan
+## 4.3 UML Class Diagram & Domain Model
+> **Mẹo nhớ nhanh:** Nhóm ngoại lệ cần thuộc trong Tab 4: **SU26-FE Q8 = C**, **SU26-FE Q30 = B**, **SU26-FE Q32 / SP26-RE Q20 = B**, **SU26-RE Q24 = C**, **SU26-RE Q38 / SP26-RE Q44 = D**, **SU26-RE Q47 = D**, **SP26-RE Q17 = C**, **SP26-RE Q30 = C**.
+=== doc_swe202c tab_05.md ===
+# 5. Nguyên lý thiết kế OO, Control/God Class & Design Patterns
+## 5.1 Nguyên lý thiết kế lớp, Modularity & Cohesion
+## 5.2 Control Class & God Class
+## 5.3 Design Patterns xuất hiện trong 200 câu SWE202c
+> **Mẹo nhớ nhanh:** Thấy **Commonly recognized design patterns** (SP26-FE Q9) = **A, B, C** (*Singleton, Factory, Decorator*). Thấy **Strategy Pattern true statements** (SP26-FE Q22) = **A, B, D**.
+=== doc_swe202c tab_06.md ===
+# 6. Kiểm thử phần mềm & Gỡ lỗi (Testing & Debugging)
+## 6.1 Testing vs Debugging & Các mức kiểm thử
+## 6.2 Kỹ thuật thiết kế & Đánh giá Test Case
+> **Mẹo nhớ nhanh:** **Loop testing** (SU26-FE Q7, SP26-FE Q45) luôn là **A, C**. **Evaluating test cases** (SP26-FE Q37) và **Implementing tests** (SP26-FE Q20) đều là **A, B, D**.
+=== doc_swe202c tab_07.md ===
+# 7. Chất lượng mã nguồn, Code Review, QA & Metrics
+## 7.1 Refactoring & Lập trình phòng thủ
+## 7.2 Code Review, QA & Metrics
+=== doc_swe202c tab_08.md ===
+# 8. Quản lý cấu hình, Version control & CI
+## 8.1 Ba trụ cột quản lý thay đổi & cấu hình
+## 8.2 Mẹo nhận biết nhanh
+=== doc_swe202c tab_09.md ===
+# 9. Dữ liệu, Phân tích nghiệp vụ (Movie Shop) & Chatbot
+## 9.1 Bối cảnh bài toán Cửa hàng phim (Movie Shop)
+## 9.2 Decision Tree & Rule-based Chatbot
+> **Mẹo nhớ nhanh:**
+=== doc_swe202c tab_10.md ===
+# 10. Generative AI, Amazon Q Developer, Neural Network & Đạo đức AI
+## 10.1 Ứng dụng Generative AI & Amazon Q Developer
+## 10.2 Neural Network, Decision Tree & Prompting
+## 10.3 Đạo đức AI & Tuân thủ quy định
+=== doc_swe202c tab_11.md ===
+# 11. Mẹo nhận biết đáp án nhanh (200 câu SWE202c)
+## 11.1 Quy luật chữ cái đáp án cực kỳ rõ nét
+## 11.2 Danh sách ĐẦY ĐỦ 20 câu 1 đáp án NGOẠI LỆ (không phải A) trong 200 câu SWE202c
+## 11.3 Bốn quy tắc loại trừ nhanh phương án nhiễu
+=== doc_swe202c tab_12.md ===
+# 12. Bảng tra nhanh 200 câu SWE202c
+## 12.1 SWE202c – SU26 – RE (Slide 1–50)
+## 12.2 SWE202c – SU26 – FE (Slide 51–101)
+## 12.3 SWE202c – SP26 – RE (Slide 102–151)
+## 12.4 SWE202c – SP26 – FE (Slide 152–201)

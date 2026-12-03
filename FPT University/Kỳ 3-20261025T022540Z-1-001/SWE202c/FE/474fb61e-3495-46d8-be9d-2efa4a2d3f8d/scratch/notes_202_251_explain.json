@@ -1,0 +1,252 @@
+[
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_5",
+    "text": "Đáp án: C\nGiải thích: Cold backup (dự phòng nguội) là chiến lược chuyển đổi (cutover) mà máy dự phòng đã sẵn sàng về mặt phần cứng nhưng chưa cài đặt/đồng bộ dữ liệu nóng, cần cài đặt toàn bộ khi kích hoạt."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_12",
+    "text": "Đáp án: A\nGiải thích: Tight common coupling (liên kết chung chặt) xảy ra khi hai module A và B cùng truy cập và phụ thuộc vào dữ liệu hoặc biến toàn cục (global data/variable)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_18",
+    "text": "Đáp án: C\nGiải thích: Hai mức độ gắn kết mạnh nhất (Strong cohesion) trong thiết kế module là Object cohesion (gắn kết đối tượng) và Functional cohesion (gắn kết chức năng)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_24",
+    "text": "Đáp án: A\nGiải thích: Điểm hiệu quả nổi bật của mô hình Waterfall là tài liệu đặc tả được lập đầy đủ, chặt chẽ ở từng giai đoạn trước khi chuyển sang giai đoạn sau."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_30",
+    "text": "Đáp án: B\nGiải thích: Kiến trúc Layered (phân tầng) phù hợp nhất cho hệ thống có tập khái niệm rất phức tạp được dùng chung rộng rãi qua nhiều nhóm chức năng, giúp tách biệt tầng nghiệp vụ và hạ tầng."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_36",
+    "text": "Đáp án: C\nGiải thích: 'Dễ hiểu và dễ áp dụng' KHÔNG phải lợi ích của Unified Process (UP), vì UP có cấu trúc khá phức tạp với nhiều pha, luồng công việc và vai trò."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_42",
+    "text": "Đáp án: B\nGiải thích: 'Mã hóa dữ liệu nhạy cảm bằng AES-256' là yêu cầu phi chức năng về bảo mật (Security NFR); các lựa chọn A, C, D là yêu cầu chức năng (reset mật khẩu, thêm user, xuất báo cáo)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_48",
+    "text": "Đáp án: C\nGiải thích: Hai loại gắn kết mức trung bình (Medium cohesion) là Communicational cohesion (cùng thao tác trên một dữ liệu) và Sequential cohesion (đầu ra bước này là đầu vào bước kia)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_54",
+    "text": "Đáp án: B\nGiải thích: User story 'Tôi muốn phần mềm dễ sử dụng' bị lỗi không thể kiểm thử được (not testable) vì 'dễ sử dụng' quá mơ hồ, không có tiêu chí đo lường cụ thể (chưa đạt chữ T trong INVEST)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_60",
+    "text": "Đáp án: B\nGiải thích: Ba dạng liên kết chặt (Tight coupling) gồm Content coupling (can thiệp nội bộ module khác), Common coupling (dùng chung biến toàn cục) và External coupling (phụ thuộc định dạng ngoài)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_66",
+    "text": "Đáp án: A\nGiải thích: Che giấu thuật toán sắp xếp bên trong hàm sort là ví dụ kinh điển của Information Hiding (che giấu thông tin cài đặt, chỉ lộ giao diện hàm)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_72",
+    "text": "Đáp án: C\nGiải thích: Theo đáp án chuẩn của học phần SWE201c, để thực hiện kiểm thử bài bản cần có đầy đủ đầu vào (inputs), đầu ra kỳ vọng (expected output), bộ thẩm định đúng/sai (oracle) và đầu ra thực tế (actual output) để đối chiếu."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_78",
+    "text": "Đáp án: B\nGiải thích: Cohesion (tính gắn kết) đo lường mức độ các thành phần trong cùng một module phối hợp với nhau để thực hiện tốt một mục tiêu xác định duy nhất."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_84",
+    "text": "Đáp án: C\nGiải thích: Lean tăng năng suất bằng cách nhận diện và loại bỏ các hoạt động thừa/lãng phí (waste / useless activity) mà đội ngũ đang phải gánh."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_90",
+    "text": "Đáp án: D\nGiải thích: Trong Scrum, Product Owner là người chịu trách nhiệm sắp xếp thứ tự ưu tiên các hạng mục công việc trong Product Backlog để tối đa hóa giá trị sản phẩm."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_96",
+    "text": "Đáp án: C\nGiải thích: Trong chu trình Build–Measure–Learn của Lean Startup, bước Learn dùng dữ liệu đo được để kiểm chứng hoặc bác bỏ các giả thuyết kinh doanh ban đầu."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_102",
+    "text": "Đáp án: B\nGiải thích: Ba thành phần cốt lõi của User Story (3Cs) là Card, Conversation và Confirmation; 'Template' chỉ là khuôn mẫu viết gợi ý, không phải thành phần bắt buộc."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_108",
+    "text": "Đáp án: A\nGiải thích: Mô hình Sashimi (biến thể gối đầu của Waterfall) cho phép thiết kế khi một phần yêu cầu đã rõ và bắt đầu code phần đã thiết kế xong, rút ngắn thời gian khi yêu cầu đã biết rõ."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_114",
+    "text": "Đáp án: A\nGiải thích: Hoạt động trọng tâm trong buổi Sprint Planning là xác định năng lực thực hiện của nhóm (Capacity determination) để cam kết khối lượng công việc vừa sức cho Sprint."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_120",
+    "text": "Đáp án: A, C\nGiải thích: Phase gates / Stage gates giúp rà soát chất lượng cuối mỗi pha, từ đó cải thiện quản lý rủi ro (Improved risk management) và tăng cường kiểm soát dự án (Enhanced project control)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_126",
+    "text": "Đáp án: B\nGiải thích: Phát biểu B sai: Hệ thống CI cảnh báo lỗi build/test và có thể chặn merge/từ chối commit vào nhánh chính chứ không đơn thuần bất lực với code lỗi."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_132",
+    "text": "Đáp án: A\nGiải thích: Mục đích của mô hình WRSPM (World, Requirement, Specification, Program, Machine) là đảm bảo bản đặc tả kỹ thuật (Specifications) thực sự thỏa mãn các yêu cầu đề ra (Requirements)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_138",
+    "text": "Đáp án: C\nGiải thích: Nguyên lý 'Defer commitment' (trì hoãn cam kết) trong Lean có nghĩa là chỉ đưa ra quyết định cuối cùng khi đã thu thập đủ thông tin và cân nhắc các phương án thay thế."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_144",
+    "text": "Đáp án: B\nGiải thích: Tình huống B thể hiện đúng tư duy Agile (ưu tiên hợp tác và giá trị thực tế cho khách hàng hơn là bám cứng hợp đồng/đặc tả ban đầu khi tính năng làm người dùng khó dùng)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_150",
+    "text": "Đáp án: C\nGiải thích: Mô hình Incremental (tăng trưởng) phù hợp nhất: yêu cầu rõ, công nghệ đã kiểm chứng nhưng cần ra mắt thị trường nhanh (time-to-market) theo từng phần chức năng."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_156",
+    "text": "Đáp án: D\nGiải thích: Mục đích chính của việc tính Velocity trong Agile là đo lượng công việc (story points) mà nhóm hoàn thành trung bình trong mỗi Sprint để dự báo kế hoạch các Sprint sau."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_162",
+    "text": "Đáp án: C\nGiải thích: Mô hình Incremental phát triển phần mềm từng bước, bổ sung dần các phần chức năng hoàn chỉnh cho tới khi hoàn thiện toàn bộ hệ thống."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_168",
+    "text": "Đáp án: B\nGiải thích: 'Just enough, just in time' trong Agile Planning nghĩa là chỉ lập kế hoạch tổng thể ở mức cao cho các bản phát hành (release) và lập kế hoạch chi tiết cho công việc hằng ngày khi gần thực hiện."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_174",
+    "text": "Đáp án: C\nGiải thích: Theo tài liệu SWE201c, thời lượng khuyến nghị dành cho giai đoạn thu thập/phân tích yêu cầu thường vào khoảng 10% tổng thời gian dự án."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_180",
+    "text": "Đáp án: A\nGiải thích: Blue-Green Deployment duy trì hai môi trường giống hệt nhau (Blue và Green) rồi chuyển lưu lượng qua lại khi triển khai bản mới để giảm thiểu thời gian ngừng hệ thống (downtime)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_186",
+    "text": "Đáp án: C\nGiải thích: Biểu đồ Burndown trong Sprint hiển thị khối lượng công việc còn lại (remaining work) theo thời gian qua từng ngày trong Sprint."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_192",
+    "text": "Đáp án: A\nGiải thích: Khái niệm 'Establish Pull' trong Lean nghĩa là chỉ tạo ra/làm công việc khi có nhu cầu thực tế từ khách hàng (hệ thống kéo), tránh sản xuất dư thừa."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_198",
+    "text": "Đáp án: A\nGiải thích: 'Daily stand-up' thuộc thực hành phổ biến của Scrum, không phải một trong các thuộc tính cốt lõi định nghĩa phương pháp Kanban (WIP limit, Manage flow, Explicit policies...)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_204",
+    "text": "Đáp án: E\nGiải thích: Cả 4 phát biểu A, B, C, D về Cohesion đều đúng (đo độ gắn kết trong module, mô tả một thực thể logic duy nhất, là thái độ thiết kế tốt và hướng tới high cohesion)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_210",
+    "text": "Đáp án: C\nGiải thích: Cả hai điểm khác biệt A và B đều đúng: Subsystem có thể tự chứa logic nghiệp vụ độc lập và giao tiếp với subsystem khác, khác với module đơn lẻ."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_216",
+    "text": "Đáp án: A, B, C\nGiải thích: Ba chiến lược rút ngắn chu kỳ phát triển mà vẫn giữ chất lượng: tinh gọn luồng giao tiếp, dùng công cụ tự động hóa (CI/CD, test) và ưu tiên công việc hiệu quả."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_222",
+    "text": "Đáp án: C\nGiải thích: Daily Scrum là sự kiện đồng bộ ngắn kéo dài 15 phút mỗi ngày để nhóm phát triển kiểm tra tiến độ hướng tới Sprint Goal."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_228",
+    "text": "Đáp án: B\nGiải thích: Trong Observer Pattern, vai trò chính của thành phần Subject là quản lý danh sách đăng ký và thông báo (notify) cho các Observer mỗi khi trạng thái của nó thay đổi."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_234",
+    "text": "Đáp án: B\nGiải thích: Không nên dùng Unified Process cho các dự án rất nhỏ, đơn giản với bài toán và giải pháp đã rõ ràng, vì UP quá cồng kềnh và tốn chi phí quy trình."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_240",
+    "text": "Đáp án: B\nGiải thích: Sprint Burndown Chart là biểu đồ thể hiện xu hướng phần công việc còn lại (work remaining) theo thời gian trong suốt một Sprint."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_246",
+    "text": "Đáp án: B\nGiải thích: Nguyên lý Agile 'bàn giao phần mềm chạy được thường xuyên' nghĩa là nên phát hành thường xuyên ra một môi trường phù hợp (không nhất thiết lúc nào cũng là production) để thu thập phản hồi người dùng."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_252",
+    "text": "Đáp án: C\nGiải thích: Theo phân loại coupling của học phần SWE201c, khi các thành phần chỉ giao tiếp qua tham số hoặc truyền thông điệp không dùng chung dữ liệu toàn cục thì gọi là Loose message coupling (lỏng lẻo nhất)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_258",
+    "text": "Đáp án: C\nGiải thích: Trong Scrum, Product Backlog được sắp xếp theo thứ tự ưu tiên: các hạng mục quan trọng nhất nằm ở trên cùng, ít quan trọng hơn nằm ở phía dưới."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_264",
+    "text": "Đáp án: C\nGiải thích: User requirement mô tả hệ thống cần làm gì (WHAT) bằng ngôn ngữ cho người dùng; System specification ràng buộc chi tiết cách hệ thống phải đáp ứng (HOW/constraints) cho đội kỹ thuật."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_270",
+    "text": "Đáp án: D\nGiải thích: Temporal cohesion (gắn kết theo thời gian) là khi các đoạn mã không liên quan về nghiệp vụ nhưng được gom lại vì cùng chạy tại một thời điểm (như lúc khởi tạo hệ thống)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_276",
+    "text": "Đáp án: B\nGiải thích: Agile phù hợp nhất với các dự án có nhu cầu khách hàng thay đổi thường xuyên, đòi hỏi thích ứng linh hoạt và phản hồi nhanh."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_282",
+    "text": "Đáp án: B\nGiải thích: User story 'Tôi muốn phần mềm dễ sử dụng' vi phạm tính kiểm thử được (not testable) vì không đưa ra tiêu chí cụ thể để kiểm tra đạt hay chưa."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_288",
+    "text": "Đáp án: C\nGiải thích: Lean nâng cao năng suất nhờ loại bỏ tối đa các hoạt động không tạo giá trị / lãng phí mà nhân sự đang phải thực hiện."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_294",
+    "text": "Đáp án: C\nGiải thích: Coupling (độ ghép nối) đo mức độ phụ thuộc giữa các module — tức khi sửa một module thì các module khác phải sửa theo nhiều hay ít."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_21_300",
+    "text": "Đáp án: C\nGiải thích: Architecture (Kiến trúc phần mềm) chỉ cấu trúc tổng thể và tổ chức nền tảng của toàn bộ hệ thống phần mềm."
+  }
+]

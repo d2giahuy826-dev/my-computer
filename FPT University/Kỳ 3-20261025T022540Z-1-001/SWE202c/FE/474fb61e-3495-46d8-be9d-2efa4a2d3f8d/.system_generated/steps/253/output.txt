@@ -1,0 +1,9 @@
+Created At: 2026-12-03T19:06:53+07:00
+Completed At: 2026-12-03T19:07:04+07:00
+Command exited with code 0.
+
+Command output:
+Total slides: 300
+First 5: [(251, 'h6d415a6ccaf922bf_25_5', 'Câu hỏi 1'), (252, 'h6d415a6ccaf922bf_25_12', 'Câu hỏi 2'), (253, 'h6d415a6ccaf922bf_25_18', 'Câu hỏi 3'), (254, 'h6d415a6ccaf922bf_25_24', 'Câu hỏi 4'), (255, 'h6d415a6ccaf922bf_25_30', 'Câu hỏi 5')]
+Last 5: [(296, 'h6d415a6ccaf922bf_25_276', 'Câu hỏi 46'), (297, 'h6d415a6ccaf922bf_25_282', 'Câu hỏi 47'), (298, 'h6d415a6ccaf922bf_25_288', 'Câu hỏi 48'), (299, 'h6d415a6ccaf922bf_25_294', 'Câu hỏi 49'), (300, 'h6d415a6ccaf922bf_25_300', 'Câu hỏi 50')]
+Câu hỏi 1..50 exact: True

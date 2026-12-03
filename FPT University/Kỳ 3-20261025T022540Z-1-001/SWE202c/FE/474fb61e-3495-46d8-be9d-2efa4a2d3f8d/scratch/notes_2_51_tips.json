@@ -1,0 +1,252 @@
+[
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_5",
+    "text": "Đáp án: A, C, D\nGiải thích: Khi quản lý thuộc tính trong class diagram, cần chọn thuộc tính phù hợp với mục đích của lớp, có kiểu dữ liệu thích hợp và nhất quán với mô hình miền. Thứ tự chữ cái và độ dài tên thuộc tính không phải tiêu chí quan trọng.\nMẹo: Thấy 'managing attributes' -> chọn 3 ý kỹ thuật (mục đích lớp, kiểu dữ liệu, nhất quán domain); loại 2 mẹo hình thức vô nghĩa (thứ tự A-Z, độ dài tên)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_12",
+    "text": "Đáp án: A\nGiải thích: Boundary testing (kiểm thử biên) nhằm phát hiện lỗi ở rìa của các miền giá trị đầu vào (giá trị nhỏ nhất, lớn nhất, ngay trong và ngay ngoài biên), nơi lỗi thường xuất hiện nhất.\nMẹo: Thấy 'boundary testing' -> bắt ngay từ khóa rìa/biên miền giá trị (edge / min-max); dạng chuẩn 1 đáp án chọn A."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_18",
+    "text": "Đáp án: A, B, E\nGiải thích: Requirements Worksheet giúp tổ chức và ghi nhận yêu cầu có hệ thống, theo dõi thay đổi yêu cầu và hỗ trợ giao tiếp trong nhóm. C sai vì nó không thay thế tài liệu đặc tả kỹ thuật; D sai vì không loại bỏ được việc trao đổi với stakeholder.\nMẹo: Thấy 'Requirements Worksheet' -> chọn 3 ý tổ chức, theo dõi thay đổi, giao tiếp; loại câu cực đoan 'replaces tech specs' và 'eliminates communication'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_24",
+    "text": "Đáp án: A\nGiải thích: Lợi ích chính của Agile là khả năng thích ứng với thay đổi nhờ các vòng lặp ngắn và phản hồi liên tục. B sai vì Agile không đảm bảo giao hàng đúng hạn; C và D trái với tinh thần Agile (ít tài liệu, yêu cầu thay đổi dần).\nMẹo: Thấy 'primary benefit of Agile' -> bắt từ khóa 'adapt to change / flexibility'; loại câu hứa chắc 'guarantees on-time' và 'extensive documentation'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_30",
+    "text": "Đáp án: A\nGiải thích: Công cụ quản lý cấu hình (configuration management) giúp đảm bảo tính nhất quán giữa các môi trường (dev, test, production) và kiểm soát phiên bản cấu hình.\nMẹo: Thấy 'configuration management tools' -> bắt từ khóa 'consistency across environments'; chọn A."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_36",
+    "text": "Đáp án: A\nGiải thích: Multiplicity (bội số) mô tả số lượng đối tượng tham gia một quan hệ, ví dụ 1, 0..*, 1..*; One to many là một ví dụ. Private là mức truy cập, Abstract là đặc tính của lớp, Extends là quan hệ kế thừa.\nMẹo: Thấy 'multiplicity in UML' -> bắt ngay tỷ lệ số lượng như 'One to many'; loại Private (visibility), Abstract (class), Extends (inheritance)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_42",
+    "text": "Đáp án: A, B, E\nGiải thích: Để xác thực yêu cầu hiệu quả cần review thường xuyên với stakeholder, đảm bảo yêu cầu rõ ràng, không mơ hồ và tổ chức workshop xác thực yêu cầu. C và D sai vì chỉ ghi tài liệu mà không review hay bỏ qua phản hồi sẽ làm yêu cầu sai lệch.\nMẹo: Thấy 'validate system requirements' -> chọn 3 ý chủ động (review thường xuyên, rõ ràng không mơ hồ, workshop); loại 'ignoring feedback' và 'only documenting'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_48",
+    "text": "Đáp án: A, C, E\nGiải thích: Khi phân tích thiết kế hệ thống cửa hàng phim, các việc thiết yếu là xác định yêu cầu người dùng, vẽ use case diagram chi tiết và kiểm thử, xác nhận hệ thống. Thuê ngoài toàn bộ hay chỉ chú trọng thẩm mỹ không phải việc thiết yếu.\nMẹo: Thấy 'movie shop' (analysis & design) -> chọn 3 việc kỹ thuật cốt lõi (user reqs, use case, testing); loại 'outsourcing all' và 'solely aesthetics'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_54",
+    "text": "Đáp án: A\nGiải thích: Khi thiết kế test case dựa trên flow graph (kiểm thử đường đi cơ sở), yếu tố then chốt là số đường đi độc lập trong flow graph (độ phức tạp cyclomatic). Giao diện, màu sắc, cấu hình mạng không liên quan.\nMẹo: Thấy 'flow graph' -> nhớ cặp bài trùng Flow graph = Cyclomatic complexity / independent paths; bỏ qua UI, màu sắc, mạng."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_60",
+    "text": "Đáp án: A, B, E\nGiải thích: Observer Pattern cho phép đối tượng được thông báo khi đối tượng khác thay đổi, dùng trong hệ thống xử lý sự kiện phân tán, và observer có thể đăng ký hoặc hủy đăng ký động. C sai vì Observer hướng tới liên kết lỏng; D sai vì không chỉ dùng trong GUI.\nMẹo: Thấy 'Observer Pattern' -> chọn 3 ý: thông báo thay đổi, event-driven, đăng ký/hủy động; loại 'tightly coupled' và 'only GUI'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_66",
+    "text": "Đáp án: A\nGiải thích: Xác định các thành phần chính của kế hoạch dự án nhằm tạo khung có cấu trúc cho việc lập lịch và phân bổ nguồn lực. Kế hoạch không thể loại bỏ mọi rủi ro, không tự bảo đảm đúng ngân sách và không tự động hóa mọi công việc.\nMẹo: Thấy 'key components of project plan' -> bắt cụm 'structured framework for scheduling & resource allocation'; loại các từ tuyệt đối 'eliminates all risks / guarantees budget'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_72",
+    "text": "Đáp án: A\nGiải thích: Class Diagram biểu diễn cấu trúc tĩnh và quan hệ giữa các lớp (chủ tài khoản, tài khoản, giao dịch). Sequence, Activity và State Diagram chủ yếu mô tả hành vi, không phải cấu trúc.\nMẹo: Thấy 'banking application structure' -> hỏi cấu trúc tĩnh (structure) = Class Diagram (chọn A); Sequence/Activity/State là hành vi động."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_78",
+    "text": "Đáp án: A\nGiải thích: Trách nhiệm chính của project manager là điều phối công việc và hoạt động giữa các thành viên. Viết code, kiểm thử và thiết kế giao diện là việc của các vai trò chuyên môn.\nMẹo: Thấy 'responsibility of project manager' -> bắt từ khóa 'Coordinating tasks'; PM điều phối, không trực tiếp code/test/UI."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_84",
+    "text": "Đáp án: A\nGiải thích: Factory Pattern hỗ trợ nguyên lý Open-Closed: mở cho mở rộng, đóng với sửa đổi. Có thể thêm loại đối tượng mới mà không phải sửa code của phía sử dụng. B là Singleton; C là khởi tạo trì hoãn.\nMẹo: Thấy 'Factory Pattern' + 'Open-Closed' -> bắt cụm 'open for extension, closed for modification'; chọn A."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_90",
+    "text": "Đáp án: A\nGiải thích: Version control giúp quản lý các thay đổi của mã nguồn theo thời gian (lịch sử, nhánh, khôi phục, làm việc nhóm). Nó không giảm số lập trình viên hay thay thế tài liệu và kế hoạch.\nMẹo: Thấy 'version control' -> bắt từ khóa 'manage/track code changes over time'; loại 'reduces developers' và 'eliminates docs'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_96",
+    "text": "Đáp án: B\nGiải thích: Để hiểu hành vi và sở thích khách hàng, phương pháp phù hợp nhất là phân tích phân khúc khách hàng (customer segmentation). Inventory turnover phân tích kho hàng; SWOT phân tích chiến lược; regression là kỹ thuật thống kê chung.\nMẹo: [NGOẠI LỆ chọn B] Thấy 'movie shop' + 'understanding customer behavior' -> bắt ngay 'Customer segmentation'; đừng chọn theo quán tính A!"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_102",
+    "text": "Đáp án: A, B\nGiải thích: Chất lượng quy trình và con người bị ảnh hưởng bởi giao tiếp hiệu quả trong nhóm và đào tạo, phát triển liên tục. Thương hiệu, marketing hay nâng cấp phần cứng không phải yếu tố chính.\nMẹo: Thấy 'process and people quality' -> chọn 2 yếu tố nội bộ (giao tiếp hiệu quả, đào tạo liên tục); loại brand, marketing, phần cứng."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_108",
+    "text": "Đáp án: A, B, D\nGiải thích: Generative AI trong lập trình được dùng để tự động hóa tác vụ lặp lại, sinh code từ user story và tối ưu code hiện có. C sai vì AI không thay thế hoàn toàn lập trình viên; E không phải ứng dụng trong lập trình.\nMẹo: Thấy 'Generative AI in coding' -> chọn 3 ý hỗ trợ (tự động hóa việc lặp, sinh code từ user story, tối ưu code); loại 'replaces human developers'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_114",
+    "text": "Đáp án: A\nGiải thích: Analogous estimation (ước lượng tương tự) dùng dữ liệu của các dự án tương tự trước đó để ước lượng quy mô và thời gian. Bottom-up cộng dồn từng phần việc; parametric dùng mô hình thống kê; top-down chia từ tổng thể.\nMẹo: Thấy 'comparing to previous similar projects' -> 'similar' = Analogous estimation (ước lượng tương tự); chọn A."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_120",
+    "text": "Đáp án: A\nGiải thích: Mục đích chính của kiểm thử phần mềm là phát hiện lỗi để sửa. Kiểm thử không nhằm tăng ngân sách, kéo dài tiến độ hay giảm độ phức tạp của code.\nMẹo: Thấy 'primary purpose of software testing' -> nhớ bản chất: testing = tìm/phát hiện lỗi (identify defects); chọn A."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_126",
+    "text": "Đáp án: A\nGiải thích: Khi áp dụng chiến lược triển khai vào thực tế, cần cân nhắc quan trọng là khả năng mở rộng (scalability) để chịu tải tăng. Chỉ chú trọng thẩm mỹ, tránh mọi thư viện bên thứ ba hoặc rút ngắn thời gian bằng mọi giá đều là cách làm sai.\nMẹo: Thấy 'real-world implementation' -> chọn yếu tố kỹ thuật 'scalability' (mở rộng chịu tải); loại 'solely aesthetics', 'avoiding all libraries', 'any cost'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_132",
+    "text": "Đáp án: A, B, E\nGiải thích: Xác thực yêu cầu về tính đầy đủ và nhất quán cần peer review, phân tích truy vết (traceability) và dùng công cụ tự động. Chỉ dựa vào phỏng vấn ban đầu hoặc bỏ qua phản hồi stakeholder là không đủ.\nMẹo: Thấy 'completeness and consistency' (validating reqs) -> chọn 3 ý chuẩn: peer reviews, traceability, automated tools; loại 'ignoring feedback'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_138",
+    "text": "Đáp án: A\nGiải thích: Retrospective trong Agile nhằm nhìn lại các vòng lặp đã qua để cải tiến quy trình cho các vòng lặp sau. Giao việc là sprint planning; đánh giá cá nhân không phải mục tiêu; chốt user story là việc của backlog refinement.\nMẹo: Thấy 'retrospective meeting' -> bắt cụm 'reflect on past iterations and improve'; chọn A."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_144",
+    "text": "Đáp án: C\nGiải thích: Trong UML class diagram, generalization (kế thừa) được biểu diễn bằng đường nét liền với đầu mũi tên rỗng (tam giác rỗng) hướng về lớp cha. Hình thoi là aggregation/composition; nét đứt dùng cho dependency/realization.\nMẹo: [NGOẠI LỆ chọn C] Thấy 'Generalization' trong UML Class Diagram -> nhớ ký hiệu 'solid line + hollow arrowhead' (nét liền + tam giác rỗng)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_150",
+    "text": "Đáp án: A, B, D\nGiải thích: Xác định và hiểu yêu cầu trong tài liệu gồm phân tích nhu cầu stakeholder, rà soát nội dung tài liệu và kiểm tra tính nhất quán của yêu cầu. Lập trình và triển khai ngay là các bước sau đó.\nMẹo: Thấy 'identifying and understanding requirements in document' -> chọn 3 bước phân tích tài liệu; loại bước pha sau (coding, deployment)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_156",
+    "text": "Đáp án: B\nGiải thích: Strategy Pattern đóng gói các thuật toán thành những lớp có thể hoán đổi, phù hợp khi có nhiều cách cài đặt khác nhau cho cùng một việc. Singleton chỉ có một thể hiện; Decorator thêm chức năng; Observer thông báo thay đổi.\nMẹo: [NGOẠI LỆ chọn B] Thấy 'varying algorithm implementations' -> thay đổi thuật toán linh hoạt = Strategy Pattern; nhớ Singleton (1 instance), Decorator (bọc thêm), Observer (thông báo)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_162",
+    "text": "Đáp án: A, B, D\nGiải thích: Xây dựng domain model gồm xác định các thực thể chính, thiết lập quan hệ giữa các thực thể và định nghĩa thuộc tính cho mỗi thực thể. Domain model không tập trung vào giao diện và không được bỏ qua quy tắc nghiệp vụ.\nMẹo: Thấy 'creating a domain model' -> chọn 3 ý dữ liệu miền (entities, relationships, attributes); loại UI design và 'ignoring business rules'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_168",
+    "text": "Đáp án: A, B, D\nGiải thích: Các thực hành giúp quản lý hệ thống phần mềm lớn là tính mô-đun (modularity), quản lý phiên bản (version control) và tích hợp liên tục (continuous integration). Bỏ qua tài liệu thiết kế hay kiểm thử tùy tiện làm hệ thống khó kiểm soát.\nMẹo: Thấy 'manage large software systems (select 3)' -> chọn bộ ba vàng: Modularity + Version Control + CI; loại 'skipping docs / ad-hoc testing'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_174",
+    "text": "Đáp án: A, B, D\nGiải thích: Các vấn đề đạo đức khi triển khai AI gồm thiên kiến của thuật toán, quyền riêng tư và bảo vệ dữ liệu và mất việc làm, tác động kinh tế. C và E không phải vấn đề đạo đức.\nMẹo: Thấy 'Ethical considerations when deploying AI' -> chọn bộ ba đạo đức quen thuộc: Bias + Privacy + Job displacement; lặp lại ở nhiều đề."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_180",
+    "text": "Đáp án: A\nGiải thích: Khác biệt chính: testing phát hiện lỗi, còn debugging tìm nguyên nhân và sửa lỗi đó. Testing diễn ra trước debugging và có liên quan đến phân tích code.\nMẹo: Thấy 'difference between testing and debugging' -> nhớ cặp ngắn gọn: Testing = identifies/finds errors, Debugging = fixes them; chọn A."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_186",
+    "text": "Đáp án: A, B, D\nGiải thích: Các kỹ thuật refactoring phổ biến: Extract Method, Rename Variable, Remove Duplicated Code. Tăng độ sâu thụt lề hay làm rối code (obfuscate) làm code khó đọc hơn, ngược mục đích refactoring.\nMẹo: Thấy 'Refactoring techniques' -> chọn 3 kỹ thuật làm sạch code (Extract Method, Rename Variable, Remove Duplicated Code); loại 'obfuscate' và 'increase nesting'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_192",
+    "text": "Đáp án: A\nGiải thích: Trừu tượng hóa (abstraction) trong phân tích use case giúp đơn giản hóa hệ thống phức tạp bằng cách tập trung vào các thao tác mức cao. Nó không xóa hết độ phức tạp, cũng không làm tăng độ phức tạp.\nMẹo: Thấy 'abstraction in use case analysis' -> bắt cụm 'simplifies complex systems by focusing on higher-level operations'; chọn A."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_198",
+    "text": "Đáp án: A, C, E\nGiải thích: Các chỉ số đo chất lượng phần mềm phổ biến: mật độ lỗi (defect density), tỷ lệ thay đổi code (code churn) và thời gian trung bình giữa các lần hỏng (mean time to failure). Tăng thị phần và chỉ số hài lòng nhân viên là chỉ số kinh doanh/nhân sự.\nMẹo: Thấy 'Metrics to measure software quality' -> chọn 3 chỉ số kỹ thuật (Defect density, Code churn, MTTF); loại chỉ số kinh doanh/nhân sự (market share, employee satisfaction)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_204",
+    "text": "Đáp án: A\nGiải thích: Nguyên tắc quan trọng nhất của kiểm thử chấp nhận (acceptance testing) là đảm bảo phần mềm phù hợp với kỳ vọng của người dùng, không phải độ phủ code hay tốc độ chạy test.\nMẹo: Thấy 'acceptance testing' (movie shop) -> bắt từ khóa 'user expectations / business requirements'; không chọn code coverage hay speed."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_210",
+    "text": "Đáp án: A\nGiải thích: Mục tiêu chính của đánh giá rủi ro là đánh giá khả năng xảy ra và mức độ tác động của các rủi ro tiềm ẩn. Không thể loại bỏ mọi rủi ro, và mục tiêu cũng không phải quy trách nhiệm hay cắt giảm chi phí.\nMẹo: Thấy 'primary goal of risk assessment' -> bắt cặp 'likelihood and impact' (xác suất & tác động); loại 'eliminate all risks'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_216",
+    "text": "Đáp án: A, B, E\nGiải thích: Các khái niệm chính của equivalence partitioning: chia dữ liệu đầu vào thành phân vùng hợp lệ và không hợp lệ, giảm số test case mà vẫn giữ độ phủ và xác định điều kiện biên để chọn giá trị kiểm thử (thường kết hợp với phân tích giá trị biên). Kiểm thử tải và thiết kế giao diện không thuộc kỹ thuật này.\nMẹo: Thấy 'equivalence partitioning' -> chọn 3 ý kỹ thuật chia vùng/biên giảm test case; loại load testing và UI design."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_222",
+    "text": "Đáp án: A, B, D\nGiải thích: Phân tích yêu cầu gồm phỏng vấn stakeholder, tạo use case diagram và viết user story chi tiết. Thiết kế database schema và viết unit test thuộc giai đoạn thiết kế/cài đặt, không phải phân tích yêu cầu.\nMẹo: Thấy 'requirements analysis' (select 3) -> chọn bộ ba pha Requirement: Stakeholder interviews + Use case diagrams + User stories; loại DB schema và unit test."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_228",
+    "text": "Đáp án: D\nGiải thích: Extension point trong use case cho phép linh hoạt bằng cách cung cấp các nhánh đi tùy chọn (extend) bên trong use case. Điều kiện bắt đầu/kết thúc là precondition/postcondition; luồng chính và xử lý lỗi không do extension point quy định.\nMẹo: [NGOẠI LỆ chọn D] Thấy 'extension points' trong use case -> nhớ từ khóa 'optional paths / flexibility'; chọn D."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_234",
+    "text": "Đáp án: A\nGiải thích: Đặc điểm chính của Mediator Pattern là tập trung hóa giao tiếp giữa các thành phần qua một đối tượng trung gian để chúng không phụ thuộc trực tiếp vào nhau. B là Bridge; C là Factory; D là Singleton.\nMẹo: Thấy 'Mediator Pattern' -> bắt từ khóa 'centralized / mediates communication' (trung gian); loại Bridge (abstraction), Factory (tạo đối tượng), Singleton."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_240",
+    "text": "Đáp án: A\nGiải thích: Mục đích chính của phân tích và thiết kế hệ thống là tạo ra các hệ thống phần mềm hiệu quả và đáp ứng đúng nhu cầu. Mục tiêu không phải dùng công nghệ mới nhất hay làm hệ thống phức tạp hơn.\nMẹo: Thấy 'purpose of system analysis and design' -> chọn phương án cân bằng: 'effective software systems meeting needs'; loại 'latest tech / more complex'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_246",
+    "text": "Đáp án: A\nGiải thích: Lợi thế chính của generative AI là tự động hóa các tác vụ lập trình lặp lại. Nó không loại bỏ nhu cầu debug, không đảm bảo chính xác 100% và không thay thế sự sáng tạo của con người.\nMẹo: Thấy 'advantage of generative AI tools' -> bắt từ khóa 'automating repetitive tasks'; loại câu cực đoan '100% accuracy / eliminates debugging'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_252",
+    "text": "Đáp án: A, B, C\nGiải thích: Với dữ liệu khách hàng và giao dịch của cửa hàng phim, các khái niệm áp dụng trực tiếp là chuẩn hóa cơ sở dữ liệu, toàn vẹn dữ liệu và bảo mật dữ liệu. Data mining và data warehousing thiên về phân tích dữ liệu lớn, không phải quản lý dữ liệu giao dịch hằng ngày.\nMẹo: Thấy 'movie shop' + 'customer and transaction data' -> chọn 3 kỹ thuật CSDL giao dịch (Normalization, Integrity, Security); loại Data mining & Data warehousing."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_258",
+    "text": "Đáp án: A\nGiải thích: Một cân nhắc đạo đức quan trọng khi đưa AI vào phát triển phần mềm là đảm bảo quyền riêng tư và bảo vệ dữ liệu. Tối đa hóa lợi nhuận, tăng độ phức tạp hay thay thế hoàn toàn con người không phải mục tiêu đạo đức.\nMẹo: Thấy 'ethical consideration integrating AI' -> ưu tiên hàng đầu luôn là 'Data privacy and protection'; loại lợi nhuận, phức tạp, thay thế người."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_264",
+    "text": "Đáp án: A, B, C\nGiải thích: Đánh giá chức năng phần mềm so với yêu cầu cần truy vết yêu cầu (traceability), kỹ thuật validation và quy trình verification. Bỏ qua kiểm thử hiệu năng hoặc chỉ chú trọng giao diện là sai.\nMẹo: Thấy 'evaluating functionality against requirements' -> chọn bộ ba kiểm chứng: Traceability + Validation + Verification; loại 'skipping performance' hay 'UI only'."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_270",
+    "text": "Đáp án: A, B, C\nGiải thích: Các thành phần chính của tuân thủ đạo đức và quy định trong hệ thống AI: bảo vệ quyền riêng tư dữ liệu, minh bạch trong xử lý dữ liệu và thuật toán và trách nhiệm giải trình với quyết định của AI. D và E đi ngược yêu cầu đạo đức.\nMẹo: Thấy 'ethical and regulatory compliance in AI' -> chọn 3 nguyên tắc tích cực: Privacy + Transparency + Accountability; loại 2 câu tiêu cực."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_276",
+    "text": "Đáp án: A\nGiải thích: Khi đặt mục tiêu thiết kế chất lượng, yếu tố then chốt để mục tiêu phù hợp và khả thi là yêu cầu của stakeholder. Xu hướng thị trường, sở thích nhóm hay deadline chỉ là yếu tố tham khảo.\nMẹo: Thấy 'defining design goals for quality' -> gốc mọi mục tiêu chất lượng là 'Stakeholder requirements'; chọn A."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_282",
+    "text": "Đáp án: D\nGiải thích: Precondition và postcondition xác lập trạng thái ban đầu và kết quả mong đợi của use case. Luồng thay thế và extension point là phần khác của use case.\nMẹo: [NGOẠI LỆ chọn D] Thấy 'preconditions and postconditions' -> nhớ cặp 'initial state & expected outcomes'; chọn D."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_288",
+    "text": "Đáp án: D\nGiải thích: Hiểu tầm quan trọng của kỹ thuật phần mềm giúp có khung để tổ chức, lập kế hoạch và thực hiện dự án hiệu quả. Nó không chỉ là lập trình, không loại bỏ hết rủi ro và không bảo đảm thành công.\nMẹo: [NGOẠI LỆ chọn D] Thấy 'significance of software engineering' -> bắt cụm dài đầy đủ 'framework for organizing, planning, and executing projects efficiently'; lặp lại ở SP26-RE Q21."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_294",
+    "text": "Đáp án: A, B, D\nGiải thích: Các vai trò trong Scrum là Scrum Master, Product Owner và Development Team. Project Coordinator và Quality Assurance Manager không phải vai trò chính thức của Scrum.\nMẹo: Thấy 'roles in Scrum' -> chỉ có đúng 3 vai trò chuẩn: Scrum Master, Product Owner, Development Team; loại chức danh ngoài (Coordinator, QA Manager)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h491f32cf1cdaa710_3_300",
+    "text": "Đáp án: A, B, E\nGiải thích: Các chiến lược của lập trình phòng thủ: kiểm tra dữ liệu đầu vào (input validation), xử lý lỗi (error handling) và dùng assertion. Làm rối code và tối ưu thời gian chạy không phải chiến lược phòng thủ.\nMẹo: Thấy 'defensive programming' -> chọn 3 lá chắn an toàn: Input validation + Error handling + Assertions; loại obfuscate và chỉ tối ưu tốc độ."
+  }
+]

@@ -1,0 +1,6 @@
+Created At: 2026-12-03T17:23:23+07:00
+Completed At: 2026-12-03T17:23:27+07:00
+Command exited with code 1.
+
+Command output:
+no credentials found: run 'gslides auth login' to log in, or set GCLI_ACCESS_TOKEN

@@ -1,0 +1,20 @@
+{
+  "requests": [
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_8",
+        "textRange": { "type": "ALL" },
+        "style": { "bold": false },
+        "fields": "bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "h491f32cf1cdaa710_3_8",
+        "textRange": { "type": "FIXED_RANGE", "startIndex": 0, "endIndex": 15 },
+        "style": { "bold": true },
+        "fields": "bold"
+      }
+    }
+  ]
+}

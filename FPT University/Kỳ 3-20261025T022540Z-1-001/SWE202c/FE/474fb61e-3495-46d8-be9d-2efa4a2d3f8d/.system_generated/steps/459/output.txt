@@ -1,0 +1,51 @@
+Command exited with code 1.
+
+Command output:
+=== Batch t.0 (tab_00.md) ===
+Successfully auto-fitted 2 table(s) in document 13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng
+Executed 7 operations (144 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.0
+=== Batch t.1dzqwbvum1kg (tab_01.md) ===
+Successfully auto-fitted 1 table(s) in document 13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng
+Executed 10 operations (656 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.1dzqwbvum1kg
+=== Batch t.6fx717lc8u9i (tab_02.md) ===
+==============================
+Executed 10 operations (320 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.6fx717lc8u9i
+=== Batch t.bfnl6j544txx (tab_03.md) ===
+==============================
+Executed 8 operations (376 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.bfnl6j544txx
+=== Batch t.fd94ve9ch05l (tab_04.md) ===
+==============================
+Executed 8 operations (294 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.fd94ve9ch05l
+=== Batch t.6h4udwxtv7j7 (tab_05.md) ===
+Successfully auto-fitted 2 table(s) in document 13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng
+Executed 12 operations (490 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.6h4udwxtv7j7
+=== Batch t.nujs6m8qq8c0 (tab_06.md) ===
+==============================
+Executed 8 operations (248 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.nujs6m8qq8c0
+=== Batch t.s6w5e623k0v1 (tab_07.md) ===
+==============================
+Executed 6 operations (234 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.s6w5e623k0v1
+=== Batch t.3nz4xd4r3ynk (tab_08.md) ===
+Successfully auto-fitted 1 table(s) in document 13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng
+Executed 6 operations (214 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.3nz4xd4r3ynk
+=== Batch t.jey7ms2y1zwb (tab_10.md) ===
+==============================
+Executed 8 operations (236 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.jey7ms2y1zwb
+=== Batch t.t821jy241xos (tab_11.md) ===
+Successfully auto-fitted 2 table(s) in document 13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng
+Executed 10 operations (603 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.t821jy241xos
+=== Batch t.29qi47qbmu97 (tab_13.md) ===
+Successfully auto-fitted 3 table(s) in document 13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng
+Executed 7 operations (1059 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit?tab=t.29qi47qbmu97

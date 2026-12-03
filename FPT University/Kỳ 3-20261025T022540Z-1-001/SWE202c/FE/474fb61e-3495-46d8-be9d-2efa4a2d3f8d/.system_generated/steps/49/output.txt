@@ -1,0 +1,36 @@
+Created At: 2026-12-03T17:27:17+07:00
+Completed At: 2026-12-03T17:27:21+07:00
+Command exited with code 0.
+
+Command output:
+adding comment: quota or rate limit exceeded for consumer "projects/1071006060591" on presentation "19lETdeIvgUEuTEA-s7WicI_TXWpZ_QbfcxFVaDhrxsE"; specify a dedicated quota project with 'gdocs --project=<project_id>' (or GDOCS_PROJECT_ID) or 'gdrive --quota_project_id=<project_id>': googleapi: Error 403: Quota exceeded for quota metric 'Queries' and limit 'Previous quota: Requests per minute' of service 'drive.googleapis.com' for consumer 'project_number:1071006060591'.
+Details:
+[
+  {
+    "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+    "domain": "googleapis.com",
+    "metadata": {
+      "consumer": "projects/1071006060591",
+      "quota_limit": "defaultPerMinutePerProject",
+      "quota_limit_value": "12000",
+      "quota_location": "global",
+      "quota_metric": "drive.googleapis.com/default",
+      "quota_unit": "1/min/{project}",
+      "service": "drive.googleapis.com",
+      "window_start_time": "1796293614"
+    },
+    "reason": "RATE_LIMIT_EXCEEDED"
+  },
+  {
+    "@type": "type.googleapis.com/google.rpc.Help",
+    "links": [
+      {
+        "description": "Request a higher quota limit.",
+        "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+      }
+    ]
+  }
+]
+, rateLimitExceeded
+ID  Comment  Author  Status  Location  CreatedTime
+--  -------  ------  ------  --------  -----------

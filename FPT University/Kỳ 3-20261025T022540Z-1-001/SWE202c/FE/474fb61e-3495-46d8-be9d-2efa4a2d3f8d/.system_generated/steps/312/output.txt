@@ -1,0 +1,31 @@
+Created At: 2026-12-03T19:28:15+07:00
+Completed At: 2026-12-03T19:28:17+07:00
+Command exited with code 0.
+
+Command output:
+Format paragraph style (headings, alignment, spacing)
+
+Usage:
+  gdocs mutate format-paragraph [docID] [flags]
+
+Examples:
+  gdocs mutate format-paragraph DOC_ID --level 1 --text "Heading Title"
+  gdocs mutate format-paragraph DOC_ID --index 5 --level 2
+
+Flags:
+      --alignment string    Paragraph alignment (START, CENTER, END, JUSTIFIED)
+  -h, --help                help for format-paragraph
+      --indent int          Nesting/indent level (0-9) (default -1)
+      --index int           Start index of paragraph (default 1)
+      --level string        Heading level (1-6, title, subtitle, normal) (default "normal")
+      --space-above float   Space above paragraph in points
+      --space-below float   Space below paragraph in points
+      --tab string          tab ID to operate on
+      --text string         text snippet to locate target paragraph (used instead of --index)
+
+Global Flags:
+      --ignore-sharing-checks   Ignore Drive link sharing access checks
+      --json                    output in JSON format
+      --legacy-mode string      Legacy commands mode (allowed|deprecated|banned) (default "deprecated")
+      --project string          GCP project for API quota (env: GDOCS_PROJECT_ID)
+      --project_id string       GCP project ID for API quota attribution

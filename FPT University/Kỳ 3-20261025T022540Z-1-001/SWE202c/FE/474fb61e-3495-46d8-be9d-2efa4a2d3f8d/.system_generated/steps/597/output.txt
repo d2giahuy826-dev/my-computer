@@ -1,0 +1,21 @@
+Created At: 2026-12-04T00:19:12+07:00
+Completed At: 2026-12-04T00:19:22+07:00
+Command exited with code 0.
+
+Command output:
+Total slides: 301
+Slides 2-51 (SU26-RE untouched): 50/50 OK
+Slides 52-301 (Target 250 slides): 250/250 exact match OK
+Đáp án: A
+Giải thích: Hoạt động cốt lõi khi phân tích yêu cầu là trao đổi trực tiếp với người dùng cuối để thu thập yêu cầu chi tiết. Code ngay, chỉ nhìn đặc tả kỹ thuật hay bỏ qua tài liệu đều dễ làm sai lệch nhu cầu thực.
+
+Đáp án: A
+Giải thích: Xác định các thành phần chính của kế hoạch dự án (lịch trình, ngân sách, nhân lực, rủi ro) nhằm tạo khung làm việc có cấu trúc cho việc lập lịch và phân bổ nguồn lực hợp lý.
+Đáp án: A
+Giải thích: Yếu tố then chốt để thành công khi phát triển theo Use Case là có bản đặc tả rõ ràng, chi tiết để tất cả các bên liên quan (dev, tester, khách hàng) hiểu thống nhất.
+Đáp án: C
+Giải thích: Cold backup (dự phòng nguội) là chiến lược chuyển đổi (cutover) mà máy dự phòng đã sẵn sàng về mặt phần cứng nhưng chưa cài đặt/đồng bộ dữ liệu nóng, cần cài đặt toàn bộ khi kích hoạt.
+
+Đáp án: A
+Giải thích: Đáp án chính xác nhất: Cohesion mô tả mức độ gắn kết và ăn khớp giữa các thành phần bên trong một module.
+

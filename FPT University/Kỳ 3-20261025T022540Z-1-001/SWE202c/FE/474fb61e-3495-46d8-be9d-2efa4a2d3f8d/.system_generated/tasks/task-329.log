@@ -1,0 +1,81 @@
+{
+  "index": 1,
+  "tabId": "t.91i9nb6gge8g",
+  "title": "1. Kỹ thuật phần mềm \u0026 SDLC"
+}
+{
+  "index": 2,
+  "tabId": "t.8risxjdhwm7p",
+  "title": "2. Waterfall, Agile \u0026 Scrum"
+}
+{
+  "index": 3,
+  "tabId": "t.923j77316k66",
+  "title": "3. Quản lý dự án"
+}
+{
+  "index": 4,
+  "tabId": "t.rmsofz3zo3po",
+  "title": "4. Phân tích \u0026 xác thực yêu cầu"
+}
+{
+  "index": 5,
+  "tabId": "t.i2cg6t8p9e8l",
+  "title": "5. Use case"
+}
+{
+  "index": 6,
+  "tabId": "t.j8gns9py9xlv",
+  "title": "6. Domain model \u0026 UML"
+}
+{
+  "index": 7,
+  "tabId": "t.ah0mrnqg8hz1",
+  "title": "7. Design pattern \u0026 SOLID"
+}
+{
+  "index": 8,
+  "tabId": "t.62h3qiv3epht",
+  "title": "8. Kiểm thử phần mềm"
+}
+{
+  "index": 9,
+  "tabId": "t.oja5oggkfrds",
+  "title": "9. Chất lượng mã nguồn"
+}
+{
+  "index": 10,
+  "tabId": "t.wqc499egt9w4",
+  "title": "10. Cấu hình, Version control \u0026 CI"
+}
+{
+  "index": 11,
+  "tabId": "t.7pu98nb74yss",
+  "title": "11. Dữ liệu \u0026 phân tích"
+}
+{
+  "index": 12,
+  "tabId": "t.zzim2k5imo5",
+  "title": "12. Generative AI \u0026 đạo đức AI"
+}
+{
+  "index": 13,
+  "tabId": "t.s1k9yk23hmcn",
+  "title": "13. Mẹo làm bài \u0026 bảng tra nhanh"
+}
+Tab ID          Title                               Index  Nesting
+--------------  ----------------------------------  -----  -------
+t.0             Tổng quan & Mục lục                 0      0      
+t.91i9nb6gge8g  1. Kỹ thuật phần mềm & SDLC         1      0      
+t.8risxjdhwm7p  2. Waterfall, Agile & Scrum         2      0      
+t.923j77316k66  3. Quản lý dự án                    3      0      
+t.rmsofz3zo3po  4. Phân tích & xác thực yêu cầu     4      0      
+t.i2cg6t8p9e8l  5. Use case                         5      0      
+t.j8gns9py9xlv  6. Domain model & UML               6      0      
+t.ah0mrnqg8hz1  7. Design pattern & SOLID           7      0      
+t.62h3qiv3epht  8. Kiểm thử phần mềm                8      0      
+t.oja5oggkfrds  9. Chất lượng mã nguồn              9      0      
+t.wqc499egt9w4  10. Cấu hình, Version control & CI  10     0      
+t.7pu98nb74yss  11. Dữ liệu & phân tích             11     0      
+t.zzim2k5imo5   12. Generative AI & đạo đức AI      12     0      
+t.s1k9yk23hmcn  13. Mẹo làm bài & bảng tra nhanh    13     0      

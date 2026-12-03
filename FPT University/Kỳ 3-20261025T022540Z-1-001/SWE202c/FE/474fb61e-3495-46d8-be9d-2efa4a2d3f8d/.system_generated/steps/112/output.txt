@@ -1,0 +1,16 @@
+Created At: 2026-12-03T18:29:41+07:00
+Completed At: 2026-12-03T18:29:42+07:00
+Command exited with code 0.
+
+Command output:
+Add a blank slide
+
+Usage:
+  gslides mutate add-slide [presentationID] [flags]
+
+Flags:
+  -h, --help   help for add-slide
+
+Global Flags:
+      --json                 JSON output
+      --legacy-mode string   Legacy commands mode (allowed|deprecated|banned) (default "allowed")

@@ -1,0 +1,29 @@
+Created At: 2026-12-03T19:29:13+07:00
+Completed At: 2026-12-03T19:29:16+07:00
+Command exited with code 0.
+
+Command output:
+Tab ID  Title  Index  Nesting
+------  -----  -----  -------
+t.0     Tab 1  0      0      
+Create a new tab in a document
+
+Usage:
+  gdocs mutate create-tab [docID] [flags]
+
+Examples:
+  gdocs mutate create-tab DOC_ID --title "Research Notes"
+  gdocs mutate create-tab DOC_ID --title "Sub Tab" --parent t.abc123
+
+Flags:
+  -h, --help            help for create-tab
+      --index int       insertion index
+      --parent string   parent tab ID for nesting
+      --title string    tab title (default "Untitled")
+
+Global Flags:
+      --ignore-sharing-checks   Ignore Drive link sharing access checks
+      --json                    output in JSON format
+      --legacy-mode string      Legacy commands mode (allowed|deprecated|banned) (default "deprecated")
+      --project string          GCP project for API quota (env: GDOCS_PROJECT_ID)
+      --project_id string       GCP project ID for API quota attribution

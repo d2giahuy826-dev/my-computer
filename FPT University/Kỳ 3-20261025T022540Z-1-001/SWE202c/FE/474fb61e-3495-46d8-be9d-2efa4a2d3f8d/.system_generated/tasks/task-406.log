@@ -1,0 +1,80 @@
+--- t.0 ---
+SWE202c – Tổng hợp lý thuyết & Mẹo 150 câu (Slide 1–150)
+  Phạm vi 3 bộ đề trong 150 slide đầu
+  Cấu trúc các Tab trong tài liệu
+
+Words:      357
+--- t.1dzqwbvum1kg ---
+1. Kỹ thuật phần mềm, SDLC & Mô hình phát triển
+  1.1 Software Engineering vs Computer Science
+  1.2 Vòng đời phát triển phần mềm (SDLC) & Giai đoạn cài đặt
+  1.3 Agile, Scrum & Unified Process
+Words:      566
+--- t.6fx717lc8u9i ---
+2. Quản lý dự án, Phạm vi, Ước lượng, Rủi ro & Thay đổi
+  2.1 Vai trò Project Manager & Các vai trò lập kế hoạch
+  2.2 Kế hoạch dự án & Quản lý phạm vi (Scope)
+  2.3 Kỹ thuật ước lượng (Estimation)
+  2.4 Đánh giá rủi ro (Risk Assessment)
+  2.5 Change Management vs Version Control
+Words:      495
+--- t.bfnl6j544txx ---
+3. Phân tích, Mô hình hóa & Xác thực yêu cầu
+  3.1 Thu thập & Phân tích yêu cầu
+  3.2 Đảm bảo tính nhất quán, Sửa lỗi & Xác thực yêu cầu
+  3.3 Requirements Worksheet & Kỹ thuật mô hình hóa yêu cầu
+Words:      506
+--- t.fd94ve9ch05l ---
+4. Use case & Các loại sơ đồ UML
+  4.1 Use case, Actor & Đặc tả Use case
+  4.2 Domain model & Sơ đồ UML (Tổng quan & Hành vi động)
+  4.3 UML Class Diagram: Thuộc tính, Quan hệ, Ràng buộc & Kế thừa
+Words:      796
+--- t.6h4udwxtv7j7 ---
+5. Nguyên lý thiết kế OO, Control/God Class & Design Patterns
+  5.1 Nguyên lý thiết kế lớp, Modularity & Cohesion
+  5.2 Control Class & God Class (Anti-pattern)
+  5.3 Vai trò Design Pattern & Chi tiết từng Pattern
+Words:      532
+--- t.nujs6m8qq8c0 ---
+6. Kiểm thử phần mềm & Gỡ lỗi (Testing & Debugging)
+  6.1 Testing vs Debugging & Các mức kiểm thử
+  6.2 Black-box vs White-box vs Regression Testing
+  6.3 Kỹ thuật thiết kế Test Case & Gỡ lỗi
+Words:      497
+--- t.s6w5e623k0v1 ---
+7. Chất lượng mã nguồn, Code Review, QA & Metrics
+  7.1 Refactoring & Lập trình phòng thủ
+  7.2 Code Review, Chất lượng quy trình & QA Standards
+  7.3 Thước đo chất lượng (Metrics)
+Words:      456
+--- t.3nz4xd4r3ynk ---
+8. Quản lý cấu hình, Version control & CI
+  8.1 Ba trụ cột quản lý thay đổi & cấu hình
+  8.2 Các bẫy thường gặp
+Words:      216
+--- t.7to1ov8nnu0m ---
+9. Dữ liệu, Phân tích nghiệp vụ (Movie Shop) & Chatbot
+  9.1 Bối cảnh bài toán Cửa hàng phim (Movie Shop)
+  9.2 Decision Tree & Rule-based Chatbot
+Words:      370
+--- t.jey7ms2y1zwb ---
+10. Generative AI, Prompting & Đạo đức AI
+  10.1 Ứng dụng Generative AI trong Lập trình & Phân tích dữ liệu
+  10.2 Prompting & Đánh giá đầu ra AI
+  10.3 Đạo đức AI & Tuân thủ quy định
+Words:      578
+--- t.t821jy241xos ---
+11. Mẹo nhận biết đáp án nhanh (150 câu)
+  11.1 Quy luật phân bố chữ cái đáp án (cực kỳ hữu ích)
+  11.2 Danh sách TẤT CẢ câu 1 đáp án NGOẠI LỆ (không phải A) trong 150 câu
+  11.3 Bốn quy tắc loại trừ nhanh phương án nhiễu
+Words:      710
+--- t.59sq99kkbgu2 ---
+12. Bảng tra nhanh 150 câu (Slide 1–150)
+  12.1 Slide 1 – 50 (SWE202c – SU26 – RE)
+  12.2 Slide 51 – 100 (SWE202c – SU26 – FE)
+  12.3 Slide 101 – 150 (SWE202c – SP26 – RE)
+Words:      1372
+
+

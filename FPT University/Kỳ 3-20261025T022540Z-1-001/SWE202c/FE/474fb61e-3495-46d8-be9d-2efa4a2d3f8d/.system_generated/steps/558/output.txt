@@ -1,0 +1,14 @@
+Created At: 2026-12-04T00:16:10+07:00
+Completed At: 2026-12-04T00:16:16+07:00
+Command exited with code 0.
+
+Command output:
+Slide 2 keys: ['objectId', 'pageElements', 'pageProperties', 'slideProperties']
+Slide 2 snippet: {"objectId": "h491f32cf1cdaa710_3_5", "pageElements": [{"description": "Câu hỏi 1", "image": {"contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd2ts4-ztit6Ghjudiz3I7Pl3qmh4UlezhCYnKTtsMe6hI8Ab-i5zzD5Wt0UQ9Rm0zBcBx10-qkJsmJG9RIc66J7EX8Q-ZYPU_ilp8ZNvdSV71BAZhCeIpkIdmzTKR8k5prvgg1ptBPMOopdympA9m6KlJWGUvV0Yy2WCRee1xJ4etnVO6c=s2048?key=FSXyGx_vx3HY5AfqOiEaXg", "imageProperties": {"outline": 
+Đáp án: A, C, D
+Giải thích: Khi quản lý thuộc tính trong class diagram, cần chọn thuộc tính phù hợp với mục đích của lớp, có kiểu dữ liệu thích hợp và nhất quán với mô hình miền. Thứ tự chữ cái và độ dài tên thuộc tính không phải tiêu chí quan trọng.
+
+Đáp án: A
+
+Đáp án: C
+

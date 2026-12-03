@@ -1,0 +1,8 @@
+Created At: 2026-12-04T01:28:15+07:00
+Completed At: 2026-12-04T01:28:18+07:00
+Command exited with code 0.
+
+Command output:
+media_1796293427265_13b61b3a.pdf pages: 19 text[:200]: 'SWE202c - SU26 - RE\n 50 câu hỏi kèm đáp án và giải thích (bảng đáp án ở cuối file)\nCâu 1\nĐáp án: A, C, D\nGiải thích: Khi quản lý thuộc tính trong class diagram, cần chọn thuộc tính phù hợp với\nmục đíc'
+media_1796297184048_336c60fc.pdf pages: 1 text[:200]: 'SWE202c - SU26 - FE\nBảng đáp án (50 câu)\nCâu\nĐáp án\nCâu\nĐáp án\n1\nA\n26\nA\n2\nA, B, D\n27\nB\n3\nA\n28\nA\n4\nA\n29\nA\n5\nA\n30\nB\n6\nA\n31\nA\n7\nA, C\n32\nB\n8\nC\n33\nA\n9\nA, B, D\n34\nA, B, C\n10\nA\n35\nA, B, C\n11\nA, B, E\n36\nA\n12\n'
+media_1796299341836_f5e0834d.pdf pages: 1 text[:200]: 'SWE201c - SU26 - RE\nBảng đáp án (50 câu)\nCâu\nĐáp án\nCâu\nĐáp án\n1\nC\n26\nD\n2\nA\n27\nC\n3\nC\n28\nB\n4\nA\n29\nC\n5\nB\n30\nA\n6\nC\n31\nC\n7\nB\n32\nA\n8\nC\n33\nA\n9\nB\n34\nE\n10\nB\n35\nC\n11\nA\n36\nA, B, C\n12\nC\n37\nC\n13\nB\n38\nB\n14\nC\n39\nB\n'

@@ -1,0 +1,46 @@
+Command exited with code 1.
+
+Command output:
+Rate limited, retrying in 5s (1/6)...
+Rate limited, retrying in 10s (2/6)...
+DOC1_ID=1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8
+Tab t.0 renamed to "Tổng quan & Mục lục".
+Batch DOC1 [0] t.0
+Executed 7 operations (131 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.0
+Batch DOC1 [1] t.br99dz8y5wi2
+Executed 8 operations (266 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.br99dz8y5wi2
+Batch DOC1 [2] t.dn24zbenkf08
+Executed 10 operations (206 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.dn24zbenkf08
+Batch DOC1 [3] t.ckyemigxji2
+Executed 8 operations (212 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.ckyemigxji2
+Batch DOC1 [4] t.a6yjf67mbeur
+Executed 8 operations (302 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.a6yjf67mbeur
+Batch DOC1 [5] t.5quq27h727mt
+Executed 8 operations (208 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.5quq27h727mt
+Batch DOC1 [6] t.d2ba4tt7eeot
+Executed 6 operations (176 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.d2ba4tt7eeot
+Batch DOC1 [7] t.p1a1c6l6kpkg
+Executed 5 operations (153 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.p1a1c6l6kpkg
+Batch DOC1 [8] t.nid8d1rf5693
+Executed 5 operations (129 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.nid8d1rf5693
+Batch DOC1 [9] t.bi3gelhpdkqv
+Executed 9 operations (203 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.bi3gelhpdkqv
+Batch DOC1 [10] t.oy62w2cluf0z
+Executed 7 operations (161 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.oy62w2cluf0z
+Batch DOC1 [11] t.t29rf2fhuk21
+Executed 9 operations (313 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.t29rf2fhuk21
+Batch DOC1 [12] t.tecu7aim9xwm
+Executed 9 operations (1275 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8/edit?tab=t.tecu7aim9xwm

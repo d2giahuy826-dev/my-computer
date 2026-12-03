@@ -1,0 +1,252 @@
+[
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_75",
+    "text": "Đáp án: A\nNội dung: Structured framework for scheduling and resource allocation"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_80",
+    "text": "Đáp án: A\nNội dung: Reduces costly revisions during later development phases"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_84",
+    "text": "Đáp án: A, C, E\nNội dung: Encapsulation; Decoupling; Reusable components"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_88",
+    "text": "Đáp án: A\nNội dung: Flexibility: behaviors change independently of clients"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_92",
+    "text": "Đáp án: A\nNội dung: Validate internal logic and structure of the code"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_96",
+    "text": "Đáp án: A, B, C\nNội dung: Customer collaboration; Responding to change; Working software"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_100",
+    "text": "Đáp án: A\nNội dung: Process user inputs and generate responses based on predefined rules"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_104",
+    "text": "Đáp án: A\nNội dung: Coordinating tasks and activities among team members"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_108",
+    "text": "Đáp án: A\nNội dung: Interface for observers to register with subjects"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_112",
+    "text": "Đáp án: A\nNội dung: Focuses on individual components"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_116",
+    "text": "Đáp án: A\nNội dung: How many instances of one class can relate to one instance of another"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_120",
+    "text": "Đáp án: A, B, E\nNội dung: User story validation; Scenario-based testing; Stakeholder feedback sessions"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_124",
+    "text": "Đáp án: A\nNội dung: Code readability and maintainability"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_128",
+    "text": "Đáp án: A, B, D\nNội dung: Stakeholder interviews; Use case diagrams; Detailed user stories"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_132",
+    "text": "Đáp án: A\nNội dung: Proxy Pattern"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_136",
+    "text": "Đáp án: A, B, D\nNội dung: Customer demographics; Inventory turnover rates; Seasonal demand fluctuations"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_140",
+    "text": "Đáp án: C\nNội dung: Use Case Scenario"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_144",
+    "text": "Đáp án: A, B, C\nNội dung: Project Manager; Business Analyst; Quality Assurance"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_148",
+    "text": "Đáp án: A\nNội dung: Black box testing"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_152",
+    "text": "Đáp án: B\nNội dung: Specify conditions and rules for classes and relationships"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_156",
+    "text": "Đáp án: D\nNội dung: Framework for organizing, planning, executing projects efficiently"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_160",
+    "text": "Đáp án: A, B, D\nNội dung: Actors and interactions; Scenarios of system usage; System boundaries"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_164",
+    "text": "Đáp án: A\nNội dung: Generative AI creates new content; traditional AI focuses on pattern recognition"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_168",
+    "text": "Đáp án: A, B, C\nNội dung: Actors; Preconditions; Main success scenario"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_172",
+    "text": "Đáp án: A\nNội dung: Actionable insights from patterns and trends"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_176",
+    "text": "Đáp án: A, B\nNội dung: Coding and integration; Testing and debugging"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_180",
+    "text": "Đáp án: A\nNội dung: Simplifies complex systems by focusing on higher-level operations"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_184",
+    "text": "Đáp án: A\nNội dung: Verifying outputs against expected results"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_188",
+    "text": "Đáp án: A\nNội dung: Understand the context and constraints of the problem"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_192",
+    "text": "Đáp án: C\nNội dung: Clear visualization of system states and transitions"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_196",
+    "text": "Đáp án: A\nNội dung: Using meaningful variable names"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_200",
+    "text": "Đáp án: A\nNội dung: Explaining programming concepts and debugging code"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_204",
+    "text": "Đáp án: A, B, E\nNội dung: Code review sessions; Pair programming; Utilizing design patterns"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_208",
+    "text": "Đáp án: A\nNội dung: By the number of classes involved in the association"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_212",
+    "text": "Đáp án: A\nNội dung: Ensure consistency and reliability in software quality"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_216",
+    "text": "Đáp án: A, B, E\nNội dung: Sequence; Activity; State machine diagrams"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_220",
+    "text": "Đáp án: A\nNội dung: Draw flow graph, determine cyclomatic complexity, execute test paths"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_224",
+    "text": "Đáp án: A, B, D\nNội dung: Timeline and milestones; Cost estimation; Risk management strategy"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_228",
+    "text": "Đáp án: A\nNội dung: Facilitating smooth transitions during software updates"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_232",
+    "text": "Đáp án: A\nNội dung: To accurately represent complex relationships"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_236",
+    "text": "Đáp án: A\nNội dung: Change mgmt focuses on process; version control on code history"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_240",
+    "text": "Đáp án: A\nNội dung: Control access to another object, adding security/functionality"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_244",
+    "text": "Đáp án: A\nNội dung: Ensures adherence to legal standards and ethical guidelines"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_248",
+    "text": "Đáp án: D\nNội dung: Allow flexibility by providing optional paths"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_252",
+    "text": "Đáp án: A\nNội dung: Iterative development"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_256",
+    "text": "Đáp án: A, C, E\nNội dung: Account types with shared features; Customer statuses with common privileges; Loan types sharing interest calculation"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_260",
+    "text": "Đáp án: A\nNội dung: High cohesion = easier to maintain and understand"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_264",
+    "text": "Đáp án: A\nNội dung: Objectives aimed at enhancing reliability and performance"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_268",
+    "text": "Đáp án: A\nNội dung: Alignment with real-world scenarios"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_15_272",
+    "text": "Đáp án: A\nNội dung: Provide quantitative data on software performance"
+  }
+]

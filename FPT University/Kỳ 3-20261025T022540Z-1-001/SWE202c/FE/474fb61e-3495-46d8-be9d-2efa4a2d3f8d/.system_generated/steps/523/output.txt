@@ -1,0 +1,17 @@
+Created At: 2026-12-03T20:26:26+07:00
+Completed At: 2026-12-03T20:26:27+07:00
+Task: 474fb61e-3495-46d8-be9d-2efa4a2d3f8d/task-519
+Status: DONE
+Log: file:///C:/Users/d2gia/.gemini/antigravity/brain/474fb61e-3495-46d8-be9d-2efa4a2d3f8d/.system_generated/tasks/task-519.log
+Log output:
+<truncated 16 lines>
+u | Slide 202–301)
+1 | t.6ek30kwwa1j1 | 1. Mô hình phát triển | Words:      486 | H1=1. Mô hình phát triển truyền thống & Lặp
+2 | t.lj6gextq023 | 2. Agile, Scrum, XP & Lean | Words:      705 | H1=2. Agile, Scrum, XP, Lean, Lean Startup & Kanban
+3 | t.1py63q4vcmpz | 3. Yêu cầu, WRSPM & User Story | Words:      329 | H1=3. Yêu cầu phần mềm, WRSPM, User Story (3C) & Design Thinking
+4 | t.blclnjm4euoz | 4. Kiến trúc, Cohesion & Coupling | Words:      445 | H1=4. Kiến trúc, Cohesion & Coupling, Information Hiding & Design Patterns
+5 | t.d0lmnujzptr0 | 5. Kiểm thử, Static Analysis & Triển khai | Words:      341 | H1=5. Kiểm thử, Static Analysis, QA & Triển khai (Cutover, Blue-Green)
+6 | t.tgb0237xr3p8 | 6. Mẹo nhận biết đáp án (SWE201c) | Words:      526 | H1=6. Mẹo nhận biết đáp án nhanh (Đặc thù SWE201c)
+7 | t.a7dqxgi1ls4o | 7. Bảng tra nhanh (100 câu) | Words:      981 | H1=7. Bảng tra nhanh 100 câu SWE201c
+
+Last progress: 18s ago

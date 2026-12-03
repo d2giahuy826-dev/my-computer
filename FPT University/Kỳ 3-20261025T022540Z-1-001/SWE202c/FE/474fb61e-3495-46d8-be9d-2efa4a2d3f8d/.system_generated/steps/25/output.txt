@@ -1,0 +1,24 @@
+Created At: 2026-12-03T17:23:51+07:00
+Completed At: 2026-12-03T17:23:52+07:00
+Command exited with code 0.
+
+Command output:
+Add a comment to presentation or specific slide
+
+Usage:
+  gslides mutate add-comment [presentationID] [comment text] [flags]
+
+Examples:
+  gslides mutate add-comment PRES_ID "Overall deck feedback"
+  gslides mutate add-comment PRES_ID "Update this chart" --slide g3cc49f3dd0c_0_266
+  gslides mutate add-comment PRES_ID "Update this chart" --slide 15
+
+Flags:
+      --assign string     email address of the user to assign the comment to (alias for --assignee)
+      --assignee string   email address of the user to assign the comment to
+  -h, --help              help for add-comment
+  -s, --slide string      slide object ID or 1-based slide number to anchor the comment to
+
+Global Flags:
+      --json                 JSON output
+      --legacy-mode string   Legacy commands mode (allowed|deprecated|banned) (default "allowed")

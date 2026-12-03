@@ -1,0 +1,7 @@
+Created At: 2026-12-03T19:29:54+07:00
+Completed At: 2026-12-03T19:29:57+07:00
+Command exited with code 0.
+
+Command output:
+Wrote 14 tab markdown files cleanly
+Tab t.0 renamed to "Tổng quan & Mục lục".

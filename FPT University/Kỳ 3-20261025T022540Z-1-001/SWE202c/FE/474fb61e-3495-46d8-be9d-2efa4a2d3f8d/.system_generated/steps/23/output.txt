@@ -1,0 +1,8 @@
+Created At: 2026-12-03T17:23:39+07:00
+Completed At: 2026-12-03T17:23:40+07:00
+Command exited with code 1.
+
+Command output:
+Authentication Status: Not logged in
+Run 'gslides auth login' to log in.
+no credentials found: run 'gslides auth login' to log in, or set GCLI_ACCESS_TOKEN

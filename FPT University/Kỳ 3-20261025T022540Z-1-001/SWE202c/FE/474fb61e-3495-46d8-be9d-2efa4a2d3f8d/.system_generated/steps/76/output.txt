@@ -1,0 +1,30 @@
+Created At: 2026-12-03T17:36:53+07:00
+Completed At: 2026-12-03T17:36:55+07:00
+Command exited with code 0.
+
+Command output:
+Set speaker notes
+
+Usage:
+  gslides mutate set-notes [presentationID] [flags]
+
+Flags:
+  -h, --help           help for set-notes
+      --slide string   slide ID
+      --text string    notes text
+
+Global Flags:
+      --json                 JSON output
+      --legacy-mode string   Legacy commands mode (allowed|deprecated|banned) (default "allowed")
+Read a JSON file of operations and execute them all in one BatchUpdate. Much faster than individual commands.
+
+Usage:
+  gslides mutate batch [presentationID] [flags]
+
+Flags:
+  -f, --file string   JSON file with batch operations
+  -h, --help          help for batch
+
+Global Flags:
+      --json                 JSON output
+      --legacy-mode string   Legacy commands mode (allowed|deprecated|banned) (default "allowed")

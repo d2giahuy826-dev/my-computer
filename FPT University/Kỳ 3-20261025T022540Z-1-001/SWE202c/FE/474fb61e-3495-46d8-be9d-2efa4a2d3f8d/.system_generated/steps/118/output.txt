@@ -1,0 +1,34 @@
+Created At: 2026-12-03T18:30:20+07:00
+Completed At: 2026-12-03T18:30:25+07:00
+Command exited with code 1.
+
+Command output:
+Executed 1 raw API requests. Replies: 1
+converting image: uploading temp HTML doc: googleapi: Error 403: Quota exceeded for quota metric 'Queries' and limit 'Previous quota: Requests per minute' of service 'drive.googleapis.com' for consumer 'project_number:1071006060591'.
+Details:
+[
+  {
+    "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+    "domain": "googleapis.com",
+    "metadata": {
+      "consumer": "projects/1071006060591",
+      "quota_limit": "defaultPerMinutePerProject",
+      "quota_limit_value": "12000",
+      "quota_location": "global",
+      "quota_metric": "drive.googleapis.com/default",
+      "quota_unit": "1/min/{project}",
+      "service": "drive.googleapis.com"
+    },
+    "reason": "RATE_LIMIT_EXCEEDED"
+  },
+  {
+    "@type": "type.googleapis.com/google.rpc.Help",
+    "links": [
+      {
+        "description": "Request a higher quota limit.",
+        "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+      }
+    ]
+  }
+]
+, rateLimitExceeded

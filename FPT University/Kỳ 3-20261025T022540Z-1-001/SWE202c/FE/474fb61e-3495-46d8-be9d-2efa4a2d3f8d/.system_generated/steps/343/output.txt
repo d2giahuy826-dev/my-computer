@@ -1,0 +1,1316 @@
+Created At: 2026-12-03T19:33:49+07:00
+Completed At: 2026-12-03T19:33:54+07:00
+Command exited with code 0.
+
+Command output:
+=== SENDING BATCH REQUESTS ===
+[
+  {
+    "insertText": {
+      "location": {
+        "index": 1,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "1. Kỹ thuật phần mềm và vòng đời phát triển\n"
+    }
+  },
+  {
+    "deleteParagraphBullets": {
+      "range": {
+        "endIndex": 45,
+        "startIndex": 1,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateParagraphStyle": {
+      "fields": "namedStyleType",
+      "paragraphStyle": {
+        "namedStyleType": "HEADING_1"
+      },
+      "range": {
+        "endIndex": 45,
+        "startIndex": 1,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 45,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "1.1 Kỹ thuật phần mềm là gì\n"
+    }
+  },
+  {
+    "deleteParagraphBullets": {
+      "range": {
+        "endIndex": 73,
+        "startIndex": 45,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateParagraphStyle": {
+      "fields": "namedStyleType",
+      "paragraphStyle": {
+        "namedStyleType": "HEADING_2"
+      },
+      "range": {
+        "endIndex": 73,
+        "startIndex": 45,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 73,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Kỹ thuật phần mềm (Software Engineering) là việc áp dụng cách tiếp cận có hệ thống, có kỷ luật và đo lường được vào phát triển, vận hành và bảo trì phần mềm. Giá trị cốt lõi là cung cấp "
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 259,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "khung để tổ chức, lập kế hoạch và thực hiện dự án hiệu quả"
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 317,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": ". Nó không chỉ là lập trình, không loại bỏ hết rủi ro và không bảo đảm dự án thành công."
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 405,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "\n"
+    }
+  },
+  {
+    "deleteParagraphBullets": {
+      "range": {
+        "endIndex": 406,
+        "startIndex": 73,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateParagraphStyle": {
+      "fields": "namedStyleType",
+      "paragraphStyle": {
+        "namedStyleType": "NORMAL_TEXT"
+      },
+      "range": {
+        "endIndex": 406,
+        "startIndex": 73,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 259,
+        "startIndex": 73,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 317,
+        "startIndex": 259,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "bold": true
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 405,
+        "startIndex": 317,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 406,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Mục đích của phân tích và thiết kế hệ thống:"
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 450,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": " tạo ra hệ thống hiệu quả và đáp ứng đúng nhu cầu người dùng, chứ không phải dùng công nghệ mới nhất hay làm hệ thống phức tạp hơn."
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 581,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "\n"
+    }
+  },
+  {
+    "deleteParagraphBullets": {
+      "range": {
+        "endIndex": 582,
+        "startIndex": 406,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateParagraphStyle": {
+      "fields": "namedStyleType",
+      "paragraphStyle": {
+        "namedStyleType": "NORMAL_TEXT"
+      },
+      "range": {
+        "endIndex": 582,
+        "startIndex": 406,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 450,
+        "startIndex": 406,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "bold": true
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 581,
+        "startIndex": 450,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 582,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "1.2 Các giai đoạn của vòng đời (SDLC)\n"
+    }
+  },
+  {
+    "deleteParagraphBullets": {
+      "range": {
+        "endIndex": 620,
+        "startIndex": 582,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateParagraphStyle": {
+      "fields": "namedStyleType",
+      "paragraphStyle": {
+        "namedStyleType": "HEADING_2"
+      },
+      "range": {
+        "endIndex": 620,
+        "startIndex": 582,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "insertTable": {
+      "columns": 3,
+      "location": {
+        "index": 620,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "rows": 6
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "backgroundColor",
+      "range": {
+        "endIndex": 665,
+        "startIndex": 621,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "backgroundColor": {}
+      }
+    }
+  },
+  {
+    "updateParagraphStyle": {
+      "fields": "shading.backgroundColor",
+      "paragraphStyle": {
+        "shading": {
+          "backgroundColor": {}
+        }
+      },
+      "range": {
+        "endIndex": 665,
+        "startIndex": 621,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 663,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Bản phát hành, bản vá"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 684,
+        "startIndex": 663,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 661,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Vận hành và cải tiến ra sao?"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 689,
+        "startIndex": 661,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 659,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Triển khai và bảo trì"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 680,
+        "startIndex": 659,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 656,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Test case, báo cáo lỗi"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 678,
+        "startIndex": 656,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 654,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Đúng và đủ chưa?"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 670,
+        "startIndex": 654,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 652,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Kiểm thử"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 660,
+        "startIndex": 652,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 649,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Mã nguồn, unit test"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 668,
+        "startIndex": 649,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 647,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Viết mã như thế nào?"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 667,
+        "startIndex": 647,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 645,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Cài đặt"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 652,
+        "startIndex": 645,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 642,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Class diagram, kiến trúc, database schema"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 683,
+        "startIndex": 642,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 640,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Hệ thống được cấu trúc ra sao?"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 670,
+        "startIndex": 640,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 638,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Thiết kế"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 646,
+        "startIndex": 638,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 635,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Tài liệu yêu cầu, use case, user story"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 673,
+        "startIndex": 635,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 633,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Hệ thống cần làm gì cho ai?"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 660,
+        "startIndex": 633,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 631,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Thu thập và phân tích yêu cầu"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 660,
+        "startIndex": 631,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 628,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Sản phẩm đầu ra"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 643,
+        "startIndex": 628,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "bold": true
+      }
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 626,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Câu hỏi trọng tâm"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 643,
+        "startIndex": 626,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "bold": true
+      }
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 624,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Giai đoạn"
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 633,
+        "startIndex": 624,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "bold": true
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "backgroundColor,bold",
+      "range": {
+        "endIndex": 670,
+        "startIndex": 624,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "backgroundColor": {},
+        "bold": true
+      }
+    }
+  },
+  {
+    "updateTableCellStyle": {
+      "fields": "backgroundColor",
+      "tableCellStyle": {
+        "backgroundColor": {
+          "color": {
+            "rgbColor": {
+              "blue": 0.9568627450980393,
+              "green": 0.9529411764705882,
+              "red": 0.9450980392156862
+            }
+          }
+        }
+      },
+      "tableRange": {
+        "columnSpan": 3,
+        "rowSpan": 1,
+        "tableCellLocation": {
+          "columnIndex": 0,
+          "rowIndex": 0,
+          "tableStartLocation": {
+            "index": 621,
+            "tabId": "t.91i9nb6gge8g"
+          }
+        }
+      }
+    }
+  },
+  {
+    "updateTableColumnProperties": {
+      "columnIndices": [
+        0
+      ],
+      "fields": "width,widthType",
+      "tableColumnProperties": {
+        "width": {
+          "magnitude": 138,
+          "unit": "PT"
+        },
+        "widthType": "FIXED_WIDTH"
+      },
+      "tableStartLocation": {
+        "index": 621,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateTableColumnProperties": {
+      "columnIndices": [
+        1
+      ],
+      "fields": "width,widthType",
+      "tableColumnProperties": {
+        "width": {
+          "magnitude": 147,
+          "unit": "PT"
+        },
+        "widthType": "FIXED_WIDTH"
+      },
+      "tableStartLocation": {
+        "index": 621,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateTableColumnProperties": {
+      "columnIndices": [
+        2
+      ],
+      "fields": "width,widthType",
+      "tableColumnProperties": {
+        "width": {
+          "magnitude": 183,
+          "unit": "PT"
+        },
+        "widthType": "FIXED_WIDTH"
+      },
+      "tableStartLocation": {
+        "index": 621,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateTableCellStyle": {
+      "fields": "borderBottom,borderTop,borderLeft,borderRight",
+      "tableCellStyle": {
+        "borderBottom": {
+          "color": {
+            "color": {
+              "rgbColor": {
+                "blue": 0.8784313725490196,
+                "green": 0.8627450980392157,
+                "red": 0.8549019607843137
+              }
+            }
+          },
+          "dashStyle": "SOLID",
+          "width": {
+            "magnitude": 0.75,
+            "unit": "PT"
+          }
+        },
+        "borderLeft": {
+          "color": {
+            "color": {
+              "rgbColor": {
+                "blue": 0.8784313725490196,
+                "green": 0.8627450980392157,
+                "red": 0.8549019607843137
+              }
+            }
+          },
+          "dashStyle": "SOLID",
+          "width": {
+            "magnitude": 0.75,
+            "unit": "PT"
+          }
+        },
+        "borderRight": {
+          "color": {
+            "color": {
+              "rgbColor": {
+                "blue": 0.8784313725490196,
+                "green": 0.8627450980392157,
+                "red": 0.8549019607843137
+              }
+            }
+          },
+          "dashStyle": "SOLID",
+          "width": {
+            "magnitude": 0.75,
+            "unit": "PT"
+          }
+        },
+        "borderTop": {
+          "color": {
+            "color": {
+              "rgbColor": {
+                "blue": 0.8784313725490196,
+                "green": 0.8627450980392157,
+                "red": 0.8549019607843137
+              }
+            }
+          },
+          "dashStyle": "SOLID",
+          "width": {
+            "magnitude": 0.75,
+            "unit": "PT"
+          }
+        }
+      },
+      "tableRange": {
+        "columnSpan": 3,
+        "rowSpan": 6,
+        "tableCellLocation": {
+          "columnIndex": 0,
+          "rowIndex": 0,
+          "tableStartLocation": {
+            "index": 621,
+            "tabId": "t.91i9nb6gge8g"
+          }
+        }
+      }
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1041,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "1.3 Các yếu tố ảnh hưởng chất lượng quy trình và con người\n"
+    }
+  },
+  {
+    "deleteParagraphBullets": {
+      "range": {
+        "endIndex": 1100,
+        "startIndex": 1041,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateParagraphStyle": {
+      "fields": "namedStyleType",
+      "paragraphStyle": {
+        "namedStyleType": "HEADING_2"
+      },
+      "range": {
+        "endIndex": 1100,
+        "startIndex": 1041,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1100,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Hai yếu tố chính là "
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1120,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "giao tiếp hiệu quả trong nhóm"
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1149,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": " và "
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1153,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "đào tạo, phát triển liên tục"
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1181,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": ". Marketing, thương hiệu hay nâng cấp phần cứng không phải yếu tố chính của chất lượng quy trình."
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1278,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "\n"
+    }
+  },
+  {
+    "deleteParagraphBullets": {
+      "range": {
+        "endIndex": 1279,
+        "startIndex": 1100,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateParagraphStyle": {
+      "fields": "namedStyleType",
+      "paragraphStyle": {
+        "namedStyleType": "NORMAL_TEXT"
+      },
+      "range": {
+        "endIndex": 1279,
+        "startIndex": 1100,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1120,
+        "startIndex": 1100,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1149,
+        "startIndex": 1120,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "bold": true
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1153,
+        "startIndex": 1149,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1181,
+        "startIndex": 1153,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "bold": true
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1278,
+        "startIndex": 1181,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1279,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "1.4 Phân biệt các giai đoạn dễ nhầm\n"
+    }
+  },
+  {
+    "deleteParagraphBullets": {
+      "range": {
+        "endIndex": 1315,
+        "startIndex": 1279,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateParagraphStyle": {
+      "fields": "namedStyleType",
+      "paragraphStyle": {
+        "namedStyleType": "HEADING_2"
+      },
+      "range": {
+        "endIndex": 1315,
+        "startIndex": 1279,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1315,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Thiết kế database schema, viết unit test thuộc "
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1362,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "thiết kế/cài đặt"
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1378,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": ", không phải phân tích yêu cầu."
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1409,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "\n"
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1410,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Lập trình và triển khai ngay là các bước "
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1451,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "sau"
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1454,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": " khi đã hiểu và xác nhận yêu cầu."
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1487,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "\n"
+    }
+  },
+  {
+    "createParagraphBullets": {
+      "bulletPreset": "BULLET_DISC_CIRCLE_SQUARE",
+      "range": {
+        "endIndex": 1487,
+        "startIndex": 1315,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateParagraphStyle": {
+      "fields": "namedStyleType",
+      "paragraphStyle": {
+        "namedStyleType": "NORMAL_TEXT"
+      },
+      "range": {
+        "endIndex": 1488,
+        "startIndex": 1315,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1362,
+        "startIndex": 1315,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1378,
+        "startIndex": 1362,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "bold": true
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1409,
+        "startIndex": 1378,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1410,
+        "startIndex": 1409,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1451,
+        "startIndex": 1410,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1454,
+        "startIndex": 1451,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "bold": true
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1487,
+        "startIndex": 1454,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1488,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "Liên hệ đề thi"
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1502,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": " Câu 17, 40, 48, 25, 37."
+    }
+  },
+  {
+    "insertText": {
+      "location": {
+        "index": 1526,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "text": "\n"
+    }
+  },
+  {
+    "deleteParagraphBullets": {
+      "range": {
+        "endIndex": 1527,
+        "startIndex": 1488,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateParagraphStyle": {
+      "fields": "namedStyleType,shading.backgroundColor",
+      "paragraphStyle": {
+        "namedStyleType": "NORMAL_TEXT",
+        "shading": {
+          "backgroundColor": {
+            "color": {
+              "rgbColor": {
+                "blue": 0.996078431372549,
+                "green": 0.9411764705882353,
+                "red": 0.9098039215686274
+              }
+            }
+          }
+        }
+      },
+      "range": {
+        "endIndex": 1527,
+        "startIndex": 1488,
+        "tabId": "t.91i9nb6gge8g"
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1502,
+        "startIndex": 1488,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {
+        "bold": true
+      }
+    }
+  },
+  {
+    "updateTextStyle": {
+      "fields": "bold,italic,underline,strikethrough,weightedFontFamily,fontSize,foregroundColor,backgroundColor,link",
+      "range": {
+        "endIndex": 1526,
+        "startIndex": 1502,
+        "tabId": "t.91i9nb6gge8g"
+      },
+      "textStyle": {}
+    }
+  }
+]
+==============================
+ERROR: logging before google.Init: W1203 19:33:52.203591       1 anchor_sim.go:177] comment-anchor simulation stopped at unmodeled request 26/113: subsequent index shifts cannot be computed statically
+Auto-fitting table 1 (3 cols) to widths: [138 147 183]
+Successfully auto-fitted 1 table(s) in document 1Le1rQhuiKIVtlCtgsr-MMd1nponXKBZh2S883uuTwag
+Executed 11 operations (113 API requests) in 1 batch call(s).
+Link: https://docs.google.com/document/d/1Le1rQhuiKIVtlCtgsr-MMd1nponXKBZh2S883uuTwag/edit?tab=t.91i9nb6gge8g

@@ -1,0 +1,7 @@
+Created At: 2026-12-04T01:26:41+07:00
+Completed At: 2026-12-04T01:26:46+07:00
+Command exited with code 0.
+
+Command output:
+fe_images: ['SWE202c - SU26 - FE']
+uploads: [('media_1796293308084_49d0df70.pptx', '.pptx', 3594118), ('media_1796293427265_13b61b3a.pdf', '.pdf', 4425144), ('media_1796293566457_e086af91.jpg', '.jpg', 58764), ('media_1796294131582_507efe26.png', '.png', 75965), ('media_1796297184016_7bba4a88.zip', '.zip', 842271), ('media_1796297184048_336c60fc.pdf', '.pdf', 45814), ('media_1796298744769_847ae20a.pdf', '.pdf', 8415), ('media_1796299026198_27d67e95.pdf', '.pdf', 8341), ('media_1796299341836_f5e0834d.pdf', '.pdf', 45810), ('media_1796299554093_34949eb1.pdf', '.pdf', 8061), ('media_1796300242209_55dcad7e.pdf', '.pdf', 105057), ('media_1796300885670_36d6aa0f.png', '.png', 66646)]

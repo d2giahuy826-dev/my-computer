@@ -1,0 +1,79 @@
+Command exited with code 0.
+
+Command output:
+Tab t.0 renamed to "Tổng quan & Mục lục".
+{
+  "index": 1,
+  "tabId": "t.1dzqwbvum1kg",
+  "title": "1. Kỹ thuật phần mềm \u0026 SDLC"
+}
+{
+  "index": 2,
+  "tabId": "t.6fx717lc8u9i",
+  "title": "2. Quản lý dự án \u0026 Rủi ro"
+}
+{
+  "index": 3,
+  "tabId": "t.bfnl6j544txx",
+  "title": "3. Yêu cầu phần mềm"
+}
+{
+  "index": 4,
+  "tabId": "t.fd94ve9ch05l",
+  "title": "4. Use case \u0026 Sơ đồ UML"
+}
+{
+  "index": 5,
+  "tabId": "t.6h4udwxtv7j7",
+  "title": "5. Nguyên lý OO \u0026 Design Pattern"
+}
+{
+  "index": 6,
+  "tabId": "t.nujs6m8qq8c0",
+  "title": "6. Kiểm thử phần mềm"
+}
+{
+  "index": 7,
+  "tabId": "t.s6w5e623k0v1",
+  "title": "7. Chất lượng mã, Review \u0026 QA"
+}
+{
+  "index": 8,
+  "tabId": "t.3nz4xd4r3ynk",
+  "title": "8. Cấu hình, Version control \u0026 CI"
+}
+{
+  "index": 9,
+  "tabId": "t.7to1ov8nnu0m",
+  "title": "9. Dữ liệu, Movie Shop \u0026 Chatbot"
+}
+{
+  "index": 10,
+  "tabId": "t.jey7ms2y1zwb",
+  "title": "10. GenAI, Prompting \u0026 Đạo đức AI"
+}
+{
+  "index": 11,
+  "tabId": "t.t821jy241xos",
+  "title": "11. Mẹo nhận biết đáp án"
+}
+{
+  "index": 12,
+  "tabId": "t.59sq99kkbgu2",
+  "title": "12. Bảng tra nhanh 150 câu"
+}
+Tab ID          Title                              Index  Nesting
+--------------  ---------------------------------  -----  -------
+t.0             Tổng quan & Mục lục                0      0      
+t.1dzqwbvum1kg  1. Kỹ thuật phần mềm & SDLC        1      0      
+t.6fx717lc8u9i  2. Quản lý dự án & Rủi ro          2      0      
+t.bfnl6j544txx  3. Yêu cầu phần mềm                3      0      
+t.fd94ve9ch05l  4. Use case & Sơ đồ UML            4      0      
+t.6h4udwxtv7j7  5. Nguyên lý OO & Design Pattern   5      0      
+t.nujs6m8qq8c0  6. Kiểm thử phần mềm               6      0      
+t.s6w5e623k0v1  7. Chất lượng mã, Review & QA      7      0      
+t.3nz4xd4r3ynk  8. Cấu hình, Version control & CI  8      0      
+t.7to1ov8nnu0m  9. Dữ liệu, Movie Shop & Chatbot   9      0      
+t.jey7ms2y1zwb  10. GenAI, Prompting & Đạo đức AI  10     0      
+t.t821jy241xos  11. Mẹo nhận biết đáp án           11     0      
+t.59sq99kkbgu2  12. Bảng tra nhanh 150 câu         12     0      

@@ -1,0 +1,33 @@
+Created At: 2026-12-04T00:11:39+07:00
+Completed At: 2026-12-04T00:11:45+07:00
+Command exited with code 0.
+
+Command output:
+Total: 301
+49 h491f32cf1cdaa710_3_288 Câu hỏi 48 notes= Đáp án: D | Giải thích: Hiểu tầm quan trọng của kỹ thuật phầ
+50 h491f32cf1cdaa710_3_294 Câu hỏi 49 notes= Đáp án: A, B, D | Giải thích: Các vai trò trong Scrum là Scr
+51 h491f32cf1cdaa710_3_300 Câu hỏi 50 notes= Đáp án: A, B, E | Giải thích: Các chiến lược của lập trình p
+52 h6d415a6ccaf922bf_8_5 Câu hỏi 1 notes= Đáp án: A
+53 h6d415a6ccaf922bf_8_12 Câu hỏi 2 notes= Đáp án: A, B, D
+54 h6d415a6ccaf922bf_8_18 Câu hỏi 3 notes= Đáp án: A
+55 h6d415a6ccaf922bf_8_24 Câu hỏi 4 notes= Đáp án: A
+56 h6d415a6ccaf922bf_8_30 Câu hỏi 5 notes= Đáp án: A
+57 h6d415a6ccaf922bf_8_36 Câu hỏi 6 notes= Đáp án: A
+58 h6d415a6ccaf922bf_8_42 Câu hỏi 7 notes= Đáp án: A, C
+59 h6d415a6ccaf922bf_8_48 Câu hỏi 8 notes= Đáp án: C
+60 h6d415a6ccaf922bf_8_54 Câu hỏi 9 notes= Đáp án: A, B, D
+100 h6d415a6ccaf922bf_8_294 Câu hỏi 49 notes= Đáp án: A
+101 h6d415a6ccaf922bf_8_300 Câu hỏi 50 notes= Đáp án: A, B, D
+102 h6d415a6ccaf922bf_15_75 000.png notes= Đáp án: A | Nội dung: Structured framework for scheduling an
+103 h6d415a6ccaf922bf_15_80 001.png notes= Đáp án: A | Nội dung: Reduces costly revisions during later 
+151 h6d415a6ccaf922bf_15_272 049.png notes= Đáp án: A | Nội dung: Provide quantitative data on software 
+152 h6d415a6ccaf922bf_18_0 000.png notes= Đáp án: A | Nội dung: Clear and detailed specifications all 
+153 h6d415a6ccaf922bf_18_5 001.png notes= Đáp án: A | Nội dung: Conducting a thorough requirements rev
+201 h6d415a6ccaf922bf_18_197 049.png notes= Đáp án: A, B, D | Nội dung: Stakeholder needs; Legal/regulat
+202 h6d415a6ccaf922bf_21_5 Câu hỏi 1 notes= Đáp án: C
+203 h6d415a6ccaf922bf_21_12 Câu hỏi 2 notes= Đáp án: A
+251 h6d415a6ccaf922bf_21_300 Câu hỏi 50 notes= Đáp án: C
+252 h6d415a6ccaf922bf_25_5 Câu hỏi 1 notes= Đáp án: C | Nội dung: The planned steps for installation
+253 h6d415a6ccaf922bf_25_12 Câu hỏi 2 notes= Đáp án: D | Nội dung: Create a spike story to research and u
+300 h6d415a6ccaf922bf_25_294 Câu hỏi 49 notes= Đáp án: B | Nội dung: Do the necessary documentation to supp
+301 h6d415a6ccaf922bf_25_300 Câu hỏi 50 notes= Đáp án: A | Nội dung: How well everything within a module fi

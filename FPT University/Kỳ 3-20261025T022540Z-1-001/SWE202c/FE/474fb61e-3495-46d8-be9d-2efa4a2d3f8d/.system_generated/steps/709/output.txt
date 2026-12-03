@@ -1,0 +1,12 @@
+Created At: 2026-12-04T01:28:02+07:00
+Completed At: 2026-12-04T01:28:06+07:00
+Command exited with code 1.
+
+Command output:
+ZIP entries: 51 ['SWE202c - SU26 - FE/', 'SWE202c - SU26 - FE/0c4a9cf9-a0b7-495a-989f-724e0ac64606.webp', 'SWE202c - SU26 - FE/0d6b58f4-965d-4039-a5df-e473addb2b31.webp', 'SWE202c - SU26 - FE/1a1702d5-1cf1-4a8e-beff-fb1ffdf98cd8.webp', 'SWE202c - SU26 - FE/1e19f52b-15b5-4ecb-a1db-91263aabd044.webp', 'SWE202c - SU26 - FE/207775e6-8c69-45cd-8e02-9ab7831d84aa.webp', 'SWE202c - SU26 - FE/28902ebf-5d56-4558-ae95-190658ad1419.webp', 'SWE202c - SU26 - FE/2924bb85-80a6-4a0b-9056-f723bcfd8273.webp', 'SWE202c - SU26 - FE/32a4040c-7a3e-4c8d-8400-a8d4f09cb70d.webp', 'SWE202c - SU26 - FE/399518a1-4a92-4e02-9083-e661ad14ec18.webp'] ['SWE202c - SU26 - FE/bf64ea49-c288-4273-b8e3-f93bcc75ffae.webp', 'SWE202c - SU26 - FE/c008b7b7-50c5-49f8-8fda-bac3b18c2183.webp', 'SWE202c - SU26 - FE/c52c8691-fc40-4205-ba8d-cd174ae12a23.webp', 'SWE202c - SU26 - FE/ca4572b3-91cf-496a-a6c4-d893c4264476.webp', 'SWE202c - SU26 - FE/d3034859-6af8-4208-82fb-99749b185608.webp', 'SWE202c - SU26 - FE/d4283821-7340-4ad6-97ea-c6eddc2be081.webp', 'SWE202c - SU26 - FE/dfeae97a-d687-4ca8-bd34-e1bf729232cc.webp', 'SWE202c - SU26 - FE/e590452d-a6e0-42cb-97f6-351c83f95bdc.webp', 'SWE202c - SU26 - FE/ed01737d-18c0-4e35-bcea-d1b5827aec98.webp', 'SWE202c - SU26 - FE/eea780a4-87c2-4c92-b6eb-596a660037a9.webp']
+NO: fitz
+HAS: pypdf
+HAS: PIL
+NO: pptx
+NO: pytesseract
+NO: rapidocr_onnxruntime

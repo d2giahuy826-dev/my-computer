@@ -1,0 +1,55 @@
+Created At: 2026-12-03T19:17:52+07:00
+Completed At: 2026-12-03T19:17:55+07:00
+Command exited with code 0.
+
+Command output:
+gdocs version cl/999922155 (2026-10-15T07:30:52Z)
+Authentication Status: Not logged in
+Run 'gdocs auth login' to log in.
+Create a new document
+
+Usage:
+  gdocs mutate create [flags]
+
+Examples:
+  gdocs mutate create --title "Meeting Notes"
+  gdocs mutate create --title "Design Doc" --json
+
+Flags:
+      --folder string   parent folder ID in Google Drive
+  -h, --help            help for create
+      --pageless        create document in pageless mode (default true)
+      --title string    document title (default "Untitled")
+
+Global Flags:
+      --ignore-sharing-checks   Ignore Drive link sharing access checks
+      --json                    output in JSON format
+      --legacy-mode string      Legacy commands mode (allowed|deprecated|banned) (default "deprecated")
+      --project string          GCP project for API quota (env: GDOCS_PROJECT_ID)
+      --project_id string       GCP project ID for API quota attribution
+Synchronize a local markdown file with a Google Doc
+
+Usage:
+  gdocs mutate sync [docID] [local_file.md] [flags]
+
+Flags:
+      --auto-fit-tables       Automatically optimize table column widths to fit content (default true)
+      --end-marker string     End marker block content to restrict sync range
+  -h, --help                  help for sync
+      --json-conflicts        Output conflicts as JSON
+      --local-base            Save the local file as base content directly instead of translating the remote GDoc
+      --local_graphviz        Use local graphviz binary instead of service
+      --prefer-local          Prefer local changes in case of merge conflicts
+      --render-diagrams       Automatically compile and render fenced mermaid, dot, graphviz, and sequence-diagram blocks to PNGs (default true)
+      --render-math           Automatically preprocess inline LaTeX math to Unicode and render display equations to high-DPI PNGs (default true)
+      --save-base             Read and save the sync base file under ~/.gemini/jetski/gdocs_sync for 3-way merges; false skips both, which turns off conflict detection (default true)
+      --start-marker string   Start marker block content to restrict sync range
+      --strict-math           Fail if unrendered LaTeX math formulas ($ / $$) are detected in markdown
+      --tab string            Tab ID to synchronize within the document
+
+Global Flags:
+      --ignore-sharing-checks   Ignore Drive link sharing access checks
+      --json                    output in JSON format
+      --legacy-mode string      Legacy commands mode (allowed|deprecated|banned) (default "deprecated")
+      --project string          GCP project for API quota (env: GDOCS_PROJECT_ID)
+      --project_id string       GCP project ID for API quota attribution

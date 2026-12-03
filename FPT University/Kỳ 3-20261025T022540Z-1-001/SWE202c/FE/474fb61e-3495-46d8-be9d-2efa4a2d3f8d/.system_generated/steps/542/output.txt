@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json; d=json.load(open(r'C:\Users\d2gia\.gemini\antigravity\brain\474fb61e-3495-46d8-be9d-2efa4a2d3f8d\scratch\live_slides.json', encoding='utf-8')); slides=d.get('slides',[]); print('Total:', len(slides)); print('Slide 2 notes:', repr(slides[1].get('notes',''))[:200]); print('Slide 52:', slides[51].get('objectId'), repr(slides[51].get('notes',''))); print('Slide 102:', slides[101].get('objectId'), repr(slides[101].get('notes',''))); print('Slide 152:', slides[151].get('objectId'), repr(slides[151].get('notes',''))); print('Slide 202:', slides[201].get('objectId'), repr(slides[201].get('notes',''))); print('Slide 252:', slides[251].get('objectId'), repr(slides[251].get('notes',''))); print('Slide 301:', slides[300].get('objectId'), repr(slides[300].get('notes','')))
+                   ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\d2gia\AppData\Local\Python\pythoncore-3.15-64\Lib\json\__init__.py", line 306, in load
+    return loads(fp.read(),
+                 ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte

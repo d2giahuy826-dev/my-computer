@@ -1,0 +1,19 @@
+Created At: 2026-12-03T18:29:55+07:00
+Completed At: 2026-12-03T18:30:00+07:00
+Command exited with code 1.
+
+Command output:
+googleapi: Error 400: Invalid value at 'requests[0].create_slide.slide_layout_reference.predefined_layout' (type.googleapis.com/google.apps.slides.v1.PredefinedLayout), "h491f32cf1cdaa710_3_2"
+Details:
+[
+  {
+    "@type": "type.googleapis.com/google.rpc.BadRequest",
+    "fieldViolations": [
+      {
+        "description": "Invalid value at 'requests[0].create_slide.slide_layout_reference.predefined_layout' (type.googleapis.com/google.apps.slides.v1.PredefinedLayout), \"h491f32cf1cdaa710_3_2\"",
+        "field": "requests[0].create_slide.slide_layout_reference.predefined_layout"
+      }
+    ]
+  }
+]
+, invalid

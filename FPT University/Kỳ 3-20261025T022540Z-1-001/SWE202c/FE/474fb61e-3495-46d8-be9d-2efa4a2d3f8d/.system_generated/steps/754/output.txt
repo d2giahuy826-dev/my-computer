@@ -1,0 +1,6 @@
+Created At: 2026-12-04T01:32:29+07:00
+Completed At: 2026-12-04T01:32:32+07:00
+Command exited with code 0.
+
+Command output:
+Short options: [(68, 'F', 'F.'), (76, 'F', 'F.'), (119, 'F', 'F.'), (218, 'A', 'Card'), (230, 'A', '0%'), (230, 'B', '3-5%'), (230, 'C', '10%'), (230, 'D', '20%'), (291, 'F', 'F.')]

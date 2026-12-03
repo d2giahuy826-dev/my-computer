@@ -1,0 +1,11 @@
+
+Please open the following URL in your browser to authenticate:
+
+  https://accounts.google.com/o/oauth2/v2/auth?access_type=offline&client_id=1071006060591-tmhssin2h21lcre235vtolojh4g403ep.apps.googleusercontent.com&code_challenge=4wZC5UhPkWw_0EU93Foi11Qqp-E48P6prAIvUp9Id4k&code_challenge_method=S256&include_granted_scopes=true&prompt=consent&redirect_uri=http%3A%2F%2F127.0.0.1%3A50209%2F&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdocuments+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&state=AcTvKIAP9PsmZsTGYLR3utg0l-XbaWBVo53sjblM91w
+
+Waiting for browser authorization on http://127.0.0.1:50209/ ...
+(If your browser does not open or you are on a remote server, paste the redirect URL or code below):
+Enter authorization code or redirect URL: 
+Authentication successful!
+Logged in as: d2giahuy826@gmail.com
+Credentials saved to: C:\Users\d2gia\.gemini\antigravity\plugin_data\gdocs\token.json

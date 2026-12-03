@@ -1,0 +1,35 @@
+Created At: 2026-12-03T18:28:24+07:00
+Completed At: 2026-12-03T18:28:27+07:00
+Command exited with code 0.
+
+Command output:
+zip==ascii: True
+ascii==nat: False
+pos 5: ascii=207775e6-8c69-45cd-8e02-9ab7831d84aa.webp | nat=3dc248ce-4b31-41ce-8e5a-21d9bf36cb9a.webp
+pos 6: ascii=28902ebf-5d56-4558-ae95-190658ad1419.webp | nat=4fd67025-694d-4848-b0a1-0b9b3de7c42d.webp
+pos 7: ascii=2924bb85-80a6-4a0b-9056-f723bcfd8273.webp | nat=6a4e7d37-a476-4c49-88c3-87016fefe93d.webp
+pos 8: ascii=32a4040c-7a3e-4c8d-8400-a8d4f09cb70d.webp | nat=6d18482f-7283-40cc-a360-68cc989f87fa.webp
+pos 9: ascii=399518a1-4a92-4e02-9083-e661ad14ec18.webp | nat=8a5e41b1-c9ce-410b-b720-9c37771b4efc.webp
+pos 10: ascii=3dc248ce-4b31-41ce-8e5a-21d9bf36cb9a.webp | nat=9b3b1724-2345-46c0-bb68-d280c0cf6158.webp
+pos 11: ascii=48b33142-6c3d-4f8e-a1a0-9f6d27ac7a81.webp | nat=9c3975af-c7ff-441a-99f3-15ec818d364c.webp
+pos 12: ascii=4fd67025-694d-4848-b0a1-0b9b3de7c42d.webp | nat=9c335440-07a6-4e4e-8e2f-92b3f9dbb3f8.webp
+pos 13: ascii=5084b2c3-620e-4450-b570-baa79566cd6f.webp | nat=9da7385b-a101-40a2-a30d-821e7ddca02c.webp
+pos 14: ascii=68c68035-71b7-4213-bb5a-d3e77d51c495.webp | nat=9e7ef132-67fa-48e1-a44e-69f652dd3385.webp
+pos 15: ascii=6a4e7d37-a476-4c49-88c3-87016fefe93d.webp | nat=32a4040c-7a3e-4c8d-8400-a8d4f09cb70d.webp
+pos 16: ascii=6d18482f-7283-40cc-a360-68cc989f87fa.webp | nat=48b33142-6c3d-4f8e-a1a0-9f6d27ac7a81.webp
+pos 17: ascii=7915437c-79f1-40bc-9b9a-5aee5d9393cf.webp | nat=68c68035-71b7-4213-bb5a-d3e77d51c495.webp
+pos 21: ascii=8a5e41b1-c9ce-410b-b720-9c37771b4efc.webp | nat=98a93fc7-5a12-460a-bee5-55359744005b.webp
+pos 22: ascii=93280eb3-58e5-4f01-bc80-8721fa0b3bff.webp | nat=2924bb85-80a6-4a0b-9056-f723bcfd8273.webp
+pos 23: ascii=934750b6-547d-471e-b0ac-b183748bec2b.webp | nat=5084b2c3-620e-4450-b570-baa79566cd6f.webp
+pos 24: ascii=98a93fc7-5a12-460a-bee5-55359744005b.webp | nat=28902ebf-5d56-4558-ae95-190658ad1419.webp
+pos 25: ascii=9b3b1724-2345-46c0-bb68-d280c0cf6158.webp | nat=93280eb3-58e5-4f01-bc80-8721fa0b3bff.webp
+pos 26: ascii=9c335440-07a6-4e4e-8e2f-92b3f9dbb3f8.webp | nat=207775e6-8c69-45cd-8e02-9ab7831d84aa.webp
+pos 27: ascii=9c3975af-c7ff-441a-99f3-15ec818d364c.webp | nat=399518a1-4a92-4e02-9083-e661ad14ec18.webp
+pos 28: ascii=9da7385b-a101-40a2-a30d-821e7ddca02c.webp | nat=934750b6-547d-471e-b0ac-b183748bec2b.webp
+pos 29: ascii=9e7ef132-67fa-48e1-a44e-69f652dd3385.webp | nat=7915437c-79f1-40bc-9b9a-5aee5d9393cf.webp
+pos 31: ascii=a57668c5-f944-40e3-9ea3-e26f1a68fc37.webp | nat=a75a0db0-506b-40d3-8c97-4ff8a2313cf7.webp
+pos 32: ascii=a64021b7-d47e-4a9b-baca-2f1431f2e3aa.webp | nat=a83f2b12-aa31-409a-b4be-003555f04e18.webp
+pos 33: ascii=a75a0db0-506b-40d3-8c97-4ff8a2313cf7.webp | nat=a57668c5-f944-40e3-9ea3-e26f1a68fc37.webp
+pos 34: ascii=a83f2b12-aa31-409a-b4be-003555f04e18.webp | nat=a64021b7-d47e-4a9b-baca-2f1431f2e3aa.webp
+pos 38: ascii=b27246d0-3026-468b-a2c8-3a82caae1da1.webp | nat=b5f59342-ebeb-4101-8ecb-24cfb47b7c70.webp
+pos 39: ascii=b5f59342-ebeb-4101-8ecb-24cfb47b7c70.webp | nat=b27246d0-3026-468b-a2c8-3a82caae1da1.webp

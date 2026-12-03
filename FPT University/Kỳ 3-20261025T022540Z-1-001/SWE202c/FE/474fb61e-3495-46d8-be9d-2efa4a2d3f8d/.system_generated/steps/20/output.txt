@@ -1,0 +1,82 @@
+Created At: 2026-12-03T17:23:23+07:00
+Completed At: 2026-12-03T17:23:26+07:00
+Command exited with code 0.
+
+Command output:
+gslides version cl/999922155 (2026-10-15T07:30:52Z)
+Google Slides CLI - create, read, and edit presentations.
+
+Common workflows:
+  gslides mutate create --title "Q4 Review"       Create presentation
+  gslides readonly info PRES_ID                   Get presentation metadata
+  gslides readonly list-slides PRES_ID            List all slides
+  gslides readonly read PRES_ID                   Read all slide text
+  gslides mutate add-slide PRES_ID                Add a blank slide
+  gslides mutate add-textbox PRES_ID --slide SLIDE_ID --text "Hello"
+  gslides readonly export PRES_ID out.pdf --format pdf
+
+Usage:
+  gslides [flags]
+
+Available Subcommands by Namespace:
+
+  auth (Manage authentication and credentials):
+    login                      Log in via OAuth2 authorization flow
+    logout                     Log out: remove the stored credentials
+    status                     Display current authentication status
+
+  completion (Generate the autocompletion script for the specified shell):
+    bash                       Generate the autocompletion script for bash
+    fish                       Generate the autocompletion script for fish
+    powershell                 Generate the autocompletion script for powershell
+    zsh                        Generate the autocompletion script for zsh
+  help                         Help about any command
+
+  mutate (Modifying operations for creating and updating Google Slides presentations and elements):
+    add-comment                Add a comment to presentation or specific slide
+    add-image                  Add an image from URL
+    add-slide                  Add a blank slide
+    add-table                  Add a table
+    add-text                   Add text to a slide
+    add-textbox                Add a text box to a slide
+    batch                      Execute multiple operations in a single API call
+    copy                       Copy a presentation
+    create                     Create a presentation
+    delete-comment             Delete a comment on presentation
+    delete-element             Delete a page element
+    delete-slide               Delete a slide
+    duplicate                  Duplicate a slide
+    insert-image-from-file     Upload a local image and insert it into a slide
+    move-element               Move element to new position
+    raw-batch                  Execute raw Slides API BatchUpdatePresentationRequest
+    reorder-slide              Move slide to new position
+    replace-image              Replace an existing image with a local image file
+    reply-comment              Reply to an existing comment on presentation
+    resize-element             Resize an element
+    resolve-comment            Resolve a comment on presentation
+    set-background             Set slide background color or image
+    set-notes                  Set speaker notes
+    set-table-cell             Set table cell text
+    share                      Share presentation
+    update-shape               Update shape properties and text
+    update-text                Replace text in an element
+
+  readonly (Read-only operations for inspecting and exporting Google Slides presentations):
+    export                     Export presentation (pdf, pptx, odp)
+    export-thumbnail           Export slide thumbnail as PNG
+    extract-images             Extract all image URLs from a presentation
+    get-notes                  Get speaker notes
+    get-page                   Get detailed page information
+    info                       Get presentation info
+    list-comments              List comments on presentation
+    list-elements              List all elements on a slide with IDs and types
+    list-slides                List slides
+    read                       Read slide content as text
+    read-all                   Read all slides as text
+    stream                     Concurrently execute read-only queries across multiple Google Slides presentations over a pooled connection
+
+Flags:
+  -h, --help                 help for gslides
+      --json                 JSON output
+      --legacy-mode string   Legacy commands mode (allowed|deprecated|banned) (default "allowed")
+  -v, --version              version for gslides

@@ -1,0 +1,64 @@
+Total slides processed: 300
+Total raw API requests: 2427
+Min/Avg/Max bold spans per slide: 6 / 7.1 / 12
+Min/Avg/Max bold char ratio: 27.76% / 50.27% / 72.06%
+
+--- Preview Slide 2 (ratio 46.9%) ---
+**Đáp án: A, C, D**
+**Giải thích:** Khi quản lý thuộc tính trong class diagram, cần chọn thuộc tính **phù hợp với mục đích của lớp**, có **kiểu dữ liệu thích hợp** và **nhất quán với mô hình miền**. Thứ tự chữ cái và độ dài tên thuộc tính không phải tiêu chí quan trọng.
+**Mẹo:** Thấy **'managing attributes'** -> **chọn 3 ý kỹ thuật (mục đích lớp, kiểu dữ liệu, nhất quán domain)**; loại 2 mẹo hình thức vô nghĩa (thứ tự A-Z, độ dài tên).
+
+--- Preview Slide 52 (ratio 40.8%) ---
+**Đáp án: A**
+**Giải thích:** Hoạt động cốt lõi khi phân tích yêu cầu là **trao đổi trực tiếp với người dùng cuối** để thu thập yêu cầu chi tiết. Code ngay, chỉ nhìn đặc tả kỹ thuật hay bỏ qua tài liệu đều dễ làm sai lệch nhu cầu thực.
+**Mẹo:** Thấy **'essential activity during requirements analysis'** -> **ưu tiên 'Engaging with end users'**; loại code ngay hay bỏ tài liệu.
+
+--- Preview Slide 102 (ratio 55.8%) ---
+**Đáp án: A**
+**Giải thích:** Xác định các thành phần chính của kế hoạch dự án (lịch trình, ngân sách, nhân lực, rủi ro) nhằm tạo **khung làm việc có cấu trúc** cho việc **lập lịch và phân bổ nguồn lực** hợp lý.
+**Mẹo:** Thấy **'key components of a software project plan'** -> **bắt cụm 'structured framework for scheduling & resource allocation' (A)**; trùng ý SU26-RE Q11.
+
+--- Preview Slide 152 (ratio 55.0%) ---
+**Đáp án: A**
+**Giải thích:** Yếu tố then chốt để thành công khi phát triển theo **Use Case** là có **bản đặc tả rõ ràng, chi tiết** để tất cả các bên liên quan (dev, tester, khách hàng) hiểu thống nhất.
+**Mẹo:** Thấy **'project success (use case development)'** -> **bắt cụm 'Clear and detailed specifications all stakeholders understand' (A)**.
+
+--- Preview Slide 202 (ratio 47.4%) ---
+**Đáp án: C**
+**Giải thích:** **Cold backup (dự phòng nguội)** là chiến lược chuyển đổi (cutover) mà máy dự phòng đã sẵn sàng về mặt phần cứng nhưng chưa cài đặt/đồng bộ dữ liệu nóng, cần cài đặt toàn bộ khi kích hoạt.
+**Mẹo:** **SWE201c (không ưu tiên A)**: Thấy **'ready for a full setup and install'** -> **máy nguội chưa cài sẵn = Cold backup (C)**. Phân biệt Warm = **'running and ready'**.
+
+--- Preview Slide 252 (ratio 43.9%) ---
+**Đáp án: C**
+**Giải thích:** Khi lập kế hoạch triển khai (deployment/cutover), khía cạnh quan trọng cần chuẩn bị là **các bước cài đặt dự kiến** (planned steps for installation) để quá trình chuyển đổi diễn ra an toàn.
+**Mẹo:** Thấy **'planning for deployment'** -> **chọn yếu tố thực thi cụ thể 'planned steps for installation' (C)**.
+Wrote bold_batch_01.json: 270 requests
+Wrote bold_batch_02.json: 253 requests
+Wrote bold_batch_03.json: 258 requests
+Wrote bold_batch_04.json: 236 requests
+Wrote bold_batch_05.json: 232 requests
+Wrote bold_batch_06.json: 230 requests
+Wrote bold_batch_07.json: 243 requests
+Wrote bold_batch_08.json: 236 requests
+Wrote bold_batch_09.json: 230 requests
+Wrote bold_batch_10.json: 239 requests
+=== bold_batch_01.json ===
+Executed 270 raw API requests. Replies: 270
+=== bold_batch_02.json ===
+Executed 253 raw API requests. Replies: 253
+=== bold_batch_03.json ===
+Executed 258 raw API requests. Replies: 258
+=== bold_batch_04.json ===
+Executed 236 raw API requests. Replies: 236
+=== bold_batch_05.json ===
+Executed 232 raw API requests. Replies: 232
+=== bold_batch_06.json ===
+Executed 230 raw API requests. Replies: 230
+=== bold_batch_07.json ===
+Executed 243 raw API requests. Replies: 243
+=== bold_batch_08.json ===
+Executed 236 raw API requests. Replies: 236
+=== bold_batch_09.json ===
+Executed 230 raw API requests. Replies: 230
+=== bold_batch_10.json ===
+Executed 239 raw API requests. Replies: 239

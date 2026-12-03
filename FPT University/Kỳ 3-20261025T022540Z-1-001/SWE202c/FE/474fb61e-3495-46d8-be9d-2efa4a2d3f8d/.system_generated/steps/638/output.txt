@@ -1,0 +1,89 @@
+Created At: 2026-12-04T00:38:07+07:00
+Completed At: 2026-12-04T00:38:16+07:00
+Command exited with code 0.
+
+Command output:
+[
+  {
+    "endIndex": 16,
+    "paragraphMarker": {
+      "style": {
+        "alignment": "START",
+        "direction": "LEFT_TO_RIGHT",
+        "indentFirstLine": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "unit": "PT"
+        },
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spacingMode": "NEVER_COLLAPSE"
+      }
+    }
+  },
+  {
+    "endIndex": 16,
+    "textRun": {
+      "content": "Đáp án: A, C, D\n",
+      "style": {}
+    }
+  },
+  {
+    "endIndex": 251,
+    "paragraphMarker": {
+      "style": {
+        "alignment": "START",
+        "direction": "LEFT_TO_RIGHT",
+        "indentFirstLine": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "unit": "PT"
+        },
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spacingMode": "NEVER_COLLAPSE"
+      }
+    },
+    "startIndex": 16
+  },
+  {
+    "endIndex": 251,
+    "startIndex": 16,
+    "textRun": {
+      "content": "Giải thích: Khi quản lý thuộc tính trong class diagram, cần chọn thuộc tính phù hợp với mục đích của lớp, có kiểu dữ liệu thích hợp và nhất quán với mô hình miền. Thứ tự chữ cái và độ dài tên thuộc tính không phải tiêu chí quan trọng.\n",
+      "style": {}
+    }
+  },
+  {
+    "endIndex": 408,
+    "paragraphMarker": {
+      "style": {
+        "alignment": "START",
+        "direction": "LEFT_TO_RIGHT",
+        "indentFirstLine": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "unit": "PT"
+        },
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spacingMode": "NEVER_COLLAPSE"
+      }
+    },
+    "startIndex": 251
+  },
+  {
+    "endIndex": 408,
+    "startIndex": 251,
+    "textRun": {
+      "content": "Mẹo: Thấy 'managing attributes' -> chọn 3 ý kỹ thuật (mục đích lớp, kiểu dữ liệu, nhất quán domain); loại 2 mẹo hình thức vô nghĩa (thứ tự A-Z, độ dài tên).\n",
+      "style": {}
+    }
+  }
+]

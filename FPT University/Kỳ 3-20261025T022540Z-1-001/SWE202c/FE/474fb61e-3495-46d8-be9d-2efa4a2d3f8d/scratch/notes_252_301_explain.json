@@ -1,0 +1,252 @@
+[
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_5",
+    "text": "Đáp án: C\nGiải thích: Khi lập kế hoạch triển khai (deployment/cutover), khía cạnh quan trọng cần chuẩn bị là các bước cài đặt dự kiến (planned steps for installation) để quá trình chuyển đổi diễn ra an toàn."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_12",
+    "text": "Đáp án: D\nGiải thích: Khi nhóm XP gặp một user story chưa đủ thông tin kỹ thuật để ước lượng, nhóm tạo một Spike story (nhiệm vụ nghiên cứu ngắn có giới hạn thời gian) để tìm hiểu rõ hơn."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_18",
+    "text": "Đáp án: A\nGiải thích: Khác biệt chính: Throw-away prototyping bắt đầu từ các yêu cầu chưa hiểu rõ để khám phá và bỏ bản mẫu đi sau đó; Exploratory development bắt đầu khi yêu cầu đã hiểu rõ và phát triển dần thành sản phẩm thật."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_24",
+    "text": "Đáp án: A\nGiải thích: Hoạt động chính trong Sprint Planning là xác định năng lực làm việc của nhóm (Capacity determination) để chọn lượng công việc phù hợp cho Sprint."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_30",
+    "text": "Đáp án: C\nGiải thích: Bước đầu tiên trong mỗi vòng xoắn của mô hình Spiral là xác định mục tiêu, các phương án thay thế và ràng buộc (Determine objectives)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_36",
+    "text": "Đáp án: A\nGiải thích: Lỗi tiềm ẩn sẽ không bị phát hiện trong kiểm thử/vận hành nếu thành phần (component) chứa lỗi đó chưa bao giờ được thực thi/sử dụng."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_42",
+    "text": "Đáp án: D\nGiải thích: Để bàn giao nhanh mà không đánh đổi chất lượng, nguyên lý Lean/Kanban khuyến nghị giảm số lượng công việc đang làm dở dang (Minimize WIP - work in-process) để tăng tốc độ hoàn thành."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_48",
+    "text": "Đáp án: A, C, D\nGiải thích: Phân tích tĩnh mã nguồn (Static analysis) phát hiện tốt các lỗi cấu trúc như biến không dùng (unused variables), mã trùng lặp (duplicated code) và rò rỉ bộ nhớ (memory leaks)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_54",
+    "text": "Đáp án: B\nGiải thích: Cải tiến chính của V-Model so với Waterfall là nhấn mạnh việc lập kế hoạch và chuẩn bị kiểm thử song song với các pha phát triển tương ứng ngay từ đầu."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_60",
+    "text": "Đáp án: C\nGiải thích: Khái niệm MVP (Minimum Viable Product - sản phẩm khả dụng tối thiểu) gắn liền với phương pháp Lean Startup để thử nghiệm ý tưởng với chi phí thấp nhất."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_66",
+    "text": "Đáp án: B\nGiải thích: Mục đích chính của Burndown chart là trực quan hóa khối lượng công việc còn lại theo thời gian trong một Sprint để nhóm theo dõi tiến độ."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_72",
+    "text": "Đáp án: D\nGiải thích: Trong mô hình chữ V (V-model), nhánh bên trái là đặc tả/thiết kế, còn nhánh bên phải tập trung vào các cấp độ kiểm thử và xác thực hệ thống (test & validation)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_78",
+    "text": "Đáp án: C\nGiải thích: Product Backlog chứa toàn bộ danh sách yêu cầu của sản phẩm, còn Sprint Backlog là tập con được chọn từ Product Backlog để thực hiện trong một Sprint cụ thể."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_84",
+    "text": "Đáp án: A\nGiải thích: Kỹ thuật ước lượng mà mỗi thành viên tự ước lượng kín rồi mở thẻ cùng lúc và thảo luận để đạt đồng thuận là Planning Poker."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_90",
+    "text": "Đáp án: A, B, C\nGiải thích: Thực hành 'Whole Team' trong XP nhấn mạnh: cả nhóm cùng làm việc vì cam kết chung, hội tụ đủ mọi kỹ năng cần thiết trong nhóm và làm việc nhiệt huyết, gắn kết."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_96",
+    "text": "Đáp án: B\nGiải thích: Giá trị Agile 'Working software over comprehensive documentation' không có nghĩa là bỏ tài liệu, mà là chỉ tạo tài liệu khi nó thực sự mang lại giá trị."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_102",
+    "text": "Đáp án: B\nGiải thích: Theo đáp án chuẩn của học phần SWE201c (SU26-FE), pha Elaboration của Unified Process chú trọng thu thập/hoàn thiện yêu cầu chi tiết (Requirements Gathering) cùng với ổn định kiến trúc."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_108",
+    "text": "Đáp án: B\nGiải thích: 'Hệ thống phải phản hồi trong vòng 2 giây' là ví dụ kinh điển của yêu cầu phi chức năng (NFR về hiệu năng); các câu A, C, D mô tả chức năng nghiệp vụ."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_114",
+    "text": "Đáp án: A\nGiải thích: 'Phần mềm được người dùng đón nhận và sử dụng tốt' phản ánh Validation (xây đúng sản phẩm khách hàng cần), khác với Verification (kiểm tra đúng đặc tả kỹ thuật)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_120",
+    "text": "Đáp án: A\nGiải thích: Agile ưu tiên ước lượng tương đối (Relative sizing như Story Points) thay vì ước lượng tuyệt đối theo giờ vì con người so sánh độ lớn tương đối giữa các task chính xác hơn."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_126",
+    "text": "Đáp án: A\nGiải thích: Cohesion mô tả mức độ các thành phần bên trong một module gắn kết và phối hợp ăn khớp với nhau như thế nào."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_132",
+    "text": "Đáp án: A\nGiải thích: Mục đích của mô hình WRSPM là đảm bảo bản đặc tả (Specifications) đáp ứng đúng các yêu cầu (Requirements) trong ngữ cảnh thế giới thực (World)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_138",
+    "text": "Đáp án: C\nGiải thích: Hai loại gắn kết mạnh (Strong cohesion) trong thiết kế phần mềm là Object cohesion và Functional cohesion."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_144",
+    "text": "Đáp án: B\nGiải thích: Innovation accounting (kế toán đổi mới) là khái niệm trong Lean Startup dùng để đo lường tiến độ thông qua các cột mốc học hỏi đã kiểm chứng (validated learning) thay vì doanh thu ảo."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_150",
+    "text": "Đáp án: B\nGiải thích: Warm standby (dự phòng ấm) là chiến lược cutover mà máy dự phòng đã chạy sẵn, đồng bộ định kỳ và sẵn sàng cài đặt/chuyển tiếp nhanh khi cần."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_156",
+    "text": "Đáp án: C\nGiải thích: Hệ thống ngân hàng trực tuyến (nhiều máy khách truy cập qua web/app tới máy chủ trung tâm xử lý giao dịch) được mô hình hóa tốt nhất bằng mô hình Client-Server."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_162",
+    "text": "Đáp án: D\nGiải thích: Một Design Pattern chuẩn (theo GoF) mô tả đầy đủ các yếu tố như Tên mẫu (Pattern name), Bài toán (Problem), Giải pháp (Solution) và Hệ quả (Consequences) -> chọn All of the others."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_168",
+    "text": "Đáp án: B\nGiải thích: WRSPM là viết tắt của 5 yếu tố: World (thế giới thực), Requirement (yêu cầu), Specification (đặc tả), Program (chương trình) và Machine (máy thực thi)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_174",
+    "text": "Đáp án: A\nGiải thích: Giai đoạn 'Define' trong Design Thinking tập trung tổng hợp thông tin sau bước Empathize để phát biểu rõ ràng vấn đề cốt lõi cần giải quyết (Articulating the problem)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_180",
+    "text": "Đáp án: D\nGiải thích: 'Không phù hợp cho các dự án lớn' KHÔNG phải hạn chế của Waterfall (thực tế Waterfall lại hay được dùng cho dự án lớn, yêu cầu ổn định; hạn chế của nó là thiếu linh hoạt với thay đổi)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_186",
+    "text": "Đáp án: B\nGiải thích: Giảm thiểu tác dụng phụ (side effects) trong phương thức giúp hành vi hàm dễ dự đoán, giảm gánh nặng nhận thức (cognitive load) cho lập trình viên và hạn chế lỗi phát sinh ngoài ý muốn."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_192",
+    "text": "Đáp án: C\nGiải thích: Thách thức lớn khi áp dụng Agile so với mô hình dự đoán (Waterfall) là đòi hỏi sự phối hợp và tham gia liên tục từ phía các bên liên quan (stakeholder collaboration)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_198",
+    "text": "Đáp án: B\nGiải thích: Chu trình lặp trong Lean Startup diễn ra theo thứ tự Build -> Measure -> Learn, nên bước đầu tiên là Build (xây dựng MVP/thử nghiệm)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_204",
+    "text": "Đáp án: B\nGiải thích: Theo ngữ cảnh câu hỏi SWE201c (SU26-FE), Reliability (độ tin cậy) là thuộc tính trọng tâm định nghĩa chất lượng phần mềm trong các lựa chọn đưa ra."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_210",
+    "text": "Đáp án: C\nGiải thích: Ba mức độ liên kết lỏng (Loose coupling) gồm: Data coupling (truyền dữ liệu đơn giản), Message coupling (truyền thông điệp) và No coupling (không phụ thuộc trực tiếp)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_216",
+    "text": "Đáp án: A\nGiải thích: Trong Agile, chất lượng phần mềm cao được đảm bảo nhờ bộ ba thực hành kỹ thuật: Code reviews, Tích hợp liên tục (CI) và Kiểm thử tự động (Automated Testing)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_222",
+    "text": "Đáp án: C\nGiải thích: Hàm gom nhóm chỉ vì chạy cùng thời điểm ('Functionality which occurs around the same time' -> Temporal cohesion) thường kém gắn kết logic và ít được mong muốn hơn Object/Functional cohesion."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_228",
+    "text": "Đáp án: A\nGiải thích: Pair Programming (Lập trình cặp) là thực hành đặc trưng của XP trong đó hai lập trình viên cùng viết code chung trên một máy (một người gõ - driver, một người rà soát - navigator)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_234",
+    "text": "Đáp án: A\nGiải thích: Phát biểu A sai: Trong Observer Pattern, Subject hoàn toàn có thể truyền tham chiếu của chính nó (this/self) cho Observer khi gọi update (mô hình Pull) mà không phải cấm kỵ."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_240",
+    "text": "Đáp án: A, B, C\nGiải thích: Các bước chính trong mỗi chu kỳ Spiral Model gồm: xác định mục tiêu/phương án (Define objectives/alternatives), đánh giá phương án & rủi ro (Evaluate risks) và phát triển/kiểm thử nguyên mẫu (Develop & test prototype)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_246",
+    "text": "Đáp án: B\nGiải thích: Nguyên lý Agile 'bàn giao phần mềm chạy được thường xuyên' nhấn mạnh phát hành thường xuyên ra môi trường phù hợp để lấy phản hồi từ người dùng/khách hàng."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_252",
+    "text": "Đáp án: C\nGiải thích: Waterfall, V-model và Sashimi đều là mô hình tuần tự dựa trên yêu cầu rõ từ đầu nên KHÔNG phù hợp cho startup triển khai ý tưởng hoàn toàn mới ra thị trường (nơi yêu cầu thay đổi liên tục)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_258",
+    "text": "Đáp án: A\nGiải thích: Ưu điểm hiệu quả của mô hình Waterfall là tài liệu hóa đầy đủ ở mỗi giai đoạn, giúp kiểm soát bàn giao rõ ràng."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_264",
+    "text": "Đáp án: A\nGiải thích: 'Người dùng phải đăng nhập được bằng tên đăng nhập và mật khẩu' mô tả một chức năng cụ thể của hệ thống (Functional requirement)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_270",
+    "text": "Đáp án: C\nGiải thích: Lợi ích cốt lõi của Agile là khả năng quản lý và thích ứng linh hoạt khi mức độ ưu tiên của khách hàng thay đổi giữa chừng."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_276",
+    "text": "Đáp án: B\nGiải thích: Trì hoãn kiểm soát chất lượng (QA/testing) tới giai đoạn cuối làm lỗi tích tụ lâu ngày, dẫn đến chi phí làm lại (rework) và nợ kỹ thuật (technical debt) tăng vọt."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_282",
+    "text": "Đáp án: A\nGiải thích: Nguyên lý 'Phần mềm chạy được là thước đo chính của tiến độ' thể hiện ở việc đã bàn giao được 5/10 tính năng chạy thực tế thay vì chỉ tính % tài liệu hay kế hoạch."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_288",
+    "text": "Đáp án: B\nGiải thích: Mức độ mà các phần tử bên trong một module thuộc về nhau (phục vụ chung mục tiêu) được gọi là Cohesion (tính gắn kết)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_294",
+    "text": "Đáp án: B\nGiải thích: Cách tiếp cận của Scrum với tài liệu là chỉ viết những tài liệu thật sự cần thiết để hỗ trợ phát triển và sử dụng sản phẩm, tránh viết tài liệu hình thức dư thừa."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_25_300",
+    "text": "Đáp án: A\nGiải thích: Đáp án chính xác nhất: Cohesion mô tả mức độ gắn kết và ăn khớp giữa các thành phần bên trong một module."
+  }
+]

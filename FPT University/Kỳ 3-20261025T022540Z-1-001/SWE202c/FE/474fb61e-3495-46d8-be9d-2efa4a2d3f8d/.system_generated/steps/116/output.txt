@@ -1,0 +1,17 @@
+Created At: 2026-12-03T18:30:10+07:00
+Completed At: 2026-12-03T18:30:12+07:00
+Command exited with code 0.
+
+Command output:
+Execute raw Slides API BatchUpdatePresentationRequest
+
+Usage:
+  gslides mutate raw-batch [presentationID] [flags]
+
+Flags:
+  -f, --file string   JSON file with raw Slides API requests
+  -h, --help          help for raw-batch
+
+Global Flags:
+      --json                 JSON output
+      --legacy-mode string   Legacy commands mode (allowed|deprecated|banned) (default "allowed")

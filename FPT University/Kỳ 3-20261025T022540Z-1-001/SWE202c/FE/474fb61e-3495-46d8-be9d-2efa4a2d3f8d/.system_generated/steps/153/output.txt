@@ -1,0 +1,47 @@
+Created At: 2026-12-03T18:47:43+07:00
+Completed At: 2026-12-03T18:47:48+07:00
+Command exited with code 0.
+
+Command output:
+[
+  {
+    "description": "C\u00e2u h\u1ecfi 5",
+    "image": {
+      "contentUrl": "https://docs.google.com/slides-images-rt/ABKZSd1yNYr-Wx2jVufDK7NRjUz7EW65KnV29A-c0GtEuH7Ch9lxQdkr92AzPd3qtYeTVdBD5Z04xKCn1o72ZmLNDZXs_cnUnsbDP_wNSS_kRWA9iamDNV2uJHOfzgm34pP-zhgKv8wFqzsECFBNi4hVBJx0BGMyCFO8VZMHh-NId_tuLiSa=s2048?key=FSXyGx_vx3HY5AfqOiEaXg",
+      "imageProperties": {
+        "outline": {
+          "dashStyle": "SOLID",
+          "outlineFill": {
+            "solidFill": {
+              "alpha": 1,
+              "color": {
+                "rgbColor": {}
+              }
+            }
+          },
+          "propertyState": "NOT_RENDERED",
+          "weight": {
+            "magnitude": 9525,
+            "unit": "EMU"
+          }
+        },
+        "shadow": {
+          "alignment": "BOTTOM_LEFT",
+          "alpha": 1,
+          "blurRadius": {
+            "unit": "EMU"
+          },
+          "color": {
+            "rgbColor": {}
+          },
+          "propertyState": "NOT_RENDERED",
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "unit": "EMU"
+          },
+          "type": "OUTER"
+        }
+      }
+    },
+    "objectId": "h6d415a6ccaf922bf_8_34",

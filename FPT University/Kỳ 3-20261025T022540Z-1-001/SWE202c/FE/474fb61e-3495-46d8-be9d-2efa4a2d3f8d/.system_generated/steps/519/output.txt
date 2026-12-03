@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+================ 1X4APGHFms-FwKlRCOpCljRNh0ftCynqHqG1q5_UTqA8 ================
+0 | t.0 | Tổng quan & Mục lục | Words:      362 | H1=SWE202c – Tổng hợp lý thuyết & Mẹo (200 câu | Slide 1–201)
+1 | t.br99dz8y5wi2 | 1. Kỹ thuật phần mềm & SDLC | Words:      454 | H1=1. Kỹ thuật phần mềm, SDLC & Mô hình phát triển
+2 | t.dn24zbenkf08 | 2. Quản lý dự án & Rủi ro | Words:      375 | H1=2. Quản lý dự án, Phạm vi, Ước lượng, Rủi ro & Thay đổi
+3 | t.ckyemigxji2 | 3. Yêu cầu phần mềm | Words:      420 | H1=3. Phân tích, Mô hình hóa & Xác thực yêu cầu
+4 | t.a6yjf67mbeur | 4. Use case & Sơ đồ UML | Words:      487 | H1=4. Use case & Các loại sơ đồ UML
+5 | t.5quq27h727mt | 5. Nguyên lý OO & Design Pattern | Words:      351 | H1=5. Nguyên lý thiết kế OO, Control/God Class & Design Patterns
+6 | t.d2ba4tt7eeot | 6. Kiểm thử phần mềm | Words:      347 | H1=6. Kiểm thử phần mềm & Gỡ lỗi (Testing & Debugging)
+7 | t.p1a1c6l6kpkg | 7. Chất lượng mã, Review & QA | Words:      255 | H1=7. Chất lượng mã nguồn, Code Review, QA & Metrics
+8 | t.nid8d1rf5693 | 8. Cấu hình, Version control & CI | Words:      187 | H1=8. Quản lý cấu hình, Version control & CI
+9 | t.bi3gelhpdkqv | 9. Dữ liệu, Movie Shop & Chatbot | Words:      370 | H1=9. Dữ liệu, Phân tích nghiệp vụ (Movie Shop) & Chatbot
+10 | t.oy62w2cluf0z | 10. GenAI, Q Dev & Đạo đức AI | Words:      340 | H1=10. Generative AI, Amazon Q Developer, Neural Network & Đạo đức AI
+11 | t.t29rf2fhuk21 | 11. Mẹo nhận biết đáp án (200 câu) | Words:      530 | H1=11. Mẹo nhận biết đáp án nhanh (200 câu SWE202c)
+12 | t.tecu7aim9xwm | 12. Bảng tra nhanh (200 câu) | Words:      1806 | H1=12. Bảng tra nhanh 200 câu SWE202c
+================ 1VfUfyLWVYE5_Qf69GAxc3tJO-loqXehFkXAD_rQgKWE ================
+0 | t.0 | Tổng quan & Mục lục | Words:      269 | H1=SWE201c – Tổng hợp lý thuyết & Mẹo (100 câu | Slide 202–301)
+1 | t.6ek30kwwa1j1 | 1. Mô hình phát triển | Words:      486 | H1=1. Mô hình phát triển truyền thống & Lặp
+2 | t.lj6gextq023 | 2. Agile, Scrum, XP & Lean | Words:      705 | H1=2. Agile, Scrum, XP, Lean, Lean Startup & Kanban
+3 | t.1py63q4vcmpz | 3. Yêu cầu, WRSPM & User Story | Words:      329 | H1=3. Yêu cầu phần mềm, WRSPM, User Story (3C) & Design Thinking
+4 | t.blclnjm4euoz | 4. Kiến trúc, Cohesion & Coupling | Words:      445 | H1=4. Kiến trúc, Cohesion & Coupling, Information Hiding & Design Patterns
+5 | t.d0lmnujzptr0 | 5. Kiểm thử, Static Analysis & Triển khai | Words:      341 | H1=5. Kiểm thử, Static Analysis, QA & Triển khai (Cutover, Blue-Green)
+6 | t.tgb0237xr3p8 | 6. Mẹo nhận biết đáp án (SWE201c) | Words:      526 | H1=6. Mẹo nhận biết đáp án nhanh (Đặc thù SWE201c)
+7 | t.a7dqxgi1ls4o | 7. Bảng tra nhanh (100 câu) | Words:      981 | H1=7. Bảng tra nhanh 100 câu SWE201c

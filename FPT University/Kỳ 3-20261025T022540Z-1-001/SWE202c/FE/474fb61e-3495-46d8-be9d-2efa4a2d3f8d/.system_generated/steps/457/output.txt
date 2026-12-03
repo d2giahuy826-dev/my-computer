@@ -1,0 +1,15 @@
+Created At: 2026-12-03T20:01:17+07:00
+Completed At: 2026-12-03T20:01:27+07:00
+Command exited with code 0.
+
+Command output:
+Document renamed to "SWE202c & SWE201c – Tổng hợp lý thuyết & Mẹo 300 câu".
+Link: https://docs.google.com/document/d/13tsTFD-JF0MwyiKPP4usHqlmA2vcD0hHDHE8Wt_x2ng/edit
+Tab t.3nz4xd4r3ynk renamed to "8. Cấu hình, CI/CD & Triển khai".
+Tab t.jey7ms2y1zwb renamed to "10. GenAI, Q Dev & Đạo đức AI".
+Tab t.59sq99kkbgu2 renamed to "12. Bảng tra nhanh (1–150)".
+{
+  "index": 13,
+  "tabId": "t.29qi47qbmu97",
+  "title": "13. Bảng tra nhanh (151–300)"
+}

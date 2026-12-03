@@ -1,0 +1,126 @@
+=== Syncing t.0 (tab_00.md) ===
+ERROR: logging before google.Init: I1203 19:31:27.372070       1 sync.go:2080] Generated requests for Paragraph block 
+at index 42
+ERROR: logging before google.Init: W1203 19:31:28.750647       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 910 must be less than the end index of 
+the referenced segment, 893., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 910 must be less than the end index of the referenced segment, 893., 
+badRequest
+=== Syncing t.91i9nb6gge8g (tab_01.md) ===
+ERROR: logging before google.Init: I1203 19:31:33.538148       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:31:34.977281       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 227 must be less than the end index of 
+the referenced segment, 224., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 227 must be less than the end index of the referenced segment, 224., 
+badRequest
+=== Syncing t.8risxjdhwm7p (tab_02.md) ===
+ERROR: logging before google.Init: I1203 19:31:39.979085       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:31:41.351551       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 239 must be less than the end index of 
+the referenced segment, 236., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 239 must be less than the end index of the referenced segment, 236., 
+badRequest
+=== Syncing t.923j77316k66 (tab_03.md) ===
+ERROR: logging before google.Init: I1203 19:31:45.560859       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:31:46.916819       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 403 must be less than the end index of 
+the referenced segment, 399., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 403 must be less than the end index of the referenced segment, 399., 
+badRequest
+=== Syncing t.rmsofz3zo3po (tab_04.md) ===
+ERROR: logging before google.Init: I1203 19:31:51.413653       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:31:52.793321       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 197 must be less than the end index of 
+the referenced segment, 195., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 197 must be less than the end index of the referenced segment, 195., 
+badRequest
+=== Syncing t.i2cg6t8p9e8l (tab_05.md) ===
+ERROR: logging before google.Init: I1203 19:31:57.162957       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:31:58.536634       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 369 must be less than the end index of 
+the referenced segment, 367., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 369 must be less than the end index of the referenced segment, 367., 
+badRequest
+=== Syncing t.j8gns9py9xlv (tab_06.md) ===
+ERROR: logging before google.Init: I1203 19:32:03.336869       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:32:04.973670       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 249 must be less than the end index of 
+the referenced segment, 247., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 249 must be less than the end index of the referenced segment, 247., 
+badRequest
+=== Syncing t.ah0mrnqg8hz1 (tab_07.md) ===
+ERROR: logging before google.Init: I1203 19:32:09.270379       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:32:10.624234       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 657 must be less than the end index of 
+the referenced segment, 652., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 657 must be less than the end index of the referenced segment, 652., 
+badRequest
+=== Syncing t.62h3qiv3epht (tab_08.md) ===
+ERROR: logging before google.Init: I1203 19:32:14.867219       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:32:16.230087       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 925 must be less than the end index of 
+the referenced segment, 915., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 925 must be less than the end index of the referenced segment, 915., 
+badRequest
+=== Syncing t.oja5oggkfrds (tab_09.md) ===
+ERROR: logging before google.Init: I1203 19:32:20.599922       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:32:21.980697       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 225 must be less than the end index of 
+the referenced segment, 223., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 225 must be less than the end index of the referenced segment, 223., 
+badRequest
+=== Syncing t.wqc499egt9w4 (tab_10.md) ===
+ERROR: logging before google.Init: I1203 19:32:26.177356       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:32:27.497327       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 811 must be less than the end index of 
+the referenced segment, 799., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 811 must be less than the end index of the referenced segment, 799., 
+badRequest
+=== Syncing t.7pu98nb74yss (tab_11.md) ===
+ERROR: logging before google.Init: I1203 19:32:31.671360       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:32:33.023575       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 442 must be less than the end index of 
+the referenced segment, 438., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 442 must be less than the end index of the referenced segment, 438., 
+badRequest
+=== Syncing t.zzim2k5imo5 (tab_12.md) ===
+ERROR: logging before google.Init: I1203 19:32:37.451300       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:32:38.805065       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 439 must be less than the end index of 
+the referenced segment, 432., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 439 must be less than the end index of the referenced segment, 432., 
+badRequest
+=== Syncing t.s1k9yk23hmcn (tab_13.md) ===
+ERROR: logging before google.Init: I1203 19:32:42.988751       1 sync.go:2080] Generated requests for Heading block at 
+index 1
+ERROR: logging before google.Init: W1203 19:32:44.330748       1 sync.go:445] executeOps failed: executing batched 
+ops: googleapi: Error 400: Invalid requests[1].deleteParagraphBullets: Index 1017 must be less than the end index of 
+the referenced segment, 1001., badRequest
+sync failed after 3 attempts: executing ops: executing batched ops: googleapi: Error 400: Invalid 
+requests[1].deleteParagraphBullets: Index 1017 must be less than the end index of the referenced segment, 1001., 
+badRequest

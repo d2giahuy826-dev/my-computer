@@ -1,0 +1,12 @@
+Created At: 2026-12-03T17:37:54+07:00
+Completed At: 2026-12-03T17:37:58+07:00
+Command exited with code 0.
+
+Command output:
+Đáp án: A, C, D
+Giải thích: Khi quản lý thuộc tính trong class diagram, cần chọn thuộc tính phù hợp với mục đích của lớp, có kiểu dữ liệu thích hợp và nhất quán với mô hình miền. Thứ tự chữ cái và độ dài tên thuộc tính không phải tiêu chí quan trọng.
+
+---
+Đáp án: A, B, E
+Giải thích: Các chiến lược của lập trình phòng thủ: kiểm tra dữ liệu đầu vào (input validation), xử lý lỗi (error handling) và dùng assertion. Làm rối code và tối ưu thời gian chạy không phải chiến lược phòng thủ.
+

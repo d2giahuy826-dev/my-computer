@@ -1,0 +1,42 @@
+Created At: 2026-12-04T00:40:21+07:00
+Completed At: 2026-12-04T00:40:25+07:00
+Command exited with code 0.
+
+Command output:
+Total slides: 301
+Slides 2-301 with mixed bold/regular contrast: 300/300 OK
+
+=== Live Slide 2 ===
+[Đáp án: A, C, D
+][Giải thích:] Khi quản lý thuộc tính trong class diagram, cần chọn thuộc tính [phù hợp với mục đích của lớp], có [kiểu dữ liệu thích hợp] và [nhất quán với mô hình miền]. Thứ tự chữ cái và độ dài tên thuộc tính không phải tiêu chí quan trọng.
+[Mẹo:] Thấy ['managing attributes'] -> [chọn 3 ý kỹ thuật (mục đích lớp, kiểu dữ liệu, nhất quán domain)]; loại 2 mẹo hình thức vô nghĩa (thứ tự A-Z, độ dài tên).
+
+=== Live Slide 52 ===
+[Đáp án: A
+][Giải thích:] Hoạt động cốt lõi khi phân tích yêu cầu là [trao đổi trực tiếp với người dùng cuối] để thu thập yêu cầu chi tiết. Code ngay, chỉ nhìn đặc tả kỹ thuật hay bỏ qua tài liệu đều dễ làm sai lệch nhu cầu thực.
+[Mẹo:] Thấy ['essential activity during requirements analysis'] -> [ưu tiên 'Engaging with end users']; loại code ngay hay bỏ tài liệu.
+
+=== Live Slide 102 ===
+[Đáp án: A
+][Giải thích:] Xác định các thành phần chính của kế hoạch dự án (lịch trình, ngân sách, nhân lực, rủi ro) nhằm tạo [khung làm việc có cấu trúc] cho việc [lập lịch và phân bổ nguồn lực] hợp lý.
+[Mẹo:] Thấy ['key components of a software project plan'] -> [bắt cụm 'structured framework for scheduling & resource allocation' (A)]; trùng ý SU26-RE Q11.
+
+=== Live Slide 152 ===
+[Đáp án: A
+][Giải thích:] Yếu tố then chốt để thành công khi phát triển theo [Use Case] là có [bản đặc tả rõ ràng, chi tiết] để tất cả các bên liên quan (dev, tester, khách hàng) hiểu thống nhất.
+[Mẹo:] Thấy ['project success (use case development)'] -> [bắt cụm 'Clear and detailed specifications all stakeholders understand' (A)].
+
+=== Live Slide 202 ===
+[Đáp án: C
+][Giải thích:] [Cold backup (dự phòng nguội)] là chiến lược chuyển đổi (cutover) mà máy dự phòng đã sẵn sàng về mặt phần cứng nhưng chưa cài đặt/đồng bộ dữ liệu nóng, cần cài đặt toàn bộ khi kích hoạt.
+[Mẹo:] [SWE201c (không ưu tiên A)]: Thấy ['ready for a full setup and install'] -> [máy nguội chưa cài sẵn = Cold backup (C)]. Phân biệt Warm = ['running and ready'].
+
+=== Live Slide 252 ===
+[Đáp án: C
+][Giải thích:] Khi lập kế hoạch triển khai (deployment/cutover), khía cạnh quan trọng cần chuẩn bị là [các bước cài đặt dự kiến] (planned steps for installation) để quá trình chuyển đổi diễn ra an toàn.
+[Mẹo:] Thấy ['planning for deployment'] -> [chọn yếu tố thực thi cụ thể 'planned steps for installation' (C)].
+
+=== Live Slide 301 ===
+[Đáp án: A
+][Giải thích:] Đáp án chính xác nhất: [Cohesion] mô tả mức độ [gắn kết và ăn khớp] giữa các thành phần bên trong một module.
+[Mẹo:] Thấy ['Cohesion describes...'] -> [trùng Q21: 'How well everything within a module fits together' (A)].

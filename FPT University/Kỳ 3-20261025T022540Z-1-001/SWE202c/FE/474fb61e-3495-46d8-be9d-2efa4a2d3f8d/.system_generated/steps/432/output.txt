@@ -1,0 +1,31 @@
+Created At: 2026-12-03T19:57:43+07:00
+Completed At: 2026-12-03T19:57:51+07:00
+Command exited with code 0.
+
+Command output:
+Total slides: 301
+149 h6d415a6ccaf922bf_15_264 047.png notes= Đáp án: A | Nội dung: Objectives aimed at enh
+150 h6d415a6ccaf922bf_15_268 048.png notes= Đáp án: A | Nội dung: Alignment with real-wor
+151 h6d415a6ccaf922bf_15_272 049.png notes= Đáp án: A | Nội dung: Provide quantitative da
+152 h6d415a6ccaf922bf_18_0 000.png notes= Đáp án: A | Nội dung: Clear and detailed spec
+153 h6d415a6ccaf922bf_18_5 001.png notes= Đáp án: A | Nội dung: Conducting a thorough r
+154 h6d415a6ccaf922bf_18_9 002.png notes= Đáp án: A, B, D | Nội dung: Bias in algorithm
+155 h6d415a6ccaf922bf_18_13 003.png notes= Đáp án: A | Nội dung: Breaking systems into s
+199 h6d415a6ccaf922bf_18_189 047.png notes= Đáp án: A | Nội dung: Framework for managing 
+200 h6d415a6ccaf922bf_18_193 048.png notes= Đáp án: A | Nội dung: Process inputs and pass
+201 h6d415a6ccaf922bf_18_197 049.png notes= Đáp án: A, B, D | Nội dung: Stakeholder needs
+202 h6d415a6ccaf922bf_21_5 Câu hỏi 1 notes= Đáp án: C
+203 h6d415a6ccaf922bf_21_12 Câu hỏi 2 notes= Đáp án: A
+204 h6d415a6ccaf922bf_21_18 Câu hỏi 3 notes= Đáp án: C
+205 h6d415a6ccaf922bf_21_24 Câu hỏi 4 notes= Đáp án: A
+249 h6d415a6ccaf922bf_21_288 Câu hỏi 48 notes= Đáp án: C
+250 h6d415a6ccaf922bf_21_294 Câu hỏi 49 notes= Đáp án: C
+251 h6d415a6ccaf922bf_21_300 Câu hỏi 50 notes= Đáp án: C
+252 h6d415a6ccaf922bf_25_5 Câu hỏi 1 notes= Đáp án: C | Nội dung: The planned steps for i
+253 h6d415a6ccaf922bf_25_12 Câu hỏi 2 notes= Đáp án: D | Nội dung: Create a spike story to
+254 h6d415a6ccaf922bf_25_18 Câu hỏi 3 notes= Đáp án: A | Nội dung: Throw-away starts with 
+255 h6d415a6ccaf922bf_25_24 Câu hỏi 4 notes= Đáp án: A | Nội dung: Capacity determination
+299 h6d415a6ccaf922bf_25_288 Câu hỏi 48 notes= Đáp án: B | Nội dung: Cohesion
+300 h6d415a6ccaf922bf_25_294 Câu hỏi 49 notes= Đáp án: B | Nội dung: Do the necessary docume
+301 h6d415a6ccaf922bf_25_300 Câu hỏi 50 notes= Đáp án: A | Nội dung: How well everything wit
+Exported thumbnail (126912 bytes) to C:\Users\d2gia\.gemini\antigravity\brain\474fb61e-3495-46d8-be9d-2efa4a2d3f8d\scratch\s201_q50.png

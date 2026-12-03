@@ -1,0 +1,120 @@
+Created At: 2026-12-03T19:33:13+07:00
+Completed At: 2026-12-03T19:33:17+07:00
+Command exited with code 0.
+
+Command output:
+[gdocs] Warning: failed to fetch comments: googleapi: Error 403: Quota exceeded for quota metric 'Queries' and limit 'Previous quota: Requests per minute' of service 'drive.googleapis.com' for consumer 'project_number:1071006060591'.
+Details:
+[
+  {
+    "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+    "domain": "googleapis.com",
+    "metadata": {
+      "consumer": "projects/1071006060591",
+      "quota_limit": "defaultPerMinutePerProject",
+      "quota_limit_value": "12000",
+      "quota_location": "global",
+      "quota_metric": "drive.googleapis.com/default",
+      "quota_unit": "1/min/{project}",
+      "service": "drive.googleapis.com",
+      "window_start_time": "1796301174"
+    },
+    "reason": "RATE_LIMIT_EXCEEDED"
+  },
+  {
+    "@type": "type.googleapis.com/google.rpc.Help",
+    "links": [
+      {
+        "description": "Request a higher quota limit.",
+        "url": "https://cloud.google.com/docs/quotas/help/request_increase"
+      }
+    ]
+  }
+]
+, rateLimitExceeded
+
+Read a JSON file of operations and execute them all in one BatchUpdate. Supports targeting headings (--after/--before) or arbitrary element indices (--index <N>, e.g. from 'readonly structure') for surgical in-place edits that preserve surrounding content and comments. By default (without --after, --before, or --index), operations append to the end of the document. A 'markdown' op compiles Markdown text at its 'start' index, and an 'insert-image' or 'insert-image-from-file' op inserts its image at its 'start' index, so one file can carry several Markdown edits and images; order index-addressed ops from the highest index to the lowest, because each op sees the document as changed by the ops before it.
+
+Usage:
+  gdocs mutate batch [docID] [flags]
+
+Aliases:
+  batch, patch
+
+Examples:
+  # Insert or replace content between headings:
+  gdocs mutate batch DOC_ID -f ops.json --after "## Status" --before "## Next"
+
+  # Insert at a specific character index (from 'readonly structure'):
+  gdocs mutate batch DOC_ID -f ops.json --index 113
+
+  # Example operations in ops.json:
+  # [
+  #   {"op": "heading", "text": "Overview", "level": "2"},
+  #   {"op": "append", "text": "Paragraph text..."},
+  #   {"op": "bullet-list", "items": ["Top level", "\tNested", "\t\tDeeper"]},
+  #   {"op": "insert-table", "table_data": [["Service", "Latency"], ["Auth", "15ms"]], "table_header_bold": true},
+  #   {"op": "style-table", "table_num": 1, "bg_color": "#e6f4ea", "row": 0}
+  # ]
+
+  # Several Markdown edits and an image in one call, ordered bottom-up so
+  # that no edit shifts the indices of the edits after it:
+  # [
+  #   {"op": "delete-range", "start": 1180, "end": 1242},
+  #   {"op": "markdown", "start": 1180, "text": "## Rollout\n\n- Canary: **done**\n"},
+  #   {"op": "markdown", "start": 240, "text": "> [!NOTE] Numbers updated.\n"},
+  #   {"op": "insert-image-from-file", "start": 120, "image_path": "chart.png", "image_width": 320}
+  # ]
+
+Flags:
+      --after string            heading text to insert after (e.g. '## Status')
+      --after-inside            insert inside the heading before its trailing newline, rather than after it (avoids bullet inheritance)
+      --auto-fit-tables         automatically optimize table column widths when tables are inserted (default true)
+      --before string           heading text to insert before (e.g. '## Design')
+  -f, --file string             JSON or Markdown file with batch operations
+  -h, --help                    help for batch
+      --index int               character index to start operations at (e.g. from 'readonly structure'); defaults to end of doc
+      --md string               inline Markdown content to compile into batch operations
+      --md-file string          Markdown file to compile into batch operations
+      --preserve-header-table   preserve formatting of executive header/layout container tables during table autofit (default true)
+      --replace-all             clear entire doc before batch
+      --tab string              tab ID to operate on
+      --text-color string       default hex text color for all inserted operations (e.g. #1a73e8 to highlight patched sections)
+
+Global Flags:
+      --ignore-sharing-checks   Ignore Drive link sharing access checks
+      --json                    output in JSON format
+      --legacy-mode string      Legacy commands mode (allowed|deprecated|banned) (default "deprecated")
+      --project string          GCP project for API quota (env: GDOCS_PROJECT_ID)
+      --project_id string       GCP project ID for API quota attribution
+Upload a markdown file and use Drive's built-in conversion to create a native Google Doc with tables, links, and formatting.
+
+Usage:
+  gdocs mutate import-md [markdown-file] [flags]
+
+Flags:
+      --auto-fit-tables         automatically optimize table column widths to fit content (default true)
+      --chunk-size int          upload chunk size in bytes (0 for default)
+      --direct                  apply preset changes directly (default true)
+      --folder string           parent folder ID in Google Drive
+      --goctl string            path to goctl binary (default "/google/bin/releases/golinks/goctl/goctl.par")
+  -h, --help                    help for import-md
+      --max-image-width float   maximum width in points for imported inline images (default 450)
+      --pageless                create document in pageless mode (default true)
+      --polish-layout           automatically style GitHub/g3doc alerts, callout boxes, and clamp figure widths after import (default true)
+      --preserve-header-table   preserve formatting and column widths of executive header/layout container tables (default true)
+      --preset string           apply a styling preset and convert smart chips (e.g. bluedoc, greendoc)
+      --register-golink         automatically register go-link on go/2 via goctl (when --preset is used) (default true)
+      --render-diagrams         automatically compile and render fenced mermaid, dot, graphviz, and sequence-diagram blocks to PNGs (default true)
+      --render-math             automatically preprocess inline LaTeX math to Unicode and render display equations to high-DPI PNGs (default true)
+      --strict-math             fail if unrendered LaTeX math formulas ($ / $$) are detected in markdown
+      --tab string              target tab ID (requires --update)
+      --title string            document title (default: filename)
+      --update string           update an existing document ID
+
+Global Flags:
+      --ignore-sharing-checks   Ignore Drive link sharing access checks
+      --json                    output in JSON format
+      --legacy-mode string      Legacy commands mode (allowed|deprecated|banned) (default "deprecated")
+      --project string          GCP project for API quota (env: GDOCS_PROJECT_ID)
+      --project_id string       GCP project ID for API quota attribution

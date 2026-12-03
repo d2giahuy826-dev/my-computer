@@ -1,0 +1,7 @@
+Created At: 2026-12-04T01:28:27+07:00
+Completed At: 2026-12-04T01:28:30+07:00
+Command exited with code 0.
+
+Command output:
+PPTX slides: 50 media: 50
+WinRT OCR loaded!

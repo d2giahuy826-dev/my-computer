@@ -1,0 +1,11 @@
+Created At: 2026-12-04T01:30:04+07:00
+Completed At: 2026-12-04T01:30:06+07:00
+Command exited with code 0.
+
+Command output:
+SU26-RE: 0/50 have A./B. prefix | sample 1: ['MULTIPLE CHOICE', 'In class diagrams, which of the following are important when managing attributes?', "Relevance to the class's purpose", 'Alphabetical order of attributes', 'Appropriate data types', 'Consistency with domain model', 'Length of attribute names']
+SU26-FE: 0/50 have A./B. prefix | sample 1: ['MULTIPLE CHOICE', 'During requirements analysis, what is an essential activity to ensure comprehensive understanding of the', 'system requirements?', 'Engaging with end users to gather detailed requirements', 'Immediately starting code development to test assumptions', 'Focusing solely on technical specifications', 'Skipping documentation to save time']
+SP26-RE: 1/50 have A./B. prefix | sample 1: ['MULTIPLE CHOICE', 'What is the primary purpose of defining the key components of a software project plan?', 'To provide a structured framework for scheduling and resource allocation.', 'To eliminate all risks associated with the project', 'To ensure that the project is completed under budget', 'To automate all project tasks and processes _']
+SP26-FE: 0/50 have A./B. prefix | sample 1: ['MULTIPLE CHOICE', 'What is a key requirement for project success in the context of use case development?', 'Clear and detailed specifications that all stakeholders understand.', 'A fast-paced development cycle to outpace competitors', 'A large team to handle diverse project aspects _', 'Frequent changes to adapt to new technologies _']
+SWE201-RE: 9/50 have A./B. prefix | sample 1: ['MULTIPLE CHOICE', 'If you need to have a cutover strategy where the replacement machine is ready for a full setup and install, then', 'you would choose which of the following cutover strategies ?', 'Hot failover', 'Warm standby', 'Cold backup', 'Warm failover']
+SWE201-FE: 6/50 have A./B. prefix | sample 1: ['MULTIPLE CHOICE', 'Which of the following is a critical aspect to consider when planning for deployment?', 'The color scheme of the user interface', 'The marketing strategy for the product', 'The planned steps for installation', 'The number of users expected to use the software']

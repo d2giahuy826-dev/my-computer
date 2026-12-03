@@ -1,0 +1,97 @@
+Created At: 2026-12-04T01:31:39+07:00
+Completed At: 2026-12-04T01:31:42+07:00
+Command exited with code 0.
+
+Command output:
+Warnings: [
+  {
+    "slide": 230,
+    "set": "SWE201c - SU26 - RE",
+    "q": 29,
+    "q_text": "What is the recommended amount of time to spend on the requirements stage?",
+    "opts": [
+      {
+        "key": "A",
+        "text": "3-5%"
+      }
+    ],
+    "ans": [
+      "C"
+    ],
+    "missing_ans": [
+      "C"
+    ],
+    "med_h": 11,
+    "q_x": 42,
+    "raw_lines": [
+      [
+        42,
+        53,
+        11,
+        "What is the recommended amount of time to spend on the requirements stage?"
+      ],
+      [
+        64,
+        119,
+        11,
+        "3-5%"
+      ]
+    ]
+  },
+  {
+    "slide": 275,
+    "set": "SWE201c - SU26 - FE",
+    "q": 24,
+    "q_text": "in Lean Startup is a framework that helps startups measure their progress and make informed decisions based on validated learning rather than traditional accounting metrics. Traditional accounting Innovation accounting Automated accounting Handle accounting",
+    "opts": [],
+    "ans": [
+      "B"
+    ],
+    "missing_ans": [
+      "B"
+    ],
+    "med_h": 11,
+    "q_x": 119,
+    "raw_lines": [
+      [
+        119,
+        53,
+        11,
+        "in Lean Startup is a framework that helps startups measure their progress and make informed"
+      ],
+      [
+        42,
+        69,
+        11,
+        "decisions based on validated learning rather than traditional accounting metrics."
+      ],
+      [
+        64,
+        102,
+        11,
+        "Traditional accounting"
+      ],
+      [
+        65,
+        136,
+        11,
+        "Innovation accounting"
+      ],
+      [
+        65,
+        169,
+        11,
+        "Automated accounting"
+      ],
+      [
+        66,
+        202,
+        11,
+        "Handle accounting"
+      ]
+    ]
+  }
+]
+3-option slides: 8 [(203, 'SWE201c - SU26 - RE', 2, ['Tight common coupling', 'Tight external coupling', 'Tight content coupling']), (223, 'SWE201c - SU26 - RE', 22, ['specifications meet the requirements', 'requirements meet specification', 'None of the others']), (236, 'SWE201c - SU26 - RE', 35, ["Subsystems can independently comprise the business logic by itself while modules can't", 'Subsystems can communicate with other subsystems while modules cannot communicate with other modules', 'All of the answers.']), (243, 'SWE201c - SU26 - RE', 42, ['Loose no coupling', 'Loose data coupling', 'Loose message coupling']), (267, 'SWE201c - SU26 - FE', 16, ["Don't do documentation on agile project", 'Create documentation when it provides value', 'Must write documentation to fulfill company policy']), (273, 'SWE201c - SU26 - FE', 22, ['specifications meet the requirements', 'requirements meet specification', 'None of the others']), (279, 'SWE201c - SU26 - FE', 28, ['Wide, Requirement, Software, Planning and Model.', 'World, Requirement, Specification, Program and Machine.', 'None of the above']), (290, 'SWE201c - SU26 - FE', 39, ["In the Observ'er pattern, one difficulty is that the Subject cannot pass an instance of itself to the Observer being updated, due to circular dependencies", 'Observer is an implementation of the Dependency Inversion principle.', 'Strategy Pattern helps maintain the Open/Closed Principle.'])]
+Short questions: [(279, 'WRSPM stands for')]
+Long opts (>160 chars): [(293, 42, [64, 223, 99, 68])]

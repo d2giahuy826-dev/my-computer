@@ -1,0 +1,76 @@
+Created At: 2026-12-03T17:25:46+07:00
+Completed At: 2026-12-03T17:25:51+07:00
+Command exited with code 0.
+
+Command output:
+Authentication Status: Logged in
+Account:            d2giahuy826@gmail.com
+Token file:         C:\Users\d2gia\.gemini\antigravity\plugin_data\gslides\token.json
+Token expiry:       2026-12-03T11:25:37Z (valid)
+Auto-refresh:       Enabled (refresh token present)
+Scopes:
+  - https://www.googleapis.com/auth/drive
+  - https://www.googleapis.com/auth/presentations
+  - https://www.googleapis.com/auth/cloud-platform
+  - https://www.googleapis.com/auth/userinfo.profile
+  - https://www.googleapis.com/auth/documents
+  - https://www.googleapis.com/auth/aicode
+  - https://www.googleapis.com/auth/cclog
+  - openid
+  - https://www.googleapis.com/auth/userinfo.email
+Title:  Untitled presentation
+ID:     19lETdeIvgUEuTEA-s7WicI_TXWpZ_QbfcxFVaDhrxsE
+Slides: 50
+Size:   9144000x5143500
+#   ID                       Elements  
+--  -----------------------  ----------
+1   h491f32cf1cdaa710_3_5    2 elements
+2   h491f32cf1cdaa710_3_12   2 elements
+3   h491f32cf1cdaa710_3_18   2 elements
+4   h491f32cf1cdaa710_3_24   2 elements
+5   h491f32cf1cdaa710_3_30   2 elements
+6   h491f32cf1cdaa710_3_36   2 elements
+7   h491f32cf1cdaa710_3_42   2 elements
+8   h491f32cf1cdaa710_3_48   2 elements
+9   h491f32cf1cdaa710_3_54   2 elements
+10  h491f32cf1cdaa710_3_60   2 elements
+11  h491f32cf1cdaa710_3_66   2 elements
+12  h491f32cf1cdaa710_3_72   2 elements
+13  h491f32cf1cdaa710_3_78   2 elements
+14  h491f32cf1cdaa710_3_84   2 elements
+15  h491f32cf1cdaa710_3_90   2 elements
+16  h491f32cf1cdaa710_3_96   2 elements
+17  h491f32cf1cdaa710_3_102  2 elements
+18  h491f32cf1cdaa710_3_108  2 elements
+19  h491f32cf1cdaa710_3_114  2 elements
+20  h491f32cf1cdaa710_3_120  2 elements
+21  h491f32cf1cdaa710_3_126  2 elements
+22  h491f32cf1cdaa710_3_132  2 elements
+23  h491f32cf1cdaa710_3_138  2 elements
+24  h491f32cf1cdaa710_3_144  2 elements
+25  h491f32cf1cdaa710_3_150  2 elements
+26  h491f32cf1cdaa710_3_156  2 elements
+27  h491f32cf1cdaa710_3_162  2 elements
+28  h491f32cf1cdaa710_3_168  2 elements
+29  h491f32cf1cdaa710_3_174  2 elements
+30  h491f32cf1cdaa710_3_180  2 elements
+31  h491f32cf1cdaa710_3_186  2 elements
+32  h491f32cf1cdaa710_3_192  2 elements
+33  h491f32cf1cdaa710_3_198  2 elements
+34  h491f32cf1cdaa710_3_204  2 elements
+35  h491f32cf1cdaa710_3_210  2 elements
+36  h491f32cf1cdaa710_3_216  2 elements
+37  h491f32cf1cdaa710_3_222  2 elements
+38  h491f32cf1cdaa710_3_228  2 elements
+39  h491f32cf1cdaa710_3_234  2 elements
+40  h491f32cf1cdaa710_3_240  2 elements
+41  h491f32cf1cdaa710_3_246  2 elements
+42  h491f32cf1cdaa710_3_252  2 elements
+43  h491f32cf1cdaa710_3_258  2 elements
+44  h491f32cf1cdaa710_3_264  2 elements
+45  h491f32cf1cdaa710_3_270  2 elements
+46  h491f32cf1cdaa710_3_276  2 elements
+47  h491f32cf1cdaa710_3_282  2 elements
+48  h491f32cf1cdaa710_3_288  2 elements
+49  h491f32cf1cdaa710_3_294  2 elements
+50  h491f32cf1cdaa710_3_300  2 elements

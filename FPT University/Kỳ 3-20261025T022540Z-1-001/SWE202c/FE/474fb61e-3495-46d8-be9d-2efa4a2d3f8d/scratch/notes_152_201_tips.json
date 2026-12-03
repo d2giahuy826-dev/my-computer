@@ -1,0 +1,252 @@
+[
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_0",
+    "text": "Đáp án: A\nGiải thích: Yếu tố then chốt để thành công khi phát triển theo Use Case là có bản đặc tả rõ ràng, chi tiết để tất cả các bên liên quan (dev, tester, khách hàng) hiểu thống nhất.\nMẹo: Thấy 'project success (use case development)' -> bắt cụm 'Clear and detailed specifications all stakeholders understand' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_5",
+    "text": "Đáp án: A\nGiải thích: Bước quan trọng nhất để xác thực tính đầy đủ của yêu cầu là tổ chức rà soát yêu cầu kỹ lưỡng (thorough requirements review) nhằm phát hiện sớm phần thiếu sót hoặc mâu thuẫn.\nMẹo: Thấy 'validate requirements are complete' -> bước cốt lõi là 'Conducting a thorough requirements review' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_9",
+    "text": "Đáp án: A, B, D\nGiải thích: Khi triển khai AI cần cân nhắc 3 khía cạnh đạo đức lớn: thiên lệch trong thuật toán (bias), quyền riêng tư & bảo vệ dữ liệu cá nhân, và tác động thay thế việc làm/kinh tế.\nMẹo: Thấy 'Ethical considerations when deploying AI' -> nhớ bộ ba đạo đức kinh điển: Bias + Privacy + Job displacement (A, B, D)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_13",
+    "text": "Đáp án: A\nGiải thích: Tính module hóa giúp quản lý độ phức tạp bằng cách chia hệ thống lớn thành các thành phần nhỏ hơn, độc lập và dễ quản lý, kiểm thử, bảo trì từng phần.\nMẹo: Thấy 'how modularity helps manage complexity' -> bắt cụm 'Breaking systems into smaller, manageable components' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_17",
+    "text": "Đáp án: A\nGiải thích: Thành phần của kế hoạch dự án chuyên mô tả dòng thời gian và các cột mốc bàn giao là Schedule Management Plan (Kế hoạch quản lý tiến độ).\nMẹo: Thấy 'outlining timeline and milestones' -> thấy timeline/milestones là chọn ngay 'Schedule Management Plan' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_21",
+    "text": "Đáp án: A\nGiải thích: Factory Pattern hỗ trợ nguyên lý Open/Closed (mở cho mở rộng, đóng cho sửa đổi): có thể thêm loại đối tượng mới qua lớp con/factory mới mà không phải sửa code hiện có.\nMẹo: Thấy 'Factory Pattern in open-closed principle' -> bắt khẩu quyết 'Open for extension, closed for modification' (A); trùng SU26-RE Q14."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_25",
+    "text": "Đáp án: A, B\nGiải thích: Hai khía cạnh quan trọng của quy trình QA là kiểm tra đánh giá định kỳ (Regular audits) để đảm bảo tuân thủ chuẩn và đào tạo nhân sự (Training programs) nâng cao năng lực chất lượng.\nMẹo: Thấy 'important aspects of QA process' -> chọn 2 hoạt động đảm bảo tuân thủ & năng lực: Regular audits + Training programs (A, B)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_29",
+    "text": "Đáp án: A\nGiải thích: Class Diagram là biểu đồ UML phù hợp nhất để mô hình hóa cấu trúc tĩnh của ứng dụng ngân hàng (các lớp tài khoản, khách hàng, giao dịch và mối quan hệ).\nMẹo: Thấy 'UML diagram for banking application structure' -> hỏi structure (cấu trúc) = Class Diagram (A); trùng SU26-RE Q12."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_33",
+    "text": "Đáp án: A, B, C\nGiải thích: Singleton (nhóm Creational), Factory (nhóm Creational) và Decorator (nhóm Structural) là các Design Pattern kinh điển trong bộ Gang of Four (GoF).\nMẹo: Thấy 'commonly recognized design patterns' -> chọn 3 mẫu GoF kinh điển: Singleton + Factory + Decorator (A, B, C)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_37",
+    "text": "Đáp án: A\nGiải thích: Basis path testing (kiểm thử đường cơ sở) là kỹ thuật hộp trắng dùng đồ thị luồng điều khiển để xác định các đường đi độc lập tuyến tính cần kiểm thử.\nMẹo: Thấy 'identifying independent paths in a flow graph' -> thấy flow graph / independent paths = Basis path testing (A); trùng SU26-FE Q49."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_41",
+    "text": "Đáp án: A\nGiải thích: Mục tiêu chính của Black box testing là kiểm tra chức năng (đầu vào/đầu ra) của phần mềm theo đặc tả mà không cần xem xét mã nguồn bên trong.\nMẹo: Thấy 'objective of black box testing' -> bắt cụm 'without examining internal code' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_45",
+    "text": "Đáp án: A\nGiải thích: Mục đích chính của Acceptance testing (hệ thống cửa hàng phim) là xác nhận ứng dụng đáp ứng đúng các yêu cầu nghiệp vụ trước khi khách hàng nghiệm thu.\nMẹo: Thấy 'acceptance testing (movie shop)' -> bắt cụm 'meets business requirements' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_49",
+    "text": "Đáp án: B\nGiải thích: Các kỹ thuật ước lượng (estimation) giúp dự đoán quy mô phần mềm, công sức cần thiết và thời gian thực hiện để lập kế hoạch thực tế.\nMẹo: [NGOẠI LỆ chọn B] Thấy 'purpose of estimation techniques' -> chọn B ('Predict project size and duration'); đừng nhầm sang A!"
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_53",
+    "text": "Đáp án: A\nGiải thích: Mục tiêu của cuộc họp Retrospective trong Agile là nhìn lại các vòng lặp trước (những gì làm tốt và chưa tốt) để cải tiến quy trình cho Sprint tiếp theo.\nMẹo: Thấy 'retrospective meeting in Agile' -> bắt cụm 'Reflect on past iterations and improve' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_57",
+    "text": "Đáp án: B\nGiải thích: Để hiểu hành vi khách hàng trong hệ thống cửa hàng phim, phương pháp phân tích phù hợp là Customer segmentation analysis (phân khúc khách hàng theo thói quen, sở thích).\nMẹo: [NGOẠI LỆ chọn B] Thấy 'customer behavior (movie shop)' -> bắt ngay 'Customer segmentation analysis' = B; trùng SU26-RE Q16."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_61",
+    "text": "Đáp án: B\nGiải thích: User story là mô tả ngắn gọn, đơn giản về một tính năng dưới góc nhìn và giá trị mang lại cho người dùng cuối (thường theo mẫu As a..., I want..., So that...).\nMẹo: [NGOẠI LỆ chọn B] Thấy 'concept of a user story' -> bắt cụm 'end-user perspective' = B."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_65",
+    "text": "Đáp án: A\nGiải thích: Tiêu chuẩn (Standards) và chỉ số đo lường (Metrics) đóng góp vào QA bằng cách cung cấp chuẩn mực tham chiếu (benchmarks) và số liệu định lượng để đánh giá chất lượng.\nMẹo: Thấy 'how standards and metrics contribute to QA' -> chọn cụm thực tế 'Provide benchmarks and measurements' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_69",
+    "text": "Đáp án: A\nGiải thích: Multiplicity (bội số) thể hiện số lượng thực thể tham gia liên kết giữa các lớp; 'One to many' (1..*) là một ví dụ điển hình.\nMẹo: Thấy 'example of multiplicity in UML' -> bắt ví dụ tỷ lệ 'One to many' (A); trùng SU26-RE Q6."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_73",
+    "text": "Đáp án: A\nGiải thích: Yếu tố phản ánh rõ nhất mức độ tác động (impact) của một rủi ro là những hệ quả tiềm tàng mà nó gây ra đối với các cột mốc (milestones) và mục tiêu dự án.\nMẹo: Thấy 'impact of a risk' -> chọn 'Potential consequences on project milestones' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_77",
+    "text": "Đáp án: A, B, D\nGiải thích: Khi triển khai kiểm thử phần mềm hiệu quả cần: xác định mục tiêu kiểm thử rõ ràng, chọn công cụ kiểm thử phù hợp và rà soát kỹ các kịch bản/ca kiểm thử (test reviews).\nMẹo: Thấy 'actions in implementing software tests' -> chọn 3 ý chuẩn: Clear test objectives + Appropriate tools + Test reviews (A, B, D)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_81",
+    "text": "Đáp án: C\nGiải thích: Phương pháp tiếp cận bắt đầu từ thiết kế tổng thể cấp cao rồi mới phân rã dần xuống các module chi tiết là Top-down approach.\nMẹo: [NGOẠI LỆ chọn C] Thấy 'starting with overall design then breaking down' -> tổng thể trước rồi chia nhỏ = Top-down approach (C)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_85",
+    "text": "Đáp án: A, B, D\nGiải thích: Về Strategy Pattern: cho phép chọn/đổi thuật toán tại runtime, đóng gói các hành vi biến thiên vào lớp riêng và giữ thuật toán độc lập với mã nguồn phía client.\nMẹo: Thấy 'true statements about Strategy Pattern' -> chọn đủ 3 đặc trưng Strategy: chọn ở runtime + đóng gói hành vi + độc lập client (A, B, D)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_89",
+    "text": "Đáp án: A, B, E\nGiải thích: Ba thành phần cấu thành chính của một lớp và sơ đồ lớp trong UML Class Diagram là Attributes (thuộc tính), Methods (phương thức) và Relationships (mối quan hệ).\nMẹo: Thấy 'elements of a UML Class Diagram' -> nhớ 3 phần tử cốt lõi của lớp & sơ đồ lớp: Attributes + Methods + Relationships (A, B, E)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_93",
+    "text": "Đáp án: A\nGiải thích: Mục đích chính của Configuration Management là kiểm soát các thay đổi cấu hình/phiên bản để duy trì tính nhất quán về hiệu năng và chức năng của sản phẩm trên mọi môi trường.\nMẹo: Thấy 'purpose of configuration management' -> bắt cụm 'Maintain consistency' (A); trùng SU26-RE Q5."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_97",
+    "text": "Đáp án: A, B, D\nGiải thích: AI hỗ trợ quy trình lập trình Java qua: tự động gợi ý/tái cấu trúc code (refactoring), sinh Unit test và gợi ý code thông minh (intelligent code suggestions).\nMẹo: Thấy 'AI enhances Java workflows - 3' -> chọn 3 tính năng coding AI: Refactoring + Unit tests + Code suggestions (A, B, D)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_101",
+    "text": "Đáp án: A, B, C\nGiải thích: Mối quan hệ mở rộng (<<extend>>) trong Use Case thường được kích hoạt bởi 3 dạng điều kiện: theo điều kiện logic (condition-based), theo sự kiện (event-driven) hoặc xử lý ngoại lệ (exception-driven).\nMẹo: Thấy 'conditions causing extension in a use case - 3' -> nhớ 3 loại kích hoạt extend: Condition-based + Event-driven + Exception-driven (A, B, C)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_105",
+    "text": "Đáp án: A\nGiải thích: Ưu điểm lớn của phát triển tăng trưởng (Incremental development) là sớm bàn giao từng phần chức năng chạy được để nhận phản hồi thường xuyên và điều chỉnh kịp thời.\nMẹo: Thấy 'advantage of incremental development' -> bắt cụm 'Frequent feedback and adjustments' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_109",
+    "text": "Đáp án: A\nGiải thích: Hoạt động thiết yếu trong phân tích yêu cầu là tương tác trực tiếp với người dùng cuối để khai thác và làm rõ yêu cầu chi tiết.\nMẹo: Thấy 'essential activity in requirements analysis' -> bắt cụm 'Engaging with end users' (A); trùng SU26-FE Q1."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_113",
+    "text": "Đáp án: A, B, C\nGiải thích: Ba thành phần thiết yếu của một Use-case model gồm: Actors (tác nhân), Scenarios (các kịch bản sử dụng) và System boundaries (ranh giới hệ thống).\nMẹo: Thấy 'essential components of use-case model' -> chọn 3 thành phần: Actors + Scenarios + System boundaries (A, B, C)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_117",
+    "text": "Đáp án: A, B, C\nGiải thích: Ba nguyên lý cốt lõi khi thiết kế kiến trúc hệ thống là tính module hóa (Modularity), khả năng mở rộng (Scalability) và tính dễ bảo trì (Maintainability).\nMẹo: Thấy 'principles for designing system architectures' -> chọn bộ ba vàng kiến trúc: Modularity + Scalability + Maintainability (A, B, C)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_121",
+    "text": "Đáp án: A\nGiải thích: Abstraction trong phân tích Use Case là đơn giản hóa hệ thống phức tạp bằng cách chỉ giữ lại các tính năng và tương tác cốt lõi ở mức trừu tượng cần thiết.\nMẹo: Thấy 'abstraction in use case analysis' -> bắt cụm 'Simplifying complex systems... essential features' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_125",
+    "text": "Đáp án: A\nGiải thích: Hoạt động chính khi nắm bắt yêu cầu hệ thống (capturing system requirements) là xác định và mô tả rõ các tương tác giữa người dùng và hệ thống.\nMẹo: Thấy 'capturing system requirements' -> trọng tâm là 'Defining user interactions' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_129",
+    "text": "Đáp án: A, B, D\nGiải thích: Nâng cấp chatbot với Amazon Q Developer tận dụng các mô hình huấn luyện sẵn (pre-trained models), dịch vụ đám mây (cloud-based) và cơ chế học liên tục (continuous learning).\nMẹo: Thấy 'enhance chatbot with Amazon Q Developer' -> chọn 3 yếu tố công nghệ AI: Pre-trained models + Cloud-based + Continuous learning (A, B, D)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_133",
+    "text": "Đáp án: A, C, E\nGiải thích: Ba chỉ số (metrics) đo lường chất lượng phần mềm: mật độ lỗi (Defect density), tần suất thay đổi mã (Code churn rate) và thời gian trung bình đến khi hỏng (MTTF).\nMẹo: Thấy 'metrics to measure software quality' -> chọn bộ ba chỉ số: Defect density + Code churn rate + Mean time to failure (A, C, E); trùng SU26-RE Q33."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_137",
+    "text": "Đáp án: A\nGiải thích: Lợi ích chính của Factory Pattern là tăng khả năng tái sử dụng và giảm phụ thuộc bằng cách khởi tạo đối tượng thông qua factory mà không cần chỉ định chính xác tên lớp cụ thể ở phía client.\nMẹo: Thấy 'primary benefit of Factory Pattern' -> bắt cụm 'without specifying exact class' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_141",
+    "text": "Đáp án: A\nGiải thích: Khi áp dụng chiến lược triển khai hệ thống, yếu tố trọng yếu là đảm bảo khả năng mở rộng (Scalability) để hệ thống xử lý tốt khi tải tăng cao.\nMẹo: Thấy 'critical consideration when applying implementation strategies' -> từ khóa vàng là 'scalability to handle increased load' (A); trùng SU26-RE Q21."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_145",
+    "text": "Đáp án: A, B, D\nGiải thích: Để đánh giá mức độ hiệu quả của bộ test case cần: đo độ bao phủ code (code coverage), đối chiếu kết quả thực tế với kỳ vọng, và phân tích thời gian chạy/tài nguyên tiêu thụ.\nMẹo: Thấy 'evaluating effectiveness of test cases' -> chọn 3 tiêu chí đo được: Code coverage + Outcomes vs expected + Execution time/resource (A, B, D)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_149",
+    "text": "Đáp án: A, B, C\nGiải thích: Biểu đồ máy trạng thái cho quy trình thanh toán (checkout) bắt buộc gồm: các trạng thái (States), chuyển đổi trạng thái (Transitions) và trạng thái khởi đầu (Initial State).\nMẹo: Thấy 'state machine diagram (checkout)' -> chọn bộ ba chuẩn: States + Transitions + Initial State (A, B, C); trùng SU26-FE Q44."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_153",
+    "text": "Đáp án: A\nGiải thích: Khác biệt cơ bản: Testing (kiểm thử) nhằm phát hiện sự tồn tại của lỗi trong phần mềm; Debugging (gỡ lỗi) là quá trình tìm nguyên nhân gốc và sửa lỗi đó.\nMẹo: Thấy 'difference between testing and debugging' -> Testing = identifies errors; Debugging = fixes them (A); trùng SU26-RE Q30."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_157",
+    "text": "Đáp án: A, B, E\nGiải thích: Ba hành động hiệu quả khi xác thực yêu cầu (Requirements validation): rà soát chéo (Peer reviews), phân tích truy vết (Traceability analysis) và dùng công cụ kiểm tra tự động.\nMẹo: Thấy 'actions when validating requirements' -> chọn bộ ba kiểm chứng: Peer reviews + Traceability + Automated tools (A, B, E); trùng SU26-RE Q22."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_161",
+    "text": "Đáp án: A\nGiải thích: Lập trình phòng thủ (Defensive programming) nhằm tăng độ tin cậy và an toàn cho phần mềm bằng cách kiểm tra, xử lý khéo léo các dữ liệu đầu vào bất ngờ hoặc sai định dạng.\nMẹo: Thấy 'purpose of defensive programming' -> bắt cụm 'unexpected inputs gracefully' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_165",
+    "text": "Đáp án: A\nGiải thích: Amazon Q Developer hỗ trợ tạo tài liệu Java bằng cách phân tích ngữ nghĩa mã nguồn (code semantics) và tự động sinh mô tả/tài liệu tương ứng.\nMẹo: Thấy 'Amazon Q Developer assists Java documentation' -> bắt cụm 'Analyzing code semantics and auto-generating documentation' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_169",
+    "text": "Đáp án: A, B, C\nGiải thích: Một cây quyết định (Decision tree) gồm 3 thành phần cấu trúc cơ bản: Nodes (nút quyết định/thuộc tính), Edges (cạnh/nhánh lựa chọn) và Leaves (nút lá kết quả).\nMẹo: Thấy 'components of a decision tree' -> chọn bộ ba cấu trúc cây: Nodes + Edges + Leaves (A, B, C); trùng SU26-FE Q23."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_173",
+    "text": "Đáp án: A, C, D\nGiải thích: Thực hành tốt khi dùng Version Control: commit thường xuyên kèm thông điệp rõ ràng, tách nhánh (branching) cho từng tính năng mới và kết hợp code review định kỳ.\nMẹo: Thấy 'recommended version control practices' -> chọn 3 thói quen tốt: Frequent commits + Feature branching + Code reviews (A, C, D)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_177",
+    "text": "Đáp án: A, C\nGiải thích: Khi kiểm thử vòng lặp (loop testing), cần chú ý điều kiện vào/thoát vòng lặp (entry/exit conditions) và việc khởi tạo biến điều khiển vòng lặp.\nMẹo: Thấy 'conditions to consider in loop testing' -> nhớ cặp cố định: Entry/exit + Initialization = A, C; trùng SU26-FE Q7."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_181",
+    "text": "Đáp án: A, B, C\nGiải thích: Để vận dụng yêu cầu hiệu quả cho thành công dự án cần: sắp xếp mức độ ưu tiên (Prioritizing), đối chiếu với mục tiêu dự án (Validating) và theo dõi thay đổi (Tracking changes).\nMẹo: Thấy 'techniques applying requirements for project success' -> chọn 3 động từ quản lý: Prioritizing + Validating + Tracking changes (A, B, C)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_185",
+    "text": "Đáp án: A\nGiải thích: Biểu đồ UML hỗ trợ thiết kế hệ thống hiệu quả nhờ khả năng biểu diễn trực quan các thành phần hệ thống và mối quan hệ giữa chúng, giúp cả nhóm dễ hiểu và trao đổi.\nMẹo: Thấy 'how UML diagrams aid system design' -> bắt cụm 'Visually representing components and relationships' (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_189",
+    "text": "Đáp án: A\nGiải thích: Scrum là một framework quản lý công việc theo phương pháp phát triển lặp và tăng trưởng (iterative progress) thông qua các Sprint ngắn.\nMẹo: Thấy 'purpose of Scrum' -> bắt cụm 'Framework for managing work with iterative progress' (A); trùng SU26-FE Q4."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_193",
+    "text": "Đáp án: A\nGiải thích: Trong mạng nơ-ron (Neural Network), vai trò chính của các tầng ẩn (hidden layers) là tiếp nhận đầu vào, thực hiện các phép biến đổi phi tuyến để trích xuất đặc trưng và truyền kết quả tới tầng đầu ra.\nMẹo: Thấy 'hidden layer in neural network' -> tầng ẩn nằm giữa: nhận input, biến đổi (transformation) rồi chuyển sang output layer (A)."
+  },
+  {
+    "op": "set-notes",
+    "slide": "h6d415a6ccaf922bf_18_197",
+    "text": "Đáp án: A, B, D\nGiải thích: Khi thu thập yêu cầu bằng Requirements Worksheet cần xem xét: nhu cầu và kỳ vọng của stakeholder, tuân thủ pháp lý/quy chuẩn và tính khả thi về mặt triển khai kỹ thuật.\nMẹo: Thấy 'Requirements Worksheet' + 'gathering requirements' -> chọn 3 yếu tố nền tảng: Stakeholder needs + Legal/regulatory + Feasibility (A, B, D)."
+  }
+]

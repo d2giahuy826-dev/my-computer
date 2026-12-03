@@ -1,0 +1,33 @@
+Created At: 2026-12-04T00:16:04+07:00
+Completed At: 2026-12-04T00:16:05+07:00
+Command exited with code 0.
+
+Command output:
+Total slides: 301
+Slide 1 (idx 0): id=h491f32cf1cdaa710_5_0 | notes=''
+Slide 2 (idx 1): id=h491f32cf1cdaa710_3_5 | notes=''
+Slide 3 (idx 2): id=h491f32cf1cdaa710_3_12 | notes=''
+Slide 51 (idx 50): id=h491f32cf1cdaa710_3_300 | notes=''
+Slide 52 (idx 51): id=h6d415a6ccaf922bf_8_5 | notes=''
+Slide 101 (idx 100): id=h6d415a6ccaf922bf_8_300 | notes=''
+Slide 102 (idx 101): id=h6d415a6ccaf922bf_15_75 | notes=''
+Slide 151 (idx 150): id=h6d415a6ccaf922bf_15_272 | notes=''
+Slide 152 (idx 151): id=h6d415a6ccaf922bf_18_0 | notes=''
+Slide 201 (idx 200): id=h6d415a6ccaf922bf_18_197 | notes=''
+Slide 202 (idx 201): id=h6d415a6ccaf922bf_21_5 | notes=''
+Slide 251 (idx 250): id=h6d415a6ccaf922bf_21_300 | notes=''
+Slide 252 (idx 251): id=h6d415a6ccaf922bf_25_5 | notes=''
+Slide 301 (idx 300): id=h6d415a6ccaf922bf_25_300 | notes=''
+Uploaded: media_1796293308084_49d0df70.pptx 3594118
+Uploaded: media_1796293427265_13b61b3a.pdf 4425144
+Uploaded: media_1796293566457_e086af91.jpg 58764
+Uploaded: media_1796294131582_507efe26.png 75965
+Uploaded: media_1796297184016_7bba4a88.zip 842271
+Uploaded: media_1796297184048_336c60fc.pdf 45814
+Uploaded: media_1796298744769_847ae20a.pdf 8415
+Uploaded: media_1796299026198_27d67e95.pdf 8341
+Uploaded: media_1796299341836_f5e0834d.pdf 45810
+Uploaded: media_1796299554093_34949eb1.pdf 8061
+Uploaded: media_1796300242209_55dcad7e.pdf 105057
+Uploaded: media_1796300885670_36d6aa0f.png 66646
+Saved slides_52_301.json: 250

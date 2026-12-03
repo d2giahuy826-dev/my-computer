@@ -1,0 +1,64 @@
+Created At: 2026-12-04T00:37:17+07:00
+Completed At: 2026-12-04T00:37:20+07:00
+Command exited with code 0.
+
+Command output:
+Modifying operations. Use these subcommands to create, update, duplicate, delete, and manage presentations, slides, and elements.
+
+Usage:
+  gslides mutate [flags]
+  gslides mutate [command]
+
+Available Commands:
+  add-comment            Add a comment to presentation or specific slide
+  add-image              Add an image from URL
+  add-slide              Add a blank slide
+  add-table              Add a table
+  add-text               Add text to a slide
+  add-textbox            Add a text box to a slide
+  batch                  Execute multiple operations in a single API call
+  copy                   Copy a presentation
+  create                 Create a presentation
+  delete-comment         Delete a comment on presentation
+  delete-element         Delete a page element
+  delete-slide           Delete a slide
+  duplicate              Duplicate a slide
+  insert-image-from-file Upload a local image and insert it into a slide
+  move-element           Move element to new position
+  raw-batch              Execute raw Slides API BatchUpdatePresentationRequest
+  reorder-slide          Move slide to new position
+  replace-image          Replace an existing image with a local image file
+  reply-comment          Reply to an existing comment on presentation
+  resize-element         Resize an element
+  resolve-comment        Resolve a comment on presentation
+  set-background         Set slide background color or image
+  set-notes              Set speaker notes
+  set-table-cell         Set table cell text
+  share                  Share presentation
+  update-shape           Update shape properties and text
+  update-text            Replace text in an element
+
+Flags:
+  -h, --help   help for mutate
+
+Global Flags:
+      --json                 JSON output
+      --legacy-mode string   Legacy commands mode (allowed|deprecated|banned) (default "allowed")
+
+Use "gslides mutate [command] --help" for more information about a command.
+Execute raw Slides API BatchUpdatePresentationRequest
+
+Usage:
+  gslides mutate raw-batch [presentationID] [flags]
+
+Flags:
+  -f, --file string   JSON file with raw Slides API requests
+  -h, --help          help for raw-batch
+
+Global Flags:
+      --json                 JSON output
+      --legacy-mode string   Legacy commands mode (allowed|deprecated|banned) (default "allowed")
+notesProperties: {'speakerNotesObjectId': 'h491f32cf1cdaa710_3_8'}
+elem: h491f32cf1cdaa710_3_7 None {'parentObjectId': 'n:slide', 'type': 'SLIDE_IMAGE'}
+elem: h491f32cf1cdaa710_3_8 TEXT_BOX {'index': 1, 'parentObjectId': 'n:text', 'type': 'BODY'}
+elem: h491f32cf1cdaa710_3_9 TEXT_BOX {'type': 'SLIDE_NUMBER'}

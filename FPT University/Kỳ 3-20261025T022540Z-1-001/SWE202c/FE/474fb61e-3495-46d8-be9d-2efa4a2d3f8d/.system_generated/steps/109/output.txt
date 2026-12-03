@@ -1,0 +1,7 @@
+Created At: 2026-12-03T18:29:04+07:00
+Completed At: 2026-12-03T18:29:11+07:00
+Command exited with code 0.
+
+Command output:
+Slide 1 layout: h491f32cf1cdaa710_3_2
+Layouts: [('p2', {'displayName': 'Title slide', 'masterObjectId': 'simple-light-2', 'name': 'TITLE'}), ('p3', {'displayName': 'Section header', 'masterObjectId': 'simple-light-2', 'name': 'SECTION_HEADER'}), ('p4', {'displayName': 'Title and body', 'masterObjectId': 'simple-light-2', 'name': 'TITLE_AND_BODY'}), ('p5', {'displayName': 'Title and two columns', 'masterObjectId': 'simple-light-2', 'name': 'TITLE_AND_TWO_COLUMNS'}), ('p6', {'displayName': 'Title only', 'masterObjectId': 'simple-light-2', 'name': 'TITLE_ONLY'}), ('p7', {'displayName': 'One column text', 'masterObjectId': 'simple-light-2', 'name': 'ONE_COLUMN_TEXT'}), ('p8', {'displayName': 'Main point', 'masterObjectId': 'simple-light-2', 'name': 'MAIN_POINT'}), ('p9', {'displayName': 'Section title and description', 'masterObjectId': 'simple-light-2', 'name': 'SECTION_TITLE_AND_DESCRIPTION'}), ('p10', {'displayName': 'Caption', 'masterObjectId': 'simple-light-2', 'name': 'CAPTION_ONLY'}), ('p11', {'displayName': 'Big number', 'masterObjectId': 'simple-light-2', 'name': 'BIG_NUMBER'}), ('p12', {'displayName': 'Blank', 'masterObjectId': 'simple-light-2', 'name': 'BLANK'}), ('h491f32cf1cdaa710_3_2', {'displayName': 'QA', 'masterObjectId': 'h491f32cf1cdaa710_3_0', 'name': 'QA'}), ('h491f32cf1cdaa710_3_4', {'displayName': 'DEFAULT', 'masterObjectId': 'h491f32cf1cdaa710_3_0', 'name': 'DEFAULT'})]

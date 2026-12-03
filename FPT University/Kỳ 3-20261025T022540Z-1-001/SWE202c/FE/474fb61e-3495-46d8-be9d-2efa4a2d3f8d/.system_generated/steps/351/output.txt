@@ -1,0 +1,90 @@
+Command exited with code 0.
+
+Command output:
+--- t.0 ---
+SWE202c – Tóm tắt lý thuyết
+
+Words:      172
+--- t.91i9nb6gge8g ---
+1. Kỹ thuật phần mềm và vòng đời phát triển
+  1.1 Kỹ thuật phần mềm là gì
+  1.2 Các giai đoạn của vòng đời (SDLC)
+  1.3 Các yếu tố ảnh hưởng chất lượng quy trình và con người
+  1.4 Phân biệt các giai đoạn dễ nhầm
+Words:      326
+--- t.8risxjdhwm7p ---
+2. Waterfall, Agile và Scrum
+  2.1 Agile
+  2.2 Waterfall (mô hình thác nước) và so sánh với Agile
+  2.3 Scrum
+  2.4 Kanban và XP (kiến thức mở rộng)
+Words:      600
+--- t.923j77316k66 ---
+3. Quản lý dự án: kế hoạch, ước lượng, rủi ro
+  3.1 Vai trò project manager
+  3.2 Kế hoạch dự án
+  3.3 Các kỹ thuật ước lượng
+  3.4 Đánh giá rủi ro
+Words:      318
+--- t.rmsofz3zo3po ---
+4. Phân tích và xác thực yêu cầu
+  4.1 Hoạt động trong phân tích yêu cầu
+  4.2 Xác thực (validation) yêu cầu hiệu quả
+  4.3 Requirements Worksheet
+  4.4 Truy vết yêu cầu (traceability)
+  4.5 Mục tiêu thiết kế chất lượng
+Words:      266
+--- t.i2cg6t8p9e8l ---
+5. Use case
+  5.1 Các thành phần của một đặc tả use case
+  5.2 Quan hệ giữa các use case
+  5.3 Trừu tượng hóa (abstraction)
+Words:      242
+--- t.j8gns9py9xlv ---
+6. Domain model và UML class diagram
+  6.1 Xây dựng domain model
+  6.2 Quản lý thuộc tính trong class diagram
+  6.3 Chọn loại sơ đồ UML
+  6.4 Ký hiệu quan hệ trong class diagram
+  6.5 Multiplicity (bội số)
+Words:      297
+--- t.ah0mrnqg8hz1 ---
+7. Design pattern và nguyên lý thiết kế
+  7.1 Các pattern xuất hiện trong đề
+  7.2 Nguyên lý Open-Closed
+Words:      316
+--- t.62h3qiv3epht ---
+8. Kiểm thử phần mềm
+  8.1 Mục đích và phân biệt khái niệm
+  8.2 Các mức kiểm thử
+  8.3 Kỹ thuật thiết kế test case
+Words:      309
+--- t.oja5oggkfrds ---
+9. Chất lượng mã nguồn
+  9.1 Refactoring
+  9.2 Lập trình phòng thủ (defensive programming)
+  9.3 Các thước đo chất lượng phần mềm
+  9.4 Thực hành quản lý hệ thống lớn
+  9.5 Cân nhắc khi triển khai thực tế
+Words:      275
+--- t.wqc499egt9w4 ---
+10. Quản lý cấu hình, version control, CI
+Words:      155
+--- t.7pu98nb74yss ---
+11. Dữ liệu và phân tích (bối cảnh cửa hàng phim)
+  11.1 Phương pháp phân tích
+  11.2 Quản lý dữ liệu giao dịch hằng ngày
+Words:      187
+--- t.zzim2k5imo5 ---
+12. Generative AI và đạo đức AI
+  12.1 Ứng dụng của generative AI trong lập trình
+  12.2 Vấn đề đạo đức khi triển khai AI
+  12.3 Thành phần của tuân thủ đạo đức và quy định
+Words:      220
+--- t.s1k9yk23hmcn ---
+13. Mẹo làm bài và bảng tra nhanh
+  13.1 Quy luật nhận diện đáp án trong đề này
+  13.2 Bảng tra nhanh khái niệm – từ khóa
+Words:      304
+
+

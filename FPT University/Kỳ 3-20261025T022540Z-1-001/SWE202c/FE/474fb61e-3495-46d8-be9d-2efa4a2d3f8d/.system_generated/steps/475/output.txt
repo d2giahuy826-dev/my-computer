@@ -1,0 +1,6 @@
+Created At: 2026-12-03T20:11:54+07:00
+Completed At: 2026-12-03T20:11:58+07:00
+Command exited with code 0.
+
+Command output:
+Directories ready

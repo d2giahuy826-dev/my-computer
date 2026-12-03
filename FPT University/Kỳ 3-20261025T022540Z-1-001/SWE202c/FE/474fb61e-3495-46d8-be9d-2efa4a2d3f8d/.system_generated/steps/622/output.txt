@@ -1,0 +1,35 @@
+Command exited with code 0.
+
+Command output:
+Part 1 built: 150 slides (2..151)
+Part 2 built: 150 slides (152..301). Total combined: 300
+=== Pushing notes_2_51_tips.json ===
+{
+  "api_requests": 100,
+  "operations": 50
+}
+=== Pushing notes_52_101_tips.json ===
+{
+  "api_requests": 100,
+  "operations": 50
+}
+=== Pushing notes_102_151_tips.json ===
+{
+  "api_requests": 100,
+  "operations": 50
+}
+=== Pushing notes_152_201_tips.json ===
+{
+  "api_requests": 100,
+  "operations": 50
+}
+=== Pushing notes_202_251_tips.json ===
+{
+  "api_requests": 100,
+  "operations": 50
+}
+=== Pushing notes_252_301_tips.json ===
+{
+  "api_requests": 100,
+  "operations": 50
+}
