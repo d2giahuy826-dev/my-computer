@@ -1,0 +1,87 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="AwceUV7wL9bAVqRTKE_F">
+    <mxGraphModel dx="575" dy="512" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-16" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=160;fillColor=default;gradientColor=none;strokeColor=default;" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;line-height: 115%;&quot;&gt;Smart Parking Management System&lt;/span&gt;&lt;span lang=&quot;VI&quot; style=&quot;line-height: 115%; font-family: Arial, sans-serif;&quot;&gt; (SPMS)&lt;/span&gt;&lt;/font&gt;&lt;span lang=&quot;VI&quot; style=&quot;font-size:&amp;lt;br/&amp;gt;12.0pt;line-height:115%;font-family:&amp;quot;Aptos&amp;quot;,sans-serif;mso-ascii-theme-font:&amp;lt;br/&amp;gt;minor-latin;mso-fareast-font-family:Aptos;mso-fareast-theme-font:minor-latin;&amp;lt;br/&amp;gt;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:&amp;quot;Times New Roman&amp;quot;;&amp;lt;br/&amp;gt;mso-bidi-theme-font:minor-bidi;mso-ansi-language:EN-US;mso-fareast-language:&amp;lt;br/&amp;gt;EN-US;mso-bidi-language:AR-SA&quot;&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="600" width="520" x="180" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-17" parent="_TyNIm5imYdHrlqMWL_T-16" style="ellipse;html=1;whiteSpace=wrap;" value="&lt;span style=&quot;font-size:12.0pt;line-height:115%;&amp;lt;br/&amp;gt;font-family:&amp;quot;Aptos&amp;quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:&amp;lt;br/&amp;gt;Aptos;mso-fareast-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;&amp;lt;br/&amp;gt;mso-bidi-font-family:&amp;quot;Times New Roman&amp;quot;;mso-bidi-theme-font:minor-bidi;&amp;lt;br/&amp;gt;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA&quot;&gt;Reserve Parking Slot&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="100" x="215" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-22" edge="1" parent="_TyNIm5imYdHrlqMWL_T-16" source="_TyNIm5imYdHrlqMWL_T-17" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="JjvlHhE9p6hdybJosgB0-2" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" x="0.0038" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="210" y="290" as="sourcePoint" />
+            <mxPoint x="370" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-24" parent="_TyNIm5imYdHrlqMWL_T-16" style="ellipse;html=1;whiteSpace=wrap;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Register Parking lot&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="90" x="70" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-26" parent="_TyNIm5imYdHrlqMWL_T-16" style="ellipse;html=1;whiteSpace=wrap;" value="&lt;span style=&quot;font-size:12.0pt;line-height:115%;&lt;br/&gt;font-family:&amp;quot;Aptos&amp;quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:&lt;br/&gt;Aptos;mso-fareast-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;&lt;br/&gt;mso-bidi-font-family:&amp;quot;Times New Roman&amp;quot;;mso-bidi-theme-font:minor-bidi;&lt;br/&gt;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA&quot;&gt;Manages&lt;br/&gt;user accounts&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="90" x="70" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-28" parent="_TyNIm5imYdHrlqMWL_T-16" style="ellipse;html=1;whiteSpace=wrap;" value="Apply discount" vertex="1">
+          <mxGeometry height="50" width="90" x="290" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-29" parent="_TyNIm5imYdHrlqMWL_T-16" style="ellipse;html=1;whiteSpace=wrap;" value="Payment" vertex="1">
+          <mxGeometry height="60" width="90" x="125" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-30" edge="1" parent="_TyNIm5imYdHrlqMWL_T-16" source="_TyNIm5imYdHrlqMWL_T-28" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="_TyNIm5imYdHrlqMWL_T-29" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" x="0.0003" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="327.71" y="420" as="sourcePoint" />
+            <mxPoint x="289.9957142857142" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JjvlHhE9p6hdybJosgB0-2" parent="_TyNIm5imYdHrlqMWL_T-16" style="ellipse;html=1;whiteSpace=wrap;" value="Check available parking slot" vertex="1">
+          <mxGeometry height="60" width="90" x="380" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="7aPuawfQS2U87vBtftYH-7" parent="_TyNIm5imYdHrlqMWL_T-16" style="ellipse;html=1;whiteSpace=wrap;" value="&lt;span style=&quot;font-size:12.0pt;line-height:115%;&amp;lt;br/&amp;gt;font-family:&amp;quot;Aptos&amp;quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:&amp;lt;br/&amp;gt;Aptos;mso-fareast-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;&amp;lt;br/&amp;gt;mso-bidi-font-family:&amp;quot;Times New Roman&amp;quot;;mso-bidi-theme-font:minor-bidi;&amp;lt;br/&amp;gt;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA&quot;&gt;View&lt;br&gt;revenue report&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="115" x="125" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="7aPuawfQS2U87vBtftYH-10" parent="_TyNIm5imYdHrlqMWL_T-16" style="ellipse;html=1;whiteSpace=wrap;" value="&lt;span style=&quot;font-size:12.0pt;line-height:115%;&amp;lt;br/&amp;gt;font-family:&amp;quot;Aptos&amp;quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:&amp;lt;br/&amp;gt;Aptos;mso-fareast-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;&amp;lt;br/&amp;gt;mso-bidi-font-family:&amp;quot;Times New Roman&amp;quot;;mso-bidi-theme-font:minor-bidi;&amp;lt;br/&amp;gt;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA&quot;&gt;Register&lt;br&gt;walk-in vehicles&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="100" x="25" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="7aPuawfQS2U87vBtftYH-12" parent="_TyNIm5imYdHrlqMWL_T-16" style="ellipse;html=1;whiteSpace=wrap;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Record cash payment&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="100" x="150" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-23" edge="1" parent="1" source="_TyNIm5imYdHrlqMWL_T-18" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="_TyNIm5imYdHrlqMWL_T-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7aPuawfQS2U87vBtftYH-8" edge="1" parent="1" source="_TyNIm5imYdHrlqMWL_T-18" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="_TyNIm5imYdHrlqMWL_T-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-18" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="&lt;span style=&quot;font-size:12.0pt;line-height:115%;&amp;lt;br/&amp;gt;font-family:&amp;quot;Aptos&amp;quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:&amp;lt;br/&amp;gt;Aptos;mso-fareast-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;&amp;lt;br/&amp;gt;mso-bidi-font-family:&amp;quot;Times New Roman&amp;quot;;mso-bidi-theme-font:minor-bidi;&amp;lt;br/&amp;gt;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA&quot;&gt;Driver&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="30" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-27" edge="1" parent="1" source="_TyNIm5imYdHrlqMWL_T-19" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;startFill=0;endArrow=none;endFill=0;" target="_TyNIm5imYdHrlqMWL_T-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-19" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="&lt;span style=&quot;font-size:12.0pt;line-height:115%;&amp;lt;br/&amp;gt;font-family:&amp;quot;Aptos&amp;quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:&amp;lt;br/&amp;gt;Aptos;mso-fareast-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;&amp;lt;br/&amp;gt;mso-bidi-font-family:&amp;quot;Times New Roman&amp;quot;;mso-bidi-theme-font:minor-bidi;&amp;lt;br/&amp;gt;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA&quot;&gt;System&lt;br&gt;Administrator&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="50" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-25" edge="1" parent="1" source="_TyNIm5imYdHrlqMWL_T-20" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="_TyNIm5imYdHrlqMWL_T-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7aPuawfQS2U87vBtftYH-9" edge="1" parent="1" source="_TyNIm5imYdHrlqMWL_T-20" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="7aPuawfQS2U87vBtftYH-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_TyNIm5imYdHrlqMWL_T-20" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="&lt;span style=&quot;font-size:12.0pt;line-height:115%;&amp;lt;br/&amp;gt;font-family:&amp;quot;Aptos&amp;quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:&amp;lt;br/&amp;gt;Aptos;mso-fareast-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;&amp;lt;br/&amp;gt;mso-bidi-font-family:&amp;quot;Times New Roman&amp;quot;;mso-bidi-theme-font:minor-bidi;&amp;lt;br/&amp;gt;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA&quot;&gt;Parking&lt;br&gt;Lot Owner&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="50" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="7aPuawfQS2U87vBtftYH-11" edge="1" parent="1" source="7aPuawfQS2U87vBtftYH-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="7aPuawfQS2U87vBtftYH-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7aPuawfQS2U87vBtftYH-13" edge="1" parent="1" source="7aPuawfQS2U87vBtftYH-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="7aPuawfQS2U87vBtftYH-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7aPuawfQS2U87vBtftYH-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="&lt;span style=&quot;font-size:12.0pt;line-height:115%;&amp;lt;br/&amp;gt;font-family:&amp;quot;Aptos&amp;quot;,sans-serif;mso-ascii-theme-font:minor-latin;mso-fareast-font-family:&amp;lt;br/&amp;gt;Aptos;mso-fareast-theme-font:minor-latin;mso-hansi-theme-font:minor-latin;&amp;lt;br/&amp;gt;mso-bidi-font-family:&amp;quot;Times New Roman&amp;quot;;mso-bidi-theme-font:minor-bidi;&amp;lt;br/&amp;gt;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language:AR-SA&quot;&gt;Parking&lt;br&gt;Attendant&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="50" y="500" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
