@@ -1,0 +1,103 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="NA3P_fMva0eRZ3Ffps4c">
+    <mxGraphModel dx="1183" dy="812" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="URXOY-UBKYpCCuiSjhde-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="620" width="480" x="170" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-33" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="URXOY-UBKYpCCuiSjhde-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="&lt;span lang=&quot;EN-US&quot; style=&quot;font-size:12.0pt;line-height: 115%;font-family:&amp;quot;Arial&amp;quot;,sans-serif;mso-fareast-font-family:Aptos;mso-fareast-theme-font: minor-latin;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language: AR-SA&quot;&gt;Finance Officers&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="690" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-35" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="URXOY-UBKYpCCuiSjhde-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-36" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="URXOY-UBKYpCCuiSjhde-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Hub Opertator" vertex="1">
+          <mxGeometry height="60" width="30" x="110" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-29" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="URXOY-UBKYpCCuiSjhde-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-30" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="URXOY-UBKYpCCuiSjhde-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="&lt;span lang=&quot;EN-US&quot; style=&quot;font-size:12.0pt;line-height: 115%;font-family:&amp;quot;Arial&amp;quot;,sans-serif;mso-fareast-font-family:Aptos;mso-fareast-theme-font: minor-latin;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language: AR-SA&quot;&gt;Couriers&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="110" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-25" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="URXOY-UBKYpCCuiSjhde-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-27" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="URXOY-UBKYpCCuiSjhde-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-40" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="URXOY-UBKYpCCuiSjhde-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="&lt;span lang=&quot;EN-US&quot; style=&quot;font-size:12.0pt;line-height: 115%;font-family:&amp;quot;Arial&amp;quot;,sans-serif;mso-fareast-font-family:Aptos;mso-fareast-theme-font: minor-latin;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language: AR-SA&quot;&gt;Merchants&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="90" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-7" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;span lang=&quot;EN-US&quot; style=&quot;font-size:12.0pt;line-height: 115%;font-family:&amp;quot;Arial&amp;quot;,sans-serif;mso-fareast-font-family:Aptos;mso-fareast-theme-font: minor-latin;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language: AR-SA&quot;&gt;Last-Mile Parcel Delivery Management System (LDMS)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="450" x="220" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="payment" vertex="1">
+          <mxGeometry height="40" width="120" x="210" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="track parcel" vertex="1">
+          <mxGeometry height="50" width="120" x="210" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="manegment income shipment&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="120" x="200" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="record cash payment" vertex="1">
+          <mxGeometry height="80" width="120" x="520" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="enter infomation" vertex="1">
+          <mxGeometry height="40" width="120" x="210" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="notified" vertex="1">
+          <mxGeometry height="40" width="120" x="360" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="register&lt;div&gt;shipment&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="210" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-16" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="view venue report" vertex="1">
+          <mxGeometry height="40" width="120" x="200" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-34" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="URXOY-UBKYpCCuiSjhde-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-18" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="&lt;span lang=&quot;EN-US&quot; style=&quot;font-size:12.0pt;line-height: 115%;font-family:&amp;quot;Arial&amp;quot;,sans-serif;mso-fareast-font-family:Aptos;mso-fareast-theme-font: minor-latin;mso-ansi-language:EN-US;mso-fareast-language:EN-US;mso-bidi-language: AR-SA&quot;&gt;System Administrator&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="700" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-31" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="register income shipment&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="120" x="200" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-32" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="management user account" vertex="1">
+          <mxGeometry height="80" width="120" x="520" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-37" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-14" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.948;entryY=0.87;entryDx=0;entryDy=0;entryPerimeter=0;" target="URXOY-UBKYpCCuiSjhde-9" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="310" y="440" as="sourcePoint" />
+            <mxPoint x="470" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-38" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="URXOY-UBKYpCCuiSjhde-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="URXOY-UBKYpCCuiSjhde-39" edge="1" parent="1" source="URXOY-UBKYpCCuiSjhde-13" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.562;entryY=0.024;entryDx=0;entryDy=0;entryPerimeter=0;" target="URXOY-UBKYpCCuiSjhde-15" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="310" y="440" as="sourcePoint" />
+            <mxPoint x="470" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
